@@ -464,3 +464,9 @@ made. The scoped check record separates frontmatter, paths, whitespace and uncha
 opening checks from the full-package validator, including pre-existing layout issues.
 This core/README task does not silently relocate old evidence trees, restore the user’s
 pending directory deletions or publish unrelated working-tree changes.
+
+## 2026-12-27 · What happened in the twenty-first year?
+
+The interval is hypothetical. It isolates invention from carrying out a new combination, using the distinction in the frameworks and the concession in the voice module. A separate editorial check followed a party claiming a mandate for every policy after winning an election. The procedure for selecting rulers and agreement on a programme require separate arguments. A request for the original doctrine must distinguish the book from the new political application.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
