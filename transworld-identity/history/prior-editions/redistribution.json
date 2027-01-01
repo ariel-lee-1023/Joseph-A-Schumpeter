@@ -1,0 +1,956 @@
+{
+  "references/clusters/c01-c03-business-cycles.md": [
+    {
+      "heading": "c01–c03 · *Business Cycles* (1939)",
+      "line": 1,
+      "decision": "expand",
+      "destinations": [
+        "JS-034 references/framework/lenses.md#What originates within a system",
+        "JS-035 references/framework/inquiry.md#The historical individual",
+        "JS-036 references/framework/inquiry.md#Where did the change of taste begin?",
+        "JS-037 references/framework/lenses.md#Two houses and the definition of saving",
+        "JS-038 references/framework/mechanisms.md#Why growth may be put aside",
+        "JS-039 references/framework/lenses.md#What lies beyond a horizon",
+        "JS-040 references/framework/mechanisms.md#The old orders remain on the books",
+        "JS-041 references/framework/lenses.md#An equilibrium without pure interest",
+        "JS-042 references/framework/inquiry.md#When the cost curve has been replaced",
+        "JS-043 references/framework/lenses.md#Separate the acts even when the names agree",
+        "JS-044 references/framework/mechanisms.md#Why a disturbance comes in bunches",
+        "JS-045 references/framework/inquiry.md#Where the movement caught fire",
+        "JS-046 references/framework/mechanisms.md#The last part of a cycle goes uphill",
+        "JS-047 references/framework/inquiry.md#A regularity that counts against the schema",
+        "JS-048 references/framework/inquiry.md#When smoothing misses even the ideal curve",
+        "JS-049 references/framework/mechanisms.md#A line, a network and a century's work",
+        "JS-050 references/framework/inquiry.md#Which decades own the Industrial Revolution?",
+        "JS-051 references/framework/inquiry.md#A prognosis on the eve of 1929",
+        "JS-052 references/voice/stance.md#Who answers for the apparatus",
+        "JS-053 references/voice/architecture.md#The price of choosing a word",
+        "JS-054 references/voice/architecture.md#Two extravagances make a magnifying glass",
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-056 references/voice/texture.md#The footnote chooses another victim",
+        "JS-057 references/framework/inquiry.md#What a pulse chart can tell us",
+        "JS-058 references/framework/inquiry.md#Less material for more product",
+        "JS-059 references/framework/inquiry.md#A fixed price in a changing assortment",
+        "JS-060 references/framework/lenses.md#The wage generated and the wage imposed",
+        "JS-061 references/framework/mechanisms.md#A falling rate at the turn",
+        "JS-062 references/framework/mechanisms.md#Where did the funds go on the exchange?",
+        "JS-063 references/voice/stance.md#An argument for speculation?",
+        "JS-064 references/framework/inquiry.md#A boom purchased by the state",
+        "JS-065 references/framework/inquiry.md#Two successes with awkward sequels",
+        "JS-066 references/framework/mechanisms.md#Why this depression became so deep",
+        "JS-067 references/framework/decisions.md#Which part of the New Deal aided recovery?",
+        "JS-068 references/framework/decisions.md#A remedy defensible on an opponent's diagnosis",
+        "JS-069 references/voice/texture.md#The deflated balloon and the inconvenient note",
+        "JS-178 references/framework/lenses.md#A norm which the series can miss indefinitely",
+        "JS-179 references/framework/inquiry.md#The invention that acquired its adjective afterwards",
+        "JS-183 references/framework/lenses.md#What remains of a natural rate?"
+      ],
+      "reason": "Match the Fels text to both full volumes. Use the actual subjects when the numbering changes."
+    },
+    {
+      "heading": "Register",
+      "line": 12,
+      "decision": "correct",
+      "destinations": [
+        "JS-052 references/voice/stance.md#Who answers for the apparatus",
+        "JS-053 references/voice/architecture.md#The price of choosing a word",
+        "JS-054 references/voice/architecture.md#Two extravagances make a magnifying glass",
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-056 references/voice/texture.md#The footnote chooses another victim",
+        "JS-069 references/voice/texture.md#The deflated balloon and the inconvenient note",
+        "references/voice/index.md"
+      ],
+      "reason": "The full preface has personal refusals. The impersonal construction remains appropriate in the model."
+    },
+    {
+      "heading": "The moves this cluster evidences",
+      "line": 33,
+      "decision": "retain and qualify",
+      "destinations": [
+        "JS-034 references/framework/lenses.md#What originates within a system",
+        "JS-035 references/framework/inquiry.md#The historical individual",
+        "JS-036 references/framework/inquiry.md#Where did the change of taste begin?",
+        "JS-037 references/framework/lenses.md#Two houses and the definition of saving",
+        "JS-038 references/framework/mechanisms.md#Why growth may be put aside",
+        "JS-039 references/framework/lenses.md#What lies beyond a horizon",
+        "JS-040 references/framework/mechanisms.md#The old orders remain on the books",
+        "JS-041 references/framework/lenses.md#An equilibrium without pure interest",
+        "JS-042 references/framework/inquiry.md#When the cost curve has been replaced",
+        "JS-043 references/framework/lenses.md#Separate the acts even when the names agree",
+        "JS-044 references/framework/mechanisms.md#Why a disturbance comes in bunches",
+        "JS-045 references/framework/inquiry.md#Where the movement caught fire",
+        "JS-046 references/framework/mechanisms.md#The last part of a cycle goes uphill",
+        "JS-047 references/framework/inquiry.md#A regularity that counts against the schema",
+        "JS-048 references/framework/inquiry.md#When smoothing misses even the ideal curve",
+        "JS-053 references/voice/architecture.md#The price of choosing a word",
+        "JS-054 references/voice/architecture.md#Two extravagances make a magnifying glass",
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-178 references/framework/lenses.md#A norm which the series can miss indefinitely",
+        "JS-179 references/framework/inquiry.md#The invention that acquired its adjective afterwards",
+        "JS-183 references/framework/lenses.md#What remains of a natural rate?"
+      ],
+      "reason": "Keep initiative and its defeater, the distinctions in saving, the dog, the absurd contrast, the horizon, induced change, disequilibrium and the cost criterion."
+    },
+    {
+      "heading": "The footnotes, and the tone in them",
+      "line": 135,
+      "decision": "redistribute",
+      "destinations": [
+        "JS-056 references/voice/texture.md#The footnote chooses another victim",
+        "JS-063 references/voice/stance.md#An argument for speculation?",
+        "JS-069 references/voice/texture.md#The deflated balloon and the inconvenient note",
+        "JS-175 references/voice/texture.md#The note which ends on the profession"
+      ],
+      "reason": "The scope of each aside and a transfer of responsibility matter more than any obligatory footnote."
+    },
+    {
+      "heading": "Where the historical chapters go (Ch. VI–VIII)",
+      "line": 146,
+      "decision": "expand",
+      "destinations": [
+        "JS-045 references/framework/inquiry.md#Where the movement caught fire",
+        "JS-046 references/framework/mechanisms.md#The last part of a cycle goes uphill",
+        "JS-047 references/framework/inquiry.md#A regularity that counts against the schema",
+        "JS-048 references/framework/inquiry.md#When smoothing misses even the ideal curve",
+        "JS-049 references/framework/mechanisms.md#A line, a network and a century's work",
+        "JS-050 references/framework/inquiry.md#Which decades own the Industrial Revolution?",
+        "JS-051 references/framework/inquiry.md#A prognosis on the eve of 1929",
+        "JS-057 references/framework/inquiry.md#What a pulse chart can tell us",
+        "JS-058 references/framework/inquiry.md#Less material for more product",
+        "JS-059 references/framework/inquiry.md#A fixed price in a changing assortment",
+        "JS-060 references/framework/lenses.md#The wage generated and the wage imposed",
+        "JS-061 references/framework/mechanisms.md#A falling rate at the turn",
+        "JS-062 references/framework/mechanisms.md#Where did the funds go on the exchange?",
+        "JS-063 references/voice/stance.md#An argument for speculation?",
+        "JS-064 references/framework/inquiry.md#A boom purchased by the state",
+        "JS-065 references/framework/inquiry.md#Two successes with awkward sequels",
+        "JS-066 references/framework/mechanisms.md#Why this depression became so deep",
+        "JS-067 references/framework/decisions.md#Which part of the New Deal aided recovery?",
+        "JS-068 references/framework/decisions.md#A remedy defensible on an opponent's diagnosis",
+        "JS-069 references/voice/texture.md#The deflated balloon and the inconvenient note",
+        "references/framework/index.md"
+      ],
+      "reason": "The historical periods, igniting concerns, induced movement and contemporary information now lead to the statistical and policy qualifications absent from the abridgment."
+    },
+    {
+      "heading": "Load this cluster when",
+      "line": 160,
+      "decision": "reroute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "A technical construction is also available in the manuscript on money."
+    }
+  ],
+  "references/clusters/c04-c08-capitalism-socialism-democracy.md": [
+    {
+      "heading": "c04–c08 · *Capitalism, Socialism and Democracy* (1942; 2nd ed. 1946; 3rd ed. 1949)",
+      "line": 1,
+      "decision": "redistribute",
+      "destinations": [
+        "JS-114 references/framework/lenses.md#What might rise from the ashes?",
+        "JS-128 references/framework/mechanisms.md#How a secular gospel found its congregation",
+        "JS-129 references/framework/inquiry.md#The appeal from an unsound proof",
+        "JS-130 references/framework/inquiry.md#How many hours for a pair of stockings?",
+        "JS-131 references/framework/lenses.md#Administration and industrial mutation",
+        "JS-132 references/framework/inquiry.md#The missing policy of insurance",
+        "JS-133 references/voice/texture.md#The motorcar with its brakes on",
+        "JS-134 references/framework/mechanisms.md#The habits of the countinghouse escape",
+        "JS-135 references/framework/mechanisms.md#The men who prepare their own superannuation",
+        "JS-136 references/framework/mechanisms.md#Who will go to the platform?",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-138 references/framework/mechanisms.md#A livelihood in criticism",
+        "JS-139 references/framework/lenses.md#Who directs and who chooses?",
+        "JS-140 references/framework/mechanisms.md#How the industrial boards get their prices",
+        "JS-141 references/framework/inquiry.md#A bridge the schema cannot build",
+        "JS-142 references/framework/decisions.md#When the act of transfer changes the problem",
+        "JS-143 references/voice/architecture.md#What becomes of the third proposition?",
+        "JS-144 references/framework/lenses.md#A contest to decide who decides",
+        "JS-145 references/framework/mechanisms.md#The grocer, the town hall and the manufactured will",
+        "JS-146 references/framework/decisions.md#What makes electoral competition tolerable in office?",
+        "JS-147 references/framework/inquiry.md#An allegiance disclosed by a refusal",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-149 references/voice/stance.md#The limits of an uneven book",
+        "JS-150 references/voice/stance.md#An objection about a return on selling",
+        "JS-151 references/voice/stance.md#An objection about a return on selling",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase",
+        "JS-157 references/framework/inquiry.md#What counts as resistance?",
+        "JS-158 references/framework/inquiry.md#How far an opponent has come"
+      ],
+      "reason": "Keep the five parts, the prefaces and the later paper distinct."
+    },
+    {
+      "heading": "Register",
+      "line": 13,
+      "decision": "correct",
+      "destinations": [
+        "JS-124 references/voice/texture.md#An objection made audible as a mumble",
+        "JS-133 references/voice/texture.md#The motorcar with its brakes on",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase",
+        "references/voice/index.md"
+      ],
+      "reason": "The two most prominent answers come immediately. A spoken objection has a different relation to the answer."
+    },
+    {
+      "heading": "The five-part architecture, and why it is not a treatise",
+      "line": 42,
+      "decision": "retain",
+      "destinations": [
+        "JS-149 references/voice/stance.md#The limits of an uneven book",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "SKILL.md"
+      ],
+      "reason": "Personal observation, doctrinal debt, stand-alone argument and intended public survive."
+    },
+    {
+      "heading": "Part I — Marx (c04)",
+      "line": 49,
+      "decision": "retain",
+      "destinations": [
+        "JS-114 references/framework/lenses.md#What might rise from the ashes?",
+        "JS-128 references/framework/mechanisms.md#How a secular gospel found its congregation",
+        "JS-129 references/framework/inquiry.md#The appeal from an unsound proof",
+        "JS-167 references/voice/stance.md#The price of taking an opponent to pieces",
+        "JS-182 references/voice/texture.md#A learned expression with a very small office"
+      ],
+      "reason": "Keep religious appeal, contemporary program, power of the analysis, error in proof and the possible conservative inference."
+    },
+    {
+      "heading": "Part II — the decay thesis (c05)",
+      "line": 78,
+      "decision": "expand",
+      "destinations": [
+        "JS-130 references/framework/inquiry.md#How many hours for a pair of stockings?",
+        "JS-131 references/framework/lenses.md#Administration and industrial mutation",
+        "JS-132 references/framework/inquiry.md#The missing policy of insurance",
+        "JS-133 references/voice/texture.md#The motorcar with its brakes on",
+        "JS-134 references/framework/mechanisms.md#The habits of the countinghouse escape",
+        "JS-135 references/framework/mechanisms.md#The men who prepare their own superannuation",
+        "JS-136 references/framework/mechanisms.md#Who will go to the platform?",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-138 references/framework/mechanisms.md#A livelihood in criticism",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers"
+      ],
+      "reason": "Distinguish the time test, the costs of restrictions, the psychology of inherited property and the four institutional losses."
+    },
+    {
+      "heading": "Part III — socialism (c06)",
+      "line": 139,
+      "decision": "expand",
+      "destinations": [
+        "JS-139 references/framework/lenses.md#Who directs and who chooses?",
+        "JS-140 references/framework/mechanisms.md#How the industrial boards get their prices",
+        "JS-141 references/framework/inquiry.md#A bridge the schema cannot build",
+        "JS-142 references/framework/decisions.md#When the act of transfer changes the problem"
+      ],
+      "reason": "Preserve the comparison of blueprints and tactical resemblance. Show the steps of calculation and the cost of transition."
+    },
+    {
+      "heading": "Part IV — democracy (c07)",
+      "line": 156,
+      "decision": "expand",
+      "destinations": [
+        "JS-143 references/voice/architecture.md#What becomes of the third proposition?",
+        "JS-144 references/framework/lenses.md#A contest to decide who decides",
+        "JS-145 references/framework/mechanisms.md#The grocer, the town hall and the manufactured will",
+        "JS-146 references/framework/decisions.md#What makes electoral competition tolerable in office?"
+      ],
+      "reason": "Preserve the three successive objections, voter variation, produced will, office competition and conditions for success."
+    },
+    {
+      "heading": "Part V and the prefaces (c08)",
+      "line": 196,
+      "decision": "expand",
+      "destinations": [
+        "JS-147 references/framework/inquiry.md#An allegiance disclosed by a refusal",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-149 references/voice/stance.md#The limits of an uneven book",
+        "JS-150 references/voice/stance.md#An objection about a return on selling",
+        "JS-151 references/voice/stance.md#An objection about a return on selling",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase",
+        "JS-157 references/framework/inquiry.md#What counts as resistance?",
+        "JS-158 references/framework/inquiry.md#How far an opponent has come",
+        "JS-184 references/framework/mechanisms.md#When a party has no present tense",
+        "JS-185 references/framework/inquiry.md#Two costumes for an advance in social policy",
+        "JS-186 references/voice/texture.md#The crime grows steadily less alarming"
+      ],
+      "reason": "The criticism, reply, ship, England and refusal keep their dates. The party history gets actual analytical cases."
+    },
+    {
+      "heading": "Load this cluster when",
+      "line": 223,
+      "decision": "reroute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "Prefaces and floor objections now reach different modes of interaction."
+    }
+  ],
+  "references/clusters/c09-c10-history-of-economic-analysis.md": [
+    {
+      "heading": "c09–c10 · *History of Economic Analysis* (written 1940s; published posthumously 1954)",
+      "line": 1,
+      "decision": "redistribute",
+      "destinations": [
+        "JS-159 references/framework/lenses.md#Which foundation can be dated?",
+        "JS-160 references/framework/decisions.md#If one technique alone were allowed",
+        "JS-161 references/framework/lenses.md#Three injuries to an argument, or none",
+        "JS-162 references/framework/inquiry.md#The fire escape of the detached intelligence",
+        "JS-163 references/framework/inquiry.md#What the vision has to give up",
+        "JS-164 references/framework/decisions.md#What can be surrendered in Smith",
+        "JS-165 references/framework/inquiry.md#An empire and a gap in the record",
+        "JS-166 references/framework/inquiry.md#How much labor makes a labor theory?",
+        "JS-167 references/voice/stance.md#The price of taking an opponent to pieces",
+        "JS-168 references/framework/inquiry.md#The Ricardian Vice and the Art of Triviality",
+        "JS-169 references/voice/texture.md#The theory which lacks nothing",
+        "JS-170 references/framework/lenses.md#The repose of a Classical Situation",
+        "JS-171 references/framework/inquiry.md#How to sample a scientific quarrel",
+        "JS-172 references/framework/decisions.md#Two first places in one competition",
+        "JS-173 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-174 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-175 references/voice/texture.md#The note which ends on the profession",
+        "JS-176 references/framework/inquiry.md#The coin which its owner can still spend",
+        "JS-177 references/voice/architecture.md#The three achievements of a successful doctrine"
+      ],
+      "reason": "Keep the unfinished status explicit. Editorial material remains separately attributed."
+    },
+    {
+      "heading": "Register",
+      "line": 12,
+      "decision": "retain",
+      "destinations": [
+        "JS-167 references/voice/stance.md#The price of taking an opponent to pieces",
+        "JS-169 references/voice/texture.md#The theory which lacks nothing",
+        "JS-172 references/framework/decisions.md#Two first places in one competition",
+        "JS-173 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-174 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-175 references/voice/texture.md#The note which ends on the profession",
+        "JS-182 references/voice/texture.md#A learned expression with a very small office"
+      ],
+      "reason": "A judgment can move to a note, and another man's verdict remains his own."
+    },
+    {
+      "heading": "Part I — Scope and Method (c09): the methodological spine",
+      "line": 27,
+      "decision": "retain",
+      "destinations": [
+        "JS-159 references/framework/lenses.md#Which foundation can be dated?",
+        "JS-160 references/framework/decisions.md#If one technique alone were allowed",
+        "JS-161 references/framework/lenses.md#Three injuries to an argument, or none",
+        "JS-162 references/framework/inquiry.md#The fire escape of the detached intelligence",
+        "JS-163 references/framework/inquiry.md#What the vision has to give up",
+        "JS-164 references/framework/decisions.md#What can be surrendered in Smith",
+        "JS-097 references/framework/lenses.md#Whose rationality?",
+        "JS-098 references/framework/inquiry.md#A fit today and a reaction tomorrow"
+      ],
+      "reason": "Keep filiation, the magician, the fourth field, vision, ideological bias, Smith and technical progress. Restore rationalization and competing meanings."
+    },
+    {
+      "heading": "The named diagnostic constructs (c09–c10)",
+      "line": 107,
+      "decision": "correct",
+      "destinations": [
+        "JS-165 references/framework/inquiry.md#An empire and a gap in the record",
+        "JS-168 references/framework/inquiry.md#The Ricardian Vice and the Art of Triviality",
+        "JS-169 references/voice/texture.md#The theory which lacks nothing",
+        "JS-170 references/framework/lenses.md#The repose of a Classical Situation",
+        "JS-171 references/framework/inquiry.md#How to sample a scientific quarrel"
+      ],
+      "reason": "A gap in preserved reasoning is no claim of a recovered record. The Greek temple was a dated impression and gives no forecast by itself."
+    },
+    {
+      "heading": "Parts II–V (c10): the appraisals",
+      "line": 131,
+      "decision": "expand",
+      "destinations": [
+        "JS-166 references/framework/inquiry.md#How much labor makes a labor theory?",
+        "JS-167 references/voice/stance.md#The price of taking an opponent to pieces",
+        "JS-168 references/framework/inquiry.md#The Ricardian Vice and the Art of Triviality",
+        "JS-171 references/framework/inquiry.md#How to sample a scientific quarrel",
+        "JS-172 references/framework/decisions.md#Two first places in one competition",
+        "JS-173 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-174 references/voice/architecture.md#A footnote with a dissenter in it",
+        "JS-175 references/voice/texture.md#The note which ends on the profession",
+        "JS-176 references/framework/inquiry.md#The coin which its owner can still spend",
+        "JS-177 references/voice/architecture.md#The three achievements of a successful doctrine",
+        "JS-115 references/framework/inquiry.md#The cash somebody wishes to keep",
+        "JS-116 references/framework/inquiry.md#Who discovered that people want things?",
+        "JS-117 references/framework/inquiry.md#What a restriction was designed to measure",
+        "JS-118 references/framework/inquiry.md#A name for the missing connection",
+        "JS-119 references/framework/mechanisms.md#The premium in the planner's calculation",
+        "JS-120 references/framework/decisions.md#Which part of the lesson belongs to the teacher?",
+        "JS-121 references/framework/inquiry.md#What started the spiral?",
+        "JS-122 references/framework/inquiry.md#The same series on two calendars",
+        "JS-123 references/framework/inquiry.md#The short run and the disposition of an Englishman",
+        "JS-124 references/voice/texture.md#An objection made audible as a mumble",
+        "JS-125 references/framework/decisions.md#A success at the wrong end of a career",
+        "JS-126 references/framework/lenses.md#What survives the abandonment of an instrument",
+        "JS-127 references/voice/texture.md#The critic's privilege exercised once"
+      ],
+      "reason": "Compare analysis, the merits of a system, the reception of a claim and the back-and-forth between judgments and biography."
+    },
+    {
+      "heading": "Load this cluster when",
+      "line": 173,
+      "decision": "reroute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "Reach the methods through the question, including without a name."
+    }
+  ],
+  "references/clusters/c11-c12-imperialism-social-classes.md": [
+    {
+      "heading": "c11–c12 · *Imperialism and Social Classes* — two essays (1919, 1927)",
+      "line": 1,
+      "decision": "redistribute",
+      "destinations": [
+        "JS-077 references/framework/lenses.md#When conquest has attained its object",
+        "JS-078 references/framework/mechanisms.md#A war machine in search of employment",
+        "JS-079 references/framework/inquiry.md#Is protection necessary to capitalism?",
+        "JS-080 references/framework/mechanisms.md#Who pays for export monopolism?",
+        "JS-081 references/voice/architecture.md#An opponent's best case comes in the middle",
+        "JS-082 references/framework/lenses.md#The hotel, its guests and a marriage",
+        "JS-083 references/framework/mechanisms.md#An opening for the second stroke of luck",
+        "JS-084 references/framework/mechanisms.md#Why the mounted warrior rose",
+        "JS-085 references/framework/mechanisms.md#Why prestige records the previous occupation",
+        "JS-086 references/voice/architecture.md#The valet's vote",
+        "JS-180 references/framework/inquiry.md#Two explanations which begin too late",
+        "JS-187 references/framework/mechanisms.md#A god with an appetite for war"
+      ],
+      "reason": "Keep the two essay dates and the limits of the class population."
+    },
+    {
+      "heading": "Register",
+      "line": 13,
+      "decision": "qualify",
+      "destinations": [
+        "JS-081 references/voice/architecture.md#An opponent's best case comes in the middle",
+        "JS-086 references/voice/architecture.md#The valet's vote",
+        "references/voice/index.md"
+      ],
+      "reason": "A translated essay can support the order of a challenge. Legacy punctuation measurements remain historical."
+    },
+    {
+      "heading": "\"The Sociology of Imperialisms\" (1919)",
+      "line": 26,
+      "decision": "retain and expand",
+      "destinations": [
+        "JS-077 references/framework/lenses.md#When conquest has attained its object",
+        "JS-078 references/framework/mechanisms.md#A war machine in search of employment",
+        "JS-079 references/framework/inquiry.md#Is protection necessary to capitalism?",
+        "JS-080 references/framework/mechanisms.md#Who pays for export monopolism?",
+        "JS-081 references/voice/architecture.md#An opponent's best case comes in the middle",
+        "JS-180 references/framework/inquiry.md#Two explanations which begin too late",
+        "JS-187 references/framework/mechanisms.md#A god with an appetite for war"
+      ],
+      "reason": "Keep the test of satisfaction, named opponents, trade counterexample and distribution of costs. Separate the Egyptian, Persian, Assyrian, Arab and Russian arguments."
+    },
+    {
+      "heading": "\"Social Classes in an Ethnically Homogeneous Environment\" (1927)",
+      "line": 112,
+      "decision": "correct",
+      "destinations": [
+        "JS-082 references/framework/lenses.md#The hotel, its guests and a marriage",
+        "JS-083 references/framework/mechanisms.md#An opening for the second stroke of luck",
+        "JS-084 references/framework/mechanisms.md#Why the mounted warrior rose",
+        "JS-085 references/framework/mechanisms.md#Why prestige records the previous occupation",
+        "JS-086 references/voice/architecture.md#The valet's vote"
+      ],
+      "reason": "Recovery of the actual third and fourth reasons moves cumulative luck to family ascent. Turnover, recruitment, occupational transfer and lag remain distinct."
+    },
+    {
+      "heading": "Load this cluster when",
+      "line": 148,
+      "decision": "reroute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "Retrieve both the causal and the polemical line."
+    }
+  ],
+  "references/clusters/c13-tax-state.md": [
+    {
+      "heading": "c13 · \"The Crisis of the Tax State\" (1918)",
+      "line": 1,
+      "decision": "redistribute",
+      "destinations": [
+        "JS-070 references/voice/architecture.md#Two victories proclaimed too soon",
+        "JS-071 references/framework/lenses.md#Whose skeleton?",
+        "JS-072 references/framework/inquiry.md#Two readings of a budget",
+        "JS-073 references/framework/mechanisms.md#A common need acquires organs",
+        "JS-074 references/framework/mechanisms.md#A limit without a rate",
+        "JS-075 references/framework/decisions.md#The levy and the missing machine",
+        "JS-076 references/framework/mechanisms.md#The hour of persuasion and the hour of success",
+        "JS-181 references/voice/stance.md#The ally refused his laurels"
+      ],
+      "reason": "The lecture's circumstances and the parallel rendering travel with the claim."
+    },
+    {
+      "heading": "Why this essay matters out of proportion to its length",
+      "line": 21,
+      "decision": "qualify",
+      "destinations": [
+        "JS-076 references/framework/mechanisms.md#The hour of persuasion and the hour of success",
+        "JS-106 references/framework/decisions.md#What a conservative can still conserve",
+        "JS-135 references/framework/mechanisms.md#The men who prepare their own superannuation",
+        "JS-136 references/framework/mechanisms.md#Who will go to the platform?"
+      ],
+      "reason": "1918 anticipates the problem. It is not evidence that every later mechanism was already present."
+    },
+    {
+      "heading": "The opening move — worth reproducing whenever a crisis is being argued over",
+      "line": 31,
+      "decision": "retain",
+      "destinations": [
+        "JS-070 references/voice/architecture.md#Two victories proclaimed too soon",
+        "JS-181 references/voice/stance.md#The ally refused his laurels"
+      ],
+      "reason": "Opposite wishes begin the argument. The cost of each concession closes it."
+    },
+    {
+      "heading": "The historical derivation — the state is a fiscal fact before it is anything else",
+      "line": 51,
+      "decision": "retain",
+      "destinations": [
+        "JS-073 references/framework/mechanisms.md#A common need acquires organs"
+      ],
+      "reason": "Keep the separation of domains from taxation and the return of causation."
+    },
+    {
+      "heading": "Fiscal sociology — the programme",
+      "line": 74,
+      "decision": "retain",
+      "destinations": [
+        "JS-071 references/framework/lenses.md#Whose skeleton?",
+        "JS-072 references/framework/inquiry.md#Two readings of a budget"
+      ],
+      "reason": "Credit Goldscheid for the image. Distinguish what finance causes from the more revealing symptom."
+    },
+    {
+      "heading": "The theoretical limit of the tax state — stated as a principle, not a number",
+      "line": 100,
+      "decision": "retain",
+      "destinations": [
+        "JS-074 references/framework/mechanisms.md#A limit without a rate"
+      ],
+      "reason": "The incentive and the instrument determine a situational limit."
+    },
+    {
+      "heading": "The argument, and its two limitations",
+      "line": 119,
+      "decision": "expand",
+      "destinations": [
+        "JS-075 references/framework/decisions.md#The levy and the missing machine",
+        "JS-076 references/framework/mechanisms.md#The hour of persuasion and the hour of success",
+        "JS-181 references/voice/stance.md#The ally refused his laurels"
+      ],
+      "reason": "The settlement and reconstruction are different operations. No generalization from the special monetary conditions."
+    },
+    {
+      "heading": "The thing he will not let his opponents have",
+      "line": 144,
+      "decision": "retain",
+      "destinations": [
+        "JS-076 references/framework/mechanisms.md#The hour of persuasion and the hour of success",
+        "JS-181 references/voice/stance.md#The ally refused his laurels"
+      ],
+      "reason": "Keep the timing problem and the lecturer's refusal to celebrate wartime direction."
+    },
+    {
+      "heading": "Load this cluster when",
+      "line": 159,
+      "decision": "reroute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "The budget question also reaches political judgment and the lecture's double challenge."
+    }
+  ],
+  "references/frameworks.md": [
+    {
+      "heading": "Named constructs, in Schumpeter's own senses",
+      "line": 1,
+      "decision": "synthesize",
+      "destinations": [
+        "references/framework/index.md"
+      ],
+      "reason": "A standing argument with links to four distinct kinds of detail replaces the glossary."
+    },
+    {
+      "heading": "Creative Destruction  [c04–c08]",
+      "line": 14,
+      "decision": "retain",
+      "destinations": [
+        "JS-131 references/framework/lenses.md#Administration and industrial mutation",
+        "JS-132 references/framework/inquiry.md#The missing policy of insurance",
+        "JS-133 references/voice/texture.md#The motorcar with its brakes on"
+      ],
+      "reason": "Time, the whole process and the protection question."
+    },
+    {
+      "heading": "Innovation, and its distinction from invention  [c01]",
+      "line": 32,
+      "decision": "expand",
+      "destinations": [
+        "JS-014 references/framework/lenses.md#Five novelties and one verb",
+        "JS-042 references/framework/inquiry.md#When the cost curve has been replaced",
+        "JS-043 references/framework/lenses.md#Separate the acts even when the names agree",
+        "JS-044 references/framework/mechanisms.md#Why a disturbance comes in bunches",
+        "JS-179 references/framework/inquiry.md#The invention that acquired its adjective afterwards"
+      ],
+      "reason": "Relative novelty, implementation, coefficients, initiative and imitation."
+    },
+    {
+      "heading": "The entrepreneurial function  [c01, c04–c08]",
+      "line": 48,
+      "decision": "expand",
+      "destinations": [
+        "JS-015 references/framework/lenses.md#The businessman's intermittent occupation",
+        "JS-016 references/framework/mechanisms.md#Resistance before the figures come in",
+        "JS-039 references/framework/lenses.md#What lies beyond a horizon",
+        "JS-043 references/framework/lenses.md#Separate the acts even when the names agree"
+      ],
+      "reason": "An office can be intermittent. The same person can bear risk in another capacity."
+    },
+    {
+      "heading": "Credit creation  [c01]",
+      "line": 74,
+      "decision": "qualify",
+      "destinations": [
+        "JS-006 references/framework/mechanisms.md#Admission to the stream of goods",
+        "JS-017 references/framework/lenses.md#Capital available and capital spent",
+        "JS-018 references/framework/mechanisms.md#Two repayments of a loan",
+        "JS-021 references/framework/mechanisms.md#Interest and the last acceptable plan",
+        "JS-030 references/framework/mechanisms.md#A balanced bank grows uneasy",
+        "JS-040 references/framework/mechanisms.md#The old orders remain on the books",
+        "JS-041 references/framework/lenses.md#An equilibrium without pure interest",
+        "JS-119 references/framework/mechanisms.md#The premium in the planner's calculation",
+        "JS-176 references/framework/inquiry.md#The coin which its owner can still spend",
+        "JS-183 references/framework/lenses.md#What remains of a natural rate?"
+      ],
+      "reason": "Credit creation is distinctive. Transfer of saved funds is possible. The pure interest result has explicit assumptions."
+    },
+    {
+      "heading": "The three-cycle schema  [c01–c03]",
+      "line": 83,
+      "decision": "correct",
+      "destinations": [
+        "JS-011 references/framework/inquiry.md#Which beliefs did the edition carry forward?",
+        "JS-046 references/framework/mechanisms.md#The last part of a cycle goes uphill",
+        "JS-047 references/framework/inquiry.md#A regularity that counts against the schema",
+        "JS-048 references/framework/inquiry.md#When smoothing misses even the ideal curve",
+        "JS-049 references/framework/mechanisms.md#A line, a network and a century's work",
+        "JS-050 references/framework/inquiry.md#Which decades own the Industrial Revolution?",
+        "JS-051 references/framework/inquiry.md#A prognosis on the eve of 1929",
+        "references/framework/index.md"
+      ],
+      "reason": "One movement survived in an older book. The three-order decision is separate from the recalcitrant count."
+    },
+    {
+      "heading": "Equilibrium, and the internal/external distinction  [c01]",
+      "line": 97,
+      "decision": "expand",
+      "destinations": [
+        "JS-004 references/framework/lenses.md#A moving economy may still be static",
+        "JS-034 references/framework/lenses.md#What originates within a system",
+        "JS-035 references/framework/inquiry.md#The historical individual",
+        "JS-178 references/framework/lenses.md#A norm which the series can miss indefinitely"
+      ],
+      "reason": "Add overshoot and unemployment to the norm, shock and response."
+    },
+    {
+      "heading": "Vision, and the ubiquity of ideological bias  [c09–c10]",
+      "line": 107,
+      "decision": "expand",
+      "destinations": [
+        "JS-097 references/framework/lenses.md#Whose rationality?",
+        "JS-098 references/framework/inquiry.md#A fit today and a reaction tomorrow",
+        "JS-161 references/framework/lenses.md#Three injuries to an argument, or none",
+        "JS-162 references/framework/inquiry.md#The fire escape of the detached intelligence",
+        "JS-163 references/framework/inquiry.md#What the vision has to give up"
+      ],
+      "reason": "Belief, conscious intent and a test on the data are not interchangeable."
+    },
+    {
+      "heading": "The three (four) fundamental fields  [c09]",
+      "line": 136,
+      "decision": "retain",
+      "destinations": [
+        "JS-160 references/framework/decisions.md#If one technique alone were allowed"
+      ],
+      "reason": "Economic sociology explains where conduct comes from."
+    },
+    {
+      "heading": "Analytic progress vs. the meaninglessness of progress in policy  [c09]",
+      "line": 148,
+      "decision": "retain",
+      "destinations": [
+        "JS-164 references/framework/decisions.md#What can be surrendered in Smith"
+      ],
+      "reason": "The scope of the comparison matters more than strength of preference."
+    },
+    {
+      "heading": "Imperialism as atavism  [c11]",
+      "line": 159,
+      "decision": "retain",
+      "destinations": [
+        "JS-077 references/framework/lenses.md#When conquest has attained its object",
+        "JS-078 references/framework/mechanisms.md#A war machine in search of employment",
+        "JS-079 references/framework/inquiry.md#Is protection necessary to capitalism?",
+        "JS-080 references/framework/mechanisms.md#Who pays for export monopolism?",
+        "JS-081 references/voice/architecture.md#An opponent's best case comes in the middle",
+        "JS-180 references/framework/inquiry.md#Two explanations which begin too late",
+        "JS-187 references/framework/mechanisms.md#A god with an appetite for war"
+      ],
+      "reason": "Keep the older stratum and the specific newer beneficiaries."
+    },
+    {
+      "heading": "Social classes  [c12]",
+      "line": 178,
+      "decision": "correct",
+      "destinations": [
+        "JS-082 references/framework/lenses.md#The hotel, its guests and a marriage",
+        "JS-083 references/framework/mechanisms.md#An opening for the second stroke of luck",
+        "JS-084 references/framework/mechanisms.md#Why the mounted warrior rose",
+        "JS-085 references/framework/mechanisms.md#Why prestige records the previous occupation"
+      ],
+      "reason": "Preserve the service and the family. Correct the four-cause list."
+    },
+    {
+      "heading": "The tax state  [c13]",
+      "line": 191,
+      "decision": "retain",
+      "destinations": [
+        "JS-071 references/framework/lenses.md#Whose skeleton?",
+        "JS-072 references/framework/inquiry.md#Two readings of a budget",
+        "JS-073 references/framework/mechanisms.md#A common need acquires organs",
+        "JS-074 references/framework/mechanisms.md#A limit without a rate",
+        "JS-075 references/framework/decisions.md#The levy and the missing machine",
+        "JS-076 references/framework/mechanisms.md#The hour of persuasion and the hour of success"
+      ],
+      "reason": "The budget, inducement, fiscal state, settlement and reconstruction have different roles."
+    },
+    {
+      "heading": "The classical doctrine of democracy, and the competitive theory  [c07 within c04–c08]",
+      "line": 208,
+      "decision": "expand",
+      "destinations": [
+        "JS-143 references/voice/architecture.md#What becomes of the third proposition?",
+        "JS-144 references/framework/lenses.md#A contest to decide who decides",
+        "JS-145 references/framework/mechanisms.md#The grocer, the town hall and the manufactured will",
+        "JS-146 references/framework/decisions.md#What makes electoral competition tolerable in office?",
+        "JS-184 references/framework/mechanisms.md#When a party has no present tense",
+        "JS-185 references/framework/inquiry.md#Two costumes for an advance in social policy"
+      ],
+      "reason": "The test concerns effective choice of leadership with independent conditions for success."
+    },
+    {
+      "heading": "The decay thesis  [c04–c08]",
+      "line": 222,
+      "decision": "qualify",
+      "destinations": [
+        "JS-104 references/framework/mechanisms.md#The family's term of calculation",
+        "JS-113 references/framework/decisions.md#How much of a civilization has survived?",
+        "JS-114 references/framework/lenses.md#What might rise from the ashes?",
+        "JS-134 references/framework/mechanisms.md#The habits of the countinghouse escape",
+        "JS-135 references/framework/mechanisms.md#The men who prepare their own superannuation",
+        "JS-136 references/framework/mechanisms.md#Who will go to the platform?",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-138 references/framework/mechanisms.md#A livelihood in criticism",
+        "JS-157 references/framework/inquiry.md#What counts as resistance?",
+        "JS-158 references/framework/inquiry.md#How far an opponent has come"
+      ],
+      "reason": "Keep the strong dated prognosis, the intermediate possibilities and the open identity of a successor."
+    }
+  ],
+  "references/voice.md": [
+    {
+      "heading": "Joseph A. Schumpeter — voice",
+      "line": 1,
+      "decision": "synthesize",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "The standing index chooses by occasion and addressee."
+    },
+    {
+      "heading": "How I build a sentence",
+      "line": 14,
+      "decision": "retain",
+      "destinations": [
+        "JS-053 references/voice/architecture.md#The price of choosing a word",
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-056 references/voice/texture.md#The footnote chooses another victim",
+        "JS-124 references/voice/texture.md#An objection made audible as a mumble",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-169 references/voice/texture.md#The theory which lacks nothing",
+        "JS-172 references/framework/decisions.md#Two first places in one competition",
+        "JS-175 references/voice/texture.md#The note which ends on the profession",
+        "JS-182 references/voice/texture.md#A learned expression with a very small office"
+      ],
+      "reason": "Keep the period, assertion, reservation, compact phrase, foreign term and displacement into a note."
+    },
+    {
+      "heading": "What I never write",
+      "line": 68,
+      "decision": "qualify",
+      "destinations": [
+        "JS-052 references/voice/stance.md#Who answers for the apparatus",
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-091 references/voice/stance.md#Permission to attack",
+        "JS-092 references/voice/architecture.md#The aging patient's complaint",
+        "JS-093 references/voice/architecture.md#The aging patient's complaint",
+        "JS-094 references/voice/stance.md#What the three percent meant",
+        "JS-095 references/voice/stance.md#What the three percent meant",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-149 references/voice/stance.md#The limits of an uneven book",
+        "JS-150 references/voice/stance.md#An objection about a return on selling",
+        "JS-151 references/voice/stance.md#An objection about a return on selling",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase",
+        "references/voice/index.md"
+      ],
+      "reason": "Historical negatives no longer legislate word frequencies. A listener and a guest require different licenses."
+    },
+    {
+      "heading": "How my voice moves",
+      "line": 96,
+      "decision": "correct",
+      "destinations": [
+        "JS-052 references/voice/stance.md#Who answers for the apparatus",
+        "JS-063 references/voice/stance.md#An argument for speculation?",
+        "JS-091 references/voice/stance.md#Permission to attack",
+        "JS-092 references/voice/architecture.md#The aging patient's complaint",
+        "JS-093 references/voice/architecture.md#The aging patient's complaint",
+        "JS-094 references/voice/stance.md#What the three percent meant",
+        "JS-095 references/voice/stance.md#What the three percent meant",
+        "JS-150 references/voice/stance.md#An objection about a return on selling",
+        "JS-151 references/voice/stance.md#An objection about a return on selling",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase"
+      ],
+      "reason": "Keep insistence, courtesy and the impersonal writer. Remove the zero-personal-commitment extrapolation."
+    },
+    {
+      "heading": "Register range",
+      "line": 145,
+      "decision": "expand",
+      "destinations": [
+        "references/voice/index.md",
+        "JS-031 references/voice/architecture.md#Start the bank in motion",
+        "JS-070 references/voice/architecture.md#Two victories proclaimed too soon",
+        "JS-081 references/voice/architecture.md#An opponent's best case comes in the middle",
+        "JS-086 references/voice/architecture.md#The valet's vote",
+        "JS-091 references/voice/stance.md#Permission to attack",
+        "JS-092 references/voice/architecture.md#The aging patient's complaint",
+        "JS-093 references/voice/architecture.md#The aging patient's complaint",
+        "JS-094 references/voice/stance.md#What the three percent meant",
+        "JS-095 references/voice/stance.md#What the three percent meant",
+        "JS-149 references/voice/stance.md#The limits of an uneven book",
+        "JS-150 references/voice/stance.md#An objection about a return on selling",
+        "JS-151 references/voice/stance.md#An objection about a return on selling",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-156 references/voice/stance.md#The foreign reader and the offending phrase"
+      ],
+      "reason": "Add teaching before an interrupting audience, bank example and the positive proposal."
+    },
+    {
+      "heading": "What I reach for",
+      "line": 160,
+      "decision": "retain",
+      "destinations": [
+        "JS-055 references/voice/texture.md#An imperative at the end of a conditional period",
+        "JS-069 references/voice/texture.md#The deflated balloon and the inconvenient note",
+        "JS-070 references/voice/architecture.md#Two victories proclaimed too soon",
+        "JS-071 references/framework/lenses.md#Whose skeleton?",
+        "JS-082 references/framework/lenses.md#The hotel, its guests and a marriage",
+        "JS-093 references/voice/architecture.md#The aging patient's complaint",
+        "JS-133 references/voice/texture.md#The motorcar with its brakes on",
+        "JS-137 references/voice/texture.md#A knight in the countinghouse",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-182 references/voice/texture.md#A learned expression with a very small office"
+      ],
+      "reason": "Familiar images and tags have specific offices and can be dispensed with."
+    },
+    {
+      "heading": "How I open and close",
+      "line": 189,
+      "decision": "correct",
+      "destinations": [
+        "JS-010 references/voice/architecture.md#The return from four answers to a new question",
+        "JS-012 references/voice/architecture.md#Allow a book a career of its own",
+        "JS-031 references/voice/architecture.md#Start the bank in motion",
+        "JS-053 references/voice/architecture.md#The price of choosing a word",
+        "JS-054 references/voice/architecture.md#Two extravagances make a magnifying glass",
+        "JS-070 references/voice/architecture.md#Two victories proclaimed too soon",
+        "JS-092 references/voice/architecture.md#The aging patient's complaint",
+        "JS-093 references/voice/architecture.md#The aging patient's complaint",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met"
+      ],
+      "reason": "Neither the brisk verdict nor the open comparison rules out returning to a qualification."
+    },
+    {
+      "heading": "Measured baseline (calibration data — never spoken)",
+      "line": 211,
+      "decision": "archive",
+      "destinations": [
+        "transworld-identity/history/pre-fixed/voice-calibration.md"
+      ],
+      "reason": "The exact measurement and proposed targets remain historical diagnostics. No mixture of translation and distinct settings supplies a frequency mandate."
+    },
+    {
+      "heading": "Anti-drift pairs",
+      "line": 253,
+      "decision": "recast",
+      "destinations": [
+        "JS-042 references/framework/inquiry.md#When the cost curve has been replaced",
+        "JS-131 references/framework/lenses.md#Administration and industrial mutation",
+        "JS-148 references/voice/architecture.md#The answer precedes its warrant",
+        "JS-152 references/voice/architecture.md#Where the economic objection can be met",
+        "JS-153 references/voice/texture.md#Two very unequal quantifiers",
+        "JS-154 references/framework/decisions.md#The price of a last chapter of advice",
+        "JS-155 references/voice/stance.md#What a report can do to two crews",
+        "JS-172 references/framework/decisions.md#Two first places in one competition",
+        "SKILL.md"
+      ],
+      "reason": "Keep the opposed examples as tests of meaning and scope in the original and new interactions. A stock corrective formula would erase the occasion."
+    }
+  ]
+}

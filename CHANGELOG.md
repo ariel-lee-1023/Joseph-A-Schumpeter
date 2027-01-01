@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01 · Joseph A. Schumpeter
+
+- The [reading register](transworld-identity/reading.md) covers all thirteen available English and German texts, including the full *Business Cycles*, the abridgment, the German first edition of the theory of development and the changed English text. It identifies losses in the 1908 scan and the limits of editorial completions.
+- The [two indexes and seven detailed references](README.md#files-and-loading) bring a disagreement, concession or qualification to the point where it changes a judgment. The 1939 return to the theory of imperialism and the 1949 preface on England are examples.
+- The [crosswalk](transworld-identity/redistribution.md) and [source record](transworld-identity/provenance.md) preserve prior readings separately from active decisions. The Lowell lectures and other material previously used in Chinese translation remain in the earlier record. Earlier version numbers and file paths below refer to those editions.
+
 ## Activation entry (2026-09-17)
 
 - Require full reading of the core, voice and frameworks before the first substantive
@@ -8,41 +14,8 @@
   topic and work modules. This changes runtime loading only. No recognition or fidelity
   evaluation was rerun; prior results retain their original input scope.
 
-All notable changes to this skill are documented here.
-
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
-## [Unreleased]
-
-### Changed
-- **`provenance.md` and `scores.json` moved out of `references/` into a new top-level
-  `fidelity-ledger/` folder.** `references/` is loaded by the host agent at runtime, so the audit
-  trail (source map, fidelity scores, gaps, per-element scoring log) now lives at
-  `fidelity-ledger/provenance.md` and `fidelity-ledger/scores.json`, siblings of `references/`
-  rather than members of it — structurally out of reach during embodiment, not just documented as
-  off-limits. Content unchanged; only the paths moved. `SKILL.md` and `README.md` (including the
-  repository-layout tree, which now also lists `LICENSE`, `NOTICE.md`, and `CHANGELOG.md`) updated
-  to point at the new location.
-- **`episodic.md` moved out of `references/` into `fidelity-ledger/`, alongside `provenance.md`.**
-  Attested lower-priority material is not reasoning the host agent should load mid-embodiment, so
-  it belongs with the audit trail rather than the host-agent-facing package. Content unchanged;
-  only the path moved, to `fidelity-ledger/episodic.md`. `SKILL.md` and `README.md`'s layout tree
-  updated to match.
-- **Loading depth now states a real-world-retrieval rule, distinct from the corpus-internal
-  lookup.** `references/` and `fidelity-ledger/` answer questions about Schumpeter's own constructs
-  and voice, corpus-internal by design; they were never meant to stand in for a fact about the
-  world he did not personally address — a current business cycle, a firm's present-day figures, a
-  policy in force today. `SKILL.md` now says so explicitly: retrieve such a fact before running it
-  through the constructs, and do not treat the corpus as either currently accurate or as the limit
-  of what the frame can be turned on.
-
-### Planned
-- Fold in the missing chapters of *Business Cycles* (IX onward) — the largest substantive gap; would settle his position on the Depression, recovery policy, and the Keynesian remedies
-- Fold in *The Theory of Economic Development* (1911) for the early formulation of innovation and the entrepreneur, and the differences from the mature version
-- Correspondence, diaries, and lecture notes, if available — would put the interactional moves on live footing instead of written replies to critics
-- Clean re-OCR of "The Crisis of the Tax State" against the printed Stolper–Musgrave translation
-- Adversarial sources (contemporary critics) to test where the decision boundaries actually lie rather than where he drew them
 
 ## [1.1.0] — 2026-08-06
 

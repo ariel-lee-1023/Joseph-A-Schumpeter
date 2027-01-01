@@ -1,0 +1,582 @@
+{
+  "numbering": "One-based physical lines of the UTF-8 supplied Markdown including blank lines. Files 1–13 read in sequence in full, including apparatus. Each locator in the map bounds its own evidence. Paper and scan gaps are identified in the reading notes. File 14 and its 19 records are inherited metadata only.",
+  "files": {
+    "6": {
+      "file": "Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie.md",
+      "sha256": "05f9918205176a02b58d565522b78504e37f8f733f59dd7df5fb2929d082a87e",
+      "lines": 28211,
+      "origin": "first additions",
+      "companion": "Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie.pdf",
+      "companion_sha256": "dc58293b425cb004d5581a61f3bc84f804d2c9144c4c8991c5598b253d5f1620",
+      "split_count": 28
+    },
+    "13": {
+      "file": "Theorie der wirtschaftlichen Entwicklung - Erstausgabe 1912.md",
+      "sha256": "9748b27c35b18e95828a39b04fb5850a6157c44fb4e31c62c9b40c77d94b6a29",
+      "lines": 22012,
+      "origin": "first additions",
+      "companion": "Theorie der wirtschaftlichen Entwicklung - Erstausgabe 1912.pdf",
+      "companion_sha256": "50e4076b569c87b7267a87516e80c00cec5c141e1825563c4e2584da2598760f",
+      "split_count": 8
+    },
+    "11": {
+      "file": "The Theory of Economic Development.md",
+      "sha256": "aa142e1b24877f64b53c1607f22e5ac5a4e1b650cf56f7f2b2a16b18ec36a12a",
+      "lines": 2274,
+      "origin": "earlier collection"
+    },
+    "7": {
+      "file": "Economic Doctrine and Method.md",
+      "sha256": "a8292db361c3af51e0cfbb4d89bbf053858a5860398e01a0f963c77a0a0c186a",
+      "lines": 2703,
+      "origin": "first additions",
+      "companion": "Economic Doctrine and Method.pdf",
+      "companion_sha256": "3e0913edc3d850ad53c748cb6f257cb0574d6b04be087072fcbf2c18a84870b7",
+      "split_count": 7
+    },
+    "5": {
+      "file": "Das Wesen des Geldes (2008).md",
+      "sha256": "63c120a5622d7bc04a0060783260351346ce0811fbabe283d06973fd27994e76",
+      "lines": 9466,
+      "origin": "second additions",
+      "companion": "Das Wesen des Geldes (2008).pdf",
+      "companion_sha256": "d6f2c60bc8c0918757aa407fa244513411fe12b4b97e5686ea9bcf0190d63432",
+      "split_count": 15
+    },
+    "1": {
+      "file": "BUSINESS-CYCLES-A-Theoretical-Historical-and-Statistical-Analysis-of-the-Capital.md",
+      "sha256": "37cccc84ae56e996758579da73f6f23b91df2490fde1fb4eaf5048b982076386",
+      "lines": 4816,
+      "origin": "earlier collection"
+    },
+    "2": {
+      "file": "Business Cycles - Volume 1.md",
+      "sha256": "5bc701eb4b0b9cd2c158777e0c06fc14abcc08d5c8dccd00b9ad4ba572d14c4c",
+      "lines": 23435,
+      "origin": "first additions",
+      "companion": "Business Cycles - Volume 1.pdf",
+      "companion_sha256": "1af70c2019d651cb8ef4b581c3a34dc23bfc3fcf611304bbe42ff8aafba42009",
+      "split_count": 8
+    },
+    "3": {
+      "file": "Business Cycles - Volume 2.md",
+      "sha256": "766f841b87f68d04f05bd063c44416de7ef7ff56145d7917f3e38c63ec197c82",
+      "lines": 33320,
+      "origin": "first additions",
+      "companion": "Business Cycles - Volume 2.pdf",
+      "companion_sha256": "7687af10fd19d9cb7296c8229053b1eb72601d6fac6bcadd40f6b824eb3205f3",
+      "split_count": 10
+    },
+    "12": {
+      "file": "The-Crisis-of-the-Tax-State.md",
+      "sha256": "e594dc309bf5c4a0eb0bfd86a59060f8f2ac3ed317f32978a934401ba5b7538f",
+      "lines": 675,
+      "origin": "earlier collection"
+    },
+    "9": {
+      "file": "Imperialism-and-Social-Classes-Joseph-Schumpeter-Intro-Bert-Hoselitz.md",
+      "sha256": "1e88254421e5dcbed9f4888d2a40e03ab2d9356816fef058bf5ba28b51238c92",
+      "lines": 1730,
+      "origin": "earlier collection"
+    },
+    "14": {
+      "file": "資本主義經濟學及其社會學 = The Economics And Sociology Of Capitalism (約瑟夫 · 熊彼德 (Joseph A. Schumpeter) etc.).md",
+      "sha256": "93eb8521ad1e6d67dfcdbb43acbb21498559053482277397c2e2930027f07764",
+      "lines": 22457,
+      "origin": "earlier collection"
+    },
+    "10": {
+      "file": "Ten Great Economists - From Marx to Keynes.md",
+      "sha256": "fd56cc71e76e49178383281accc585aaddd64a28f3d869f45d2304c952437d70",
+      "lines": 5088,
+      "origin": "first additions",
+      "companion": "Ten Great Economists - From Marx to Keynes.pdf",
+      "companion_sha256": "474d52424b7c39ea1351d36eb483493b3e307903f3a784ace682c9030c8b1b58",
+      "split_count": 14
+    },
+    "4": {
+      "file": "Capitalism-Socialism-and-Democracy-Joseph-A-Schumpeter.md",
+      "sha256": "fc2c4cd56ab8730f93902410883abca38dea882b7263189eec1863c9b1d02552",
+      "lines": 5298,
+      "origin": "earlier collection"
+    },
+    "8": {
+      "file": "HISTORY-OF-ECONOMIC-ANALYSIS-JOSEPH-ASCHUMPETER.md",
+      "sha256": "d3db94271aab307160b0dd99d77f569831f3257e0a6b67dce7ef4303f2123cb2",
+      "lines": 18379,
+      "origin": "earlier collection"
+    }
+  },
+  "works": [
+    {
+      "id": "WN",
+      "file_id": "6",
+      "title": "Theoretische Nationalökonomie",
+      "edition": "Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie, 1908, German",
+      "situation": "Demarcating pure theory in a dispute over its method",
+      "audience": "Economists and critics of individualism",
+      "limits": "German scan with repeated, clipped and missing leaves. Readable text throughout, with missing print reported in reading.md. English versions of the German passages are reconstructions.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "E1",
+      "file_id": "13",
+      "title": "Entwicklung, first edition",
+      "edition": "Theorie der wirtschaftlichen Entwicklung, German first edition, Duncker & Humblot, Leipzig. 1911 cover, July 1911 preface, title dated 1912, first publication in autumn 1911 per the author in 1934.",
+      "situation": "Early account of the process and its extension to cultural change",
+      "audience": "Readers of the first edition",
+      "limits": "The original II, VI and VII belong here. Distinguish their claims and sequence from the English volume. German OCR with hyphenation and damaged notes.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "EO",
+      "file_id": "11",
+      "title": "Development, Opie",
+      "edition": "The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "situation": "English presentation of an earlier system with a retrospective preface",
+      "audience": "English readers and critics of the German editions",
+      "limits": "Opie from the 1926 second German edition. II and VI rewritten, VII omitted in that edition. Translation also drops appendices and other text. Separate the 1934 reassessment from the retained argument and the English translation from the author’s own diction.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "MD",
+      "file_id": "7",
+      "title": "Economic Doctrine and Method",
+      "edition": "R. Aris trans., Oxford University Press, 1954, early German sketch with bibliographic horizon 1912",
+      "situation": "A first historical sorting of tools and disputes",
+      "audience": "Students of economics and its methodological quarrels",
+      "limits": "Doctrinal horizons differ from the later History. Aris supplies the English.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "WG",
+      "file_id": "5",
+      "title": "Das Wesen des Geldes",
+      "edition": "German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers",
+      "audience": "Advanced students of money and credit",
+      "limits": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "BA",
+      "file_id": "1",
+      "title": "Cycles, Fels abridgment",
+      "edition": "Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "situation": "A theoretical and US historical selection from the economic treatise",
+      "audience": "Readers of an abridged edition",
+      "limits": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "B1",
+      "file_id": "2",
+      "title": "Cycles I",
+      "edition": "Business Cycles, first volume, McGraw-Hill, 1939",
+      "situation": "Construction and historical trial of a model of economic evolution",
+      "audience": "Economists, historians, statisticians and willing general readers",
+      "limits": "The choices of approximation remain provisional. OCR of statistical material and italics is noisy.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "B2",
+      "file_id": "3",
+      "title": "Cycles II",
+      "edition": "Business Cycles, second volume, McGraw-Hill, 1939",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s",
+      "audience": "Readers testing the schema against time series and institutions",
+      "limits": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "TS",
+      "file_id": "12",
+      "title": "Crisis of the Tax State",
+      "edition": "1918, expanded lecture, W. F. Stolper and R. A. Musgrave trans.",
+      "situation": "War finance, postwar Austria and fiscal sociology",
+      "audience": "A Viennese sociological audience and readers disputing reconstruction",
+      "limits": "Enlarged 1918 essay in translation. Disordered text checked against scan where needed. Editorial notes and later events do not belong to the lecture. Use the argument and turn of address, with no inference to original English diction.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "IM",
+      "file_id": "9",
+      "title": "Sociology of Imperialisms",
+      "edition": "1919 essay in Imperialism and Social Classes, Heinz Norden trans., introduction by Bert Hoselitz. English translation 1951, first Meridian printing 1955, ninth printing December 1966.",
+      "situation": "Historical explanation of expansion in debate with accounts from current advantage",
+      "audience": "Critics of empire and rival sociologists",
+      "limits": "The historical examples are the essay's comparative interpretations. Translation and broken lines limit claims about wording.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "SC",
+      "file_id": "9",
+      "title": "Social Classes",
+      "edition": "1927 essay on an ethnically homogeneous environment in Imperialism and Social Classes, Heinz Norden trans.. English translation 1951, first Meridian printing 1955, ninth printing December 1966.",
+      "situation": "Class position and movement among families and ranks",
+      "audience": "Students of comparative social structure",
+      "limits": "The restricted population and changing legal institutions matter. The inquiry reports a period's typology, in translation.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C1",
+      "file_id": "14",
+      "title": "Tax State, Chinese parallel",
+      "edition": "I, 1918, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "What the state can take and what it reveals",
+      "audience": "Readers of the tax state essay",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Parallel of TS. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C2",
+      "file_id": "14",
+      "title": "Imperialisms, Chinese parallel",
+      "edition": "II, 1919, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Coalition of special interests and older strata",
+      "audience": "Critics of the imperialism thesis",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Parallel of IM. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C3",
+      "file_id": "14",
+      "title": "Max Weber's Work",
+      "edition": "III, 1920, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Remembrance and appraisal of a colleague",
+      "audience": "Economists and readers of the Austrian periodical",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C4",
+      "file_id": "14",
+      "title": "Classes, Chinese parallel",
+      "edition": "IV, 1927, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Social ascent and the knightly class",
+      "audience": "Readers comparing ranks and families",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Parallel of SC. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C5",
+      "file_id": "14",
+      "title": "Recent Developments of Political Economy",
+      "edition": "V, probably Osaka–Kobe, 1931, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Survey of what counts as a school",
+      "audience": "An audience hearing a foreign economist on his discipline",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C6",
+      "file_id": "14",
+      "title": "Can Capitalism Survive?, discussion",
+      "edition": "VI, tentatively Washington, 1936, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Lecture with questions from Ezekiel and the floor",
+      "audience": "A general audience capable of contesting the argument",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Imperfect uncorrected transcription, with two additional exchanges available as editorial report only. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C7",
+      "file_id": "14",
+      "title": "Meaning of Rationality",
+      "edition": "VII, 1940 draft, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "What a rational reconstruction can explain",
+      "audience": "Social scientists debating assumptions about action",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Incomplete draft. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C8",
+      "file_id": "14",
+      "title": "Lowell I, social structure",
+      "edition": "VIII.1, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Opening historical interpretation",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C9",
+      "file_id": "14",
+      "title": "Lowell II, postwar adaptation",
+      "edition": "VIII.2, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Retrospect on the 1920s",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C10",
+      "file_id": "14",
+      "title": "Lowell III, the slump",
+      "edition": "VIII.3, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Impact of the depression",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C11",
+      "file_id": "14",
+      "title": "Lowell IV, investment and planning",
+      "edition": "VIII.4, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Investment and unemployment in the 1930s",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C12",
+      "file_id": "14",
+      "title": "Lowell V, fiscal and monetary policy",
+      "edition": "VIII.5, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Finance and the sequence of measures",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C13",
+      "file_id": "14",
+      "title": "Lowell VI, fertility",
+      "edition": "VIII.6, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Population and the family's internal calculus",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C14",
+      "file_id": "14",
+      "title": "Lowell VII, trade",
+      "edition": "VIII.7, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "National policy and international trade",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C15",
+      "file_id": "14",
+      "title": "Lowell VIII, American prospects",
+      "edition": "VIII.8, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Closing conditional survey",
+      "audience": "Public lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C16",
+      "file_id": "14",
+      "title": "Future of Private Enterprise",
+      "edition": "IX, Montreal, November 1945, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Address to a business association",
+      "audience": "Defenders of private enterprise",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C17",
+      "file_id": "14",
+      "title": "Plan for the Study of Entrepreneurship",
+      "edition": "X, probably 1946, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Comment on Cole's initiative",
+      "audience": "Researchers preparing an economic history project",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C18",
+      "file_id": "14",
+      "title": "Wage and Tax Policy",
+      "edition": "XI, Mexico City, January 1948, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Five related lecture texts on social transition",
+      "audience": "University economics audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "C19",
+      "file_id": "14",
+      "title": "American Institutions and Economic Progress",
+      "edition": "XII, scheduled for January 1950, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "situation": "Undelivered syllabus for six lectures",
+      "audience": "Prospective Chicago lecture audience",
+      "limits": "Historical selection in translation only. Not reread or used in the active package. Earlier limit recorded as follows. Outline only, no claims of delivery or spoken closure. Chinese OCR, used for argument and turn structure only.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "MX",
+      "file_id": "10",
+      "title": "Karl Marx (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 1",
+      "situation": "Appraising the outcome of capitalist breakdown",
+      "audience": "Economists reading a portrait of Karl Marx",
+      "limits": "The editor substituted Part I of Capitalism, Socialism and Democracy. One text. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "WA",
+      "file_id": "10",
+      "title": "Léon Walras (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 2",
+      "situation": "Appraising the structure of an unfamiliar theory",
+      "audience": "Economists reading a portrait of Léon Walras",
+      "limits": "German original in translation. No English texture inferred.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "ME",
+      "file_id": "10",
+      "title": "Carl Menger (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 3",
+      "situation": "Appraising where a discovery begins",
+      "audience": "Economists reading a portrait of Carl Menger",
+      "limits": "German original in translation. No English texture inferred.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "MA",
+      "file_id": "10",
+      "title": "Alfred Marshall (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 4",
+      "situation": "Appraising the strategy of approximation",
+      "audience": "Economists reading a portrait of Alfred Marshall",
+      "limits": "Jubilee appraisal of the Principles. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "PA",
+      "file_id": "10",
+      "title": "Vilfredo Pareto (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 5",
+      "situation": "Appraising theories of belief and social cohesion",
+      "audience": "Economists reading a portrait of Vilfredo Pareto",
+      "limits": "Centenary assessment, including a deliberately sharpened version of the argument. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "BB",
+      "file_id": "10",
+      "title": "Eugen von Böhm-Bawerk (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 6",
+      "situation": "Appraising a reconstruction of the interest argument",
+      "audience": "Economists reading a portrait of Eugen von Böhm-Bawerk",
+      "limits": "Haberler and Zassenhaus cut the German essay by about half. The exposition of a rival proof is a distinct attribution. No English texture inferred.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "TA",
+      "file_id": "10",
+      "title": "Frank William Taussig (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 7",
+      "situation": "Appraising a teacher's work in a classroom",
+      "audience": "Economists reading a portrait of Frank William Taussig",
+      "limits": "Colleague's portrait. Reported speech stays attributed. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "FI",
+      "file_id": "10",
+      "title": "Irving Fisher (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 8",
+      "situation": "Appraising mechanism and initiating cause",
+      "audience": "Economists reading a portrait of Irving Fisher",
+      "limits": "Posthumous appraisal, with reservations about reform. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "MI",
+      "file_id": "10",
+      "title": "Wesley Clair Mitchell (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 9",
+      "situation": "Appraising a design for comparison",
+      "audience": "Economists reading a portrait of Wesley Clair Mitchell",
+      "limits": "The portrait distinguishes preparation for tests from tests of the theory. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "KE",
+      "file_id": "10",
+      "title": "John Maynard Keynes (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, essay 10",
+      "situation": "Appraising the setting and the generality of a system",
+      "audience": "Economists reading a portrait of John Maynard Keynes",
+      "limits": "The personal diagnosis is a biographer's judgment. Independent analytical objections remain necessary. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "KN",
+      "file_id": "10",
+      "title": "G. F. Knapp (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, appendix 1",
+      "situation": "Appraising uneven accomplishments across fields",
+      "audience": "Economists reading a portrait of G. F. Knapp",
+      "limits": "Appendix obituary chosen for republication on Haberler's suggestion. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "WI",
+      "file_id": "10",
+      "title": "Friedrich von Wieser (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, appendix 2",
+      "situation": "Appraising a conception as a research instrument",
+      "audience": "Economists reading a portrait of Friedrich von Wieser",
+      "limits": "Appendix obituary. The conjecture of a return to earlier questions is tentative. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "BO",
+      "file_id": "10",
+      "title": "Ladislaus von Bortkiewicz (Ten)",
+      "edition": "Ten Great Economists, George Allen & Unwin, second impression of the 1952 British publication, foreword dated 1951, appendix 3",
+      "situation": "Appraising the range of critical intelligence",
+      "audience": "Economists reading a portrait of Ladislaus von Bortkiewicz",
+      "limits": "Appendix obituary. Exact spelling of the misprinted item is unreliable in OCR. Original English, minor editorial normalization and scan noise.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "CD",
+      "file_id": "4",
+      "title": "Capitalism, Socialism and Democracy",
+      "edition": "Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "situation": "Judging rival systems and the evolution of institutions",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "limits": "Changing horizon from 1942 onward. Stiglitz wrote the new introduction. Part I reappears in Ten. The 1936 precursor is acknowledged at L2586.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "PF",
+      "file_id": "4",
+      "title": "Capitalism, three prefaces",
+      "edition": "1942, 1946 and 1949 as printed in Routledge Classics",
+      "situation": "Explaining the book, answering criticisms, and assessing English developments",
+      "audience": "First readers, reviewers and readers abroad in distinct editions",
+      "limits": "Written retrospects. One economist’s objection is reported by Schumpeter. Distinguish what the English prognosis concerns from a prediction of the election.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "MS",
+      "file_id": "4",
+      "title": "The March into Socialism",
+      "edition": "December 30, 1949 AEA address in New York, unfinished first draft prepared afterward for publication, appended to Capitalism, Socialism and Democracy.",
+      "situation": "Classifying a current migration of decisions",
+      "audience": "Professional economists",
+      "limits": "The working text ends the author’s draft at L2690. His wife supplied the final paragraphs from notes and recollection. This is neither a transcript nor a finished authorial close.",
+      "attribution": "Joseph A. Schumpeter"
+    },
+    {
+      "id": "HA",
+      "file_id": "8",
+      "title": "History of Economic Analysis",
+      "edition": "Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work",
+      "audience": "Readers of a technical history with extensive notes",
+      "limits": "Posthumous, uneven and unfinished. Distinguish editorial assistance, inserted material, chapter assembly and the appendix. Reported conversations are recollections. The Great Gap describes a limit of this survey.",
+      "attribution": "Joseph A. Schumpeter"
+    }
+  ]
+}

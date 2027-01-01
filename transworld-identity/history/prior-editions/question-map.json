@@ -1,0 +1,2343 @@
+{
+  "version": 2,
+  "works": [
+    {
+      "title": "Theoretische Nationalökonomie",
+      "scope": "partial",
+      "read": [
+        "I.6, pp. 94–95, L5350–5416",
+        "IV.2, the last example, L23721–23756",
+        "V.5, distribution and dynamics, L27868–27916, L27983–28004",
+        "Opening of IV and warning in V, L20060–20116, L27980–28004"
+      ],
+      "items": [
+        {
+          "locator": "I.6, pp. 94–95, L5350–5416",
+          "summary": "Restrict methodological individualism to the object of explanation.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#An individual as a unit of account"
+          ]
+        },
+        {
+          "locator": "IV.2, the last example, L23721–23756",
+          "summary": "A substitution in a static model must represent the actual change in services.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What would a new machine count as?"
+          ]
+        },
+        {
+          "locator": "V.5, distribution and dynamics, L27868–27916, L27983–28004",
+          "summary": "Resist early unification when the questions demand different evidence.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much unity to exact of a science"
+          ]
+        },
+        {
+          "locator": "Opening of IV and warning in V, L20060–20116, L27980–28004",
+          "summary": "The method is tried by varying an equilibrium. A general dynamic apparatus remains prospective.",
+          "role": "support",
+          "reason": "The machinery case and the decision about unification carry the actual limits. Repeated scan leaves provide no further test."
+        }
+      ]
+    },
+    {
+      "title": "Entwicklung, first edition",
+      "scope": "partial",
+      "read": [
+        "VII, given and sought, L18944–18994",
+        "II, Mann der Tat, L5706–5746",
+        "End of II and III, creation of purchasing power, L8510–8554, L9206–9240",
+        "IV, costs and own inputs, L11862–11914",
+        "VI, final objections, L18790–18882",
+        "VII, closing pages on culture, L21854–21936",
+        "VII, opening and end, L18942–18966, L21886–21936",
+        "V, interest, L14440–14480",
+        "VI, prognosis, L18882–18923"
+      ],
+      "items": [
+        {
+          "locator": "VII, given and sought, L18944–18994",
+          "summary": "Define the static question by the response to data, even changing data.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A moving economy may still be static"
+          ]
+        },
+        {
+          "locator": "II, Mann der Tat, L5706–5746",
+          "summary": "Trace the initial losses incurred to form demand.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A market may have to be made"
+          ]
+        },
+        {
+          "locator": "End of II and III, creation of purchasing power, L8510–8554, L9206–9240",
+          "summary": "The banker authorizes access where direct command is absent.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Admission to the stream of goods"
+          ]
+        },
+        {
+          "locator": "IV, costs and own inputs, L11862–11914",
+          "summary": "Let the disputed charge enter the calculation and see what remains.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Can the proof survive a rival theory of interest?"
+          ]
+        },
+        {
+          "locator": "VI, final objections, L18790–18882",
+          "summary": "Separate necessary rearrangement, error and the institutions giving error its form.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A panic without a stock exchange"
+          ]
+        },
+        {
+          "locator": "VII, closing pages on culture, L21854–21936",
+          "summary": "Explain a common level and diverse initiatives without giving one field causal sovereignty.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How a civilization comes to look of a piece"
+          ]
+        },
+        {
+          "locator": "VII, opening and end, L18942–18966, L21886–21936",
+          "summary": "Change the scale of an argument and limit the final claim.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The return from four answers to a new question"
+          ]
+        },
+        {
+          "locator": "V, interest, L14440–14480",
+          "summary": "Interest derives from development and enterprise profit and does not reside in concrete goods.",
+          "role": "support",
+          "reason": "The source is already visible here. The Opie account adds a marginal pricing argument and does not supply an independent second theory."
+        },
+        {
+          "locator": "VI, prognosis, L18882–18923",
+          "summary": "Greater experience should gradually extinguish narrow crisis phenomena.",
+          "role": "support",
+          "reason": "Retained with the qualification about forecasting in the revised treatment in VI. No extra vote for a forecast."
+        }
+      ]
+    },
+    {
+      "title": "Development, Opie",
+      "scope": "partial",
+      "read": [
+        "English preface, L112–116",
+        "I, reproduction of the stream, L198–224",
+        "II, cases of development, L736–748",
+        "II, definition and duration, L806–840",
+        "II, departures from routine and motives, L882–908, L948–962",
+        "III, purchasing power and goods, L1148–1156, L1176–1190",
+        "III, effect on prices, L1088–1094",
+        "IV, power looms, L1236–1260",
+        "IV, followers, cotton and monopoly, L1250–1260, L1412–1424",
+        "V, source and price of purchasing power, L1636–1644, L1768–1772, L1894",
+        "VI, therapy of crises, L2254–2274",
+        "VI, last pages and note 191, L2264–2274",
+        "Translator's note, L100",
+        "VI, credit selection analogy, L2272"
+      ],
+      "items": [
+        {
+          "locator": "English preface, L112–116",
+          "summary": "Distinguish the date of the text, its omissions and the writer's current view.",
+          "role": "revision",
+          "targets": [
+            "references/framework/inquiry.md#Which beliefs did the edition carry forward?"
+          ],
+          "cue": "1934 retrospective"
+        },
+        {
+          "locator": "English preface, L112–116",
+          "summary": "Turn an admission of changed opinion into a reason to leave the text standing.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Allow a book a career of its own"
+          ]
+        },
+        {
+          "locator": "I, reproduction of the stream, L198–224",
+          "summary": "Ask what inherited adjustment saves people from calculating each day.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Remove experience while leaving knowledge in place"
+          ]
+        },
+        {
+          "locator": "II, cases of development, L736–748",
+          "summary": "A new combination is classified by its realization and its relative novelty.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Five novelties and one verb"
+          ]
+        },
+        {
+          "locator": "II, definition and duration, L806–840",
+          "summary": "A standing position can house an occasional function.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The businessman's intermittent occupation"
+          ]
+        },
+        {
+          "locator": "II, departures from routine and motives, L882–908, L948–962",
+          "summary": "Distinguish uncertainty, the weight of habit and resistance by others, then vary the incentive.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Resistance before the figures come in"
+          ]
+        },
+        {
+          "locator": "III, purchasing power and goods, L1148–1156, L1176–1190",
+          "summary": "Locate the means of drawing resources away from old uses.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Capital available and capital spent"
+          ]
+        },
+        {
+          "locator": "III, effect on prices, L1088–1094",
+          "summary": "Distinguish paying the bank from replacing the commodities diverted.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Two repayments of a loan"
+          ]
+        },
+        {
+          "locator": "IV, power looms, L1236–1260",
+          "summary": "Allow for the output price and displaced demand for factors before accepting a technical gain as profit.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Six times the cloth"
+          ]
+        },
+        {
+          "locator": "IV, followers, cotton and monopoly, L1250–1260, L1412–1424",
+          "summary": "Redetermine the character of an income after diffusion.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A return outlives its cause"
+          ]
+        },
+        {
+          "locator": "V, source and price of purchasing power, L1636–1644, L1768–1772, L1894",
+          "summary": "Derive a margin on the money market without identifying interest with profit.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Interest and the last acceptable plan"
+          ]
+        },
+        {
+          "locator": "VI, therapy of crises, L2254–2274",
+          "summary": "Compare blanket credit and selective support, including knowledge and political costs.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Which businesses would receive the credit?"
+          ]
+        },
+        {
+          "locator": "VI, last pages and note 191, L2264–2274",
+          "summary": "Forecasting, changing the timing of construction and removing entrepreneurial uncertainty have different reach.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What foresight can moderate"
+          ]
+        },
+        {
+          "locator": "Translator's note, L100",
+          "summary": "Opie discusses circular flow and collaboration on difficult passages.",
+          "role": "other speaker",
+          "reason": "Edition evidence only. Do not attribute his choice of English for Kreislauf to unaided authorial phrasing."
+        },
+        {
+          "locator": "VI, credit selection analogy, L2272",
+          "summary": "The proposed discrimination is compared with the prospects of conscious racial hygiene.",
+          "role": "support",
+          "reason": "Record the period's eugenic analogy here. The operational distinction is supported by the comparison of firms, while the analogy supplies no evidence of its practicability."
+        }
+      ]
+    },
+    {
+      "title": "Economic Doctrine and Method",
+      "scope": "partial",
+      "read": [
+        "I, political arithmetic, L431–433",
+        "II, classes and product, L723–747",
+        "III, crisis doctrines, L1887–1895",
+        "IV, historical school and closing retrospect, L1941–1951, L2525–2535",
+        "Translator's foreword, L77–91"
+      ],
+      "items": [
+        {
+          "locator": "I, political arithmetic, L431–433",
+          "summary": "Compare an interpreted relation with a count or the ease of getting it.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Where counting becomes analysis"
+          ]
+        },
+        {
+          "locator": "II, classes and product, L723–747",
+          "summary": "Keep the interaction of classes, challenge a silent move from material to value.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Where the Tableau changes its units"
+          ]
+        },
+        {
+          "locator": "III, crisis doctrines, L1887–1895",
+          "summary": "Limit the rejection of a simple overproduction theory to the inference it defeats.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The extent of the proof against a general glut"
+          ]
+        },
+        {
+          "locator": "IV, historical school and closing retrospect, L1941–1951, L2525–2535",
+          "summary": "Compare programmatic distance with the difference in the work actually done.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#A quarrel viewed from its results"
+          ]
+        },
+        {
+          "locator": "Translator's foreword, L77–91",
+          "summary": "Aris remarks on associations without English equivalents.",
+          "role": "other speaker",
+          "reason": "His comments establish a translation limit. They cannot serve as Schumpeter's voice."
+        }
+      ]
+    },
+    {
+      "title": "Das Wesen des Geldes",
+      "scope": "partial",
+      "read": [
+        "II, history and logic, L943–951",
+        "IV and IX, social accounting, L2636–2680, L4672–4689, L5043",
+        "VIII, Bank A, pp. 176–177, L4108–4133",
+        "VIII, opening example, L4108–4133",
+        "VII and XII, bank statistics, L3521, L6210–6227",
+        "XI, adjacent comparisons, L6062–6081",
+        "Editor's introduction and terminal note, L307, L621–650, L6862"
+      ],
+      "items": [
+        {
+          "locator": "II, history and logic, L943–951",
+          "summary": "Distinguish the historical emergence of a separate bearer from that of a function.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Looking backwards for a separate type"
+          ]
+        },
+        {
+          "locator": "IV and IX, social accounting, L2636–2680, L4672–4689, L5043",
+          "summary": "Distinguish reckoning possibilities, settling claims and the instrument of settlement.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Calculation and settlement"
+          ]
+        },
+        {
+          "locator": "VIII, Bank A, pp. 176–177, L4108–4133",
+          "summary": "Separate balance-sheet equality from a banker's willingness to hold the resulting portfolio.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A balanced bank grows uneasy"
+          ]
+        },
+        {
+          "locator": "VIII, opening example, L4108–4133",
+          "summary": "Move one entry and let a decision force the institutional qualifications into view.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Start the bank in motion"
+          ]
+        },
+        {
+          "locator": "VII and XII, bank statistics, L3521, L6210–6227",
+          "summary": "Investigate the perimeter and consolidation before inferring a movement of trade.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#When a merger alters yesterday's measure"
+          ]
+        },
+        {
+          "locator": "XI, adjacent comparisons, L6062–6081",
+          "summary": "A chain of comparisons can span a changed inventory while remaining sensitive to the path.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#From the halberd to the airship"
+          ]
+        },
+        {
+          "locator": "Editor's introduction and terminal note, L307, L621–650, L6862",
+          "summary": "The edition supplies a title and records the stopping point of the manuscript.",
+          "role": "other speaker",
+          "reason": "Bibliographic and closure evidence. Do not assign Mann's reconstruction or a closing intention to the manuscript."
+        }
+      ]
+    },
+    {
+      "title": "Cycles, Fels abridgment",
+      "scope": "partial",
+      "read": [
+        "I–III, institutional frontiers and response, L356–390, L516, L546–556, L998",
+        "I and III, kinds of explanation, L502–516, L1092",
+        "III, initiative and effective demand, L1002–1026",
+        "III, saving and accumulation, L1038–1054, L1130",
+        "III, initiating forces, L1152–1168",
+        "III, tire trouble, L1368–1380",
+        "III, alternative means of shifting factors, L1530–1558, L1640–1662",
+        "III.E, qualification, L1706–1734",
+        "VII, electricity, railways, automobiles, L3762–3784, L3962",
+        "IV, successive approximations, L1958, L2034–2044, L2082–2102, L2186–2188",
+        "VI–VII, periods and absorption, L2858–2872, L3122, L3752–3762",
+        "VIII, last paragraph, L4750–4814",
+        "III, doubling the rate of saving, L1138–1150",
+        "III, trivial considerations and restricted purpose, L1090–1096, L1220",
+        "II.D, equilibrium and its extensions, L616–620, L656–662, L684, L720, L788, L848",
+        "III, opposition and the revolutionary invention, L1378–1382, L1404–1414",
+        "III.E, the money market, L1768–1774, L1782–1794",
+        "Fels's introduction and contents, L178–198, L288–304, L318–320",
+        "III and IV, limits of a term, L1404–1406",
+        "Historical headings, L2858, L3122, L3752"
+      ],
+      "items": [
+        {
+          "locator": "I–III, institutional frontiers and response, L356–390, L516, L546–556, L998",
+          "summary": "Distinguish an external occasion from an internal change of the data.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#What originates within a system"
+          ]
+        },
+        {
+          "locator": "I and III, kinds of explanation, L502–516, L1092",
+          "summary": "Test a repeated mechanism against the individual background.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The historical individual"
+          ]
+        },
+        {
+          "locator": "III, initiative and effective demand, L1002–1026",
+          "summary": "Make the primacy of producer initiative defeasible at the right level.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Where did the change of taste begin?"
+          ]
+        },
+        {
+          "locator": "III, saving and accumulation, L1038–1054, L1130",
+          "summary": "Identify what a receipt is earmarked for before measuring abstention.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Two houses and the definition of saving"
+          ]
+        },
+        {
+          "locator": "III, initiating forces, L1152–1168",
+          "summary": "Avoid placing results of evolution among its initiating assumptions.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why growth may be put aside"
+          ]
+        },
+        {
+          "locator": "III, tire trouble, L1368–1380",
+          "summary": "Separate preparedness, prediction and the capacity to try an untried course.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#What lies beyond a horizon"
+          ]
+        },
+        {
+          "locator": "III, alternative means of shifting factors, L1530–1558, L1640–1662",
+          "summary": "Compare transfer, creation and command without denying finance from savings.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The old orders remain on the books"
+          ]
+        },
+        {
+          "locator": "III.E, qualification, L1706–1734",
+          "summary": "Separate a disputed limiting proposition from what the rest of the argument requires.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#An equilibrium without pure interest"
+          ]
+        },
+        {
+          "locator": "VII, electricity, railways, automobiles, L3762–3784, L3962",
+          "summary": "Identify the disturbance by the sequence of induced changes, independently of output share.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Where the movement caught fire"
+          ]
+        },
+        {
+          "locator": "IV, successive approximations, L1958, L2034–2044, L2082–2102, L2186–2188",
+          "summary": "Distinguish revival from prosperity by the forces carrying the rise.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The last part of a cycle goes uphill"
+          ]
+        },
+        {
+          "locator": "VI–VII, periods and absorption, L2858–2872, L3122, L3752–3762",
+          "summary": "Distinguish first success, the main upswing and the reorganization visible afterwards.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Which decades own the Industrial Revolution?"
+          ]
+        },
+        {
+          "locator": "VIII, last paragraph, L4750–4814",
+          "summary": "Judge a contemporary inference against the facts then available and identify the omitted transformation.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A prognosis on the eve of 1929"
+          ]
+        },
+        {
+          "locator": "III, doubling the rate of saving, L1138–1150",
+          "summary": "Reconstruct two extreme sequences through the replacement of demand.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Two extravagances make a magnifying glass"
+          ]
+        },
+        {
+          "locator": "III, trivial considerations and restricted purpose, L1090–1096, L1220",
+          "summary": "Use the aside for a precise deflection, while the text keeps its technical object.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The footnote chooses another victim"
+          ]
+        },
+        {
+          "locator": "II.D, equilibrium and its extensions, L616–620, L656–662, L684, L720, L788, L848",
+          "summary": "Separate determinacy from stability, full use of resources and prediction.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A norm which the series can miss indefinitely"
+          ]
+        },
+        {
+          "locator": "III, opposition and the revolutionary invention, L1378–1382, L1404–1414",
+          "summary": "Resist a retrospective classification of causes by magnitude of effects.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The invention that acquired its adjective afterwards"
+          ]
+        },
+        {
+          "locator": "III.E, the money market, L1768–1774, L1782–1794",
+          "summary": "Recover the problem of a continuing yield without positing another rate.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#What remains of a natural rate?"
+          ]
+        },
+        {
+          "locator": "Fels's introduction and contents, L178–198, L288–304, L318–320",
+          "summary": "Fels cuts even I–V and concentrates on one country's history. His statement on the span of statistical omissions needs checking against what survives.",
+          "role": "other speaker",
+          "reason": "Editorial evidence only. The title VIII here covers 1919–29, corresponding to XIV in the unabridged volume. Chapters are matched by subject and text, including the railway material in VII."
+        },
+        {
+          "locator": "III and IV, limits of a term, L1404–1406",
+          "summary": "Improvements made in copying are induced innovations.",
+          "role": "support",
+          "reason": "Paired with Cycles I on adoption. Both report the same mechanism."
+        },
+        {
+          "locator": "Historical headings, L2858, L3122, L3752",
+          "summary": "The abridged scan's heading for the sixteen years before the war gives an inconsistent start in 1893.",
+          "role": "support",
+          "reason": "Retain the dated sequences 1787–1842 and 1843–1897. For the next start use the full body heading in volume I and volume II's explicit interval after 1897."
+        }
+      ]
+    },
+    {
+      "title": "Cycles I",
+      "scope": "partial",
+      "read": [
+        "III.B, costs, L5242–5279, L5292–5361",
+        "III, invention, enterprise and risk, L5097–5132, L6007–6023, L6064–6115",
+        "III, induced innovation, L5915–5955, L5968–5999",
+        "IV.D, the three orders, L9393–9412, L9620–9665",
+        "V, superposed fluctuations, L11716–11748",
+        "VI opening and VII, railway construction, L11850–11862, L16066–16085, L16100–16114",
+        "Preface, II and IV, L125–148, L166–175, L2605, L2928, L9393–9412",
+        "III and IV, evolution and cycles, L5200–5208, L9393–9412",
+        "III, before the definition, L5232–5242",
+        "Preface and III, L126, L147, L174, L4927, L5158",
+        "IV, nomenclature note, L9412–9425",
+        "VII.E, first sixteen years, L522, L20823–20827"
+      ],
+      "items": [
+        {
+          "locator": "III.B, costs, L5242–5279, L5292–5361",
+          "summary": "Distinguish a new production function from adaptation along an old one.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#When the cost curve has been replaced"
+          ]
+        },
+        {
+          "locator": "III, invention, enterprise and risk, L5097–5132, L6007–6023, L6064–6115",
+          "summary": "Test invention and execution independently, then locate the exposure to loss.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Separate the acts even when the names agree"
+          ]
+        },
+        {
+          "locator": "III, induced innovation, L5915–5955, L5968–5999",
+          "summary": "Trace uneven diffusion through a branch and the changes made by followers.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why a disturbance comes in bunches"
+          ]
+        },
+        {
+          "locator": "IV.D, the three orders, L9393–9412, L9620–9665",
+          "summary": "Separate a working partition from the disturbing regularity of the counts.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A regularity that counts against the schema"
+          ]
+        },
+        {
+          "locator": "V, superposed fluctuations, L11716–11748",
+          "summary": "Test a proposed estimator on the ideal combination before blaming noisy observations.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#When smoothing misses even the ideal curve"
+          ]
+        },
+        {
+          "locator": "VI opening and VII, railway construction, L11850–11862, L16066–16085, L16100–16114",
+          "summary": "Separate innovations of different order and duration inside the railway movement.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A line, a network and a century's work"
+          ]
+        },
+        {
+          "locator": "Preface, II and IV, L125–148, L166–175, L2605, L2928, L9393–9412",
+          "summary": "Distinguish a shared construction, a private commitment and a public refusal.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Who answers for the apparatus"
+          ]
+        },
+        {
+          "locator": "III and IV, evolution and cycles, L5200–5208, L9393–9412",
+          "summary": "Adopt an imperfect term publicly, reserve its implication, then put it to work.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The price of choosing a word"
+          ]
+        },
+        {
+          "locator": "III, before the definition, L5232–5242",
+          "summary": "Place a startlingly direct appeal after two nested reservations.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#An imperative at the end of a conditional period"
+          ]
+        },
+        {
+          "locator": "Preface and III, L126, L147, L174, L4927, L5158",
+          "summary": "The full volume contains three preface instances of I do not as well as third-person self-reference in the exposition.",
+          "role": "support",
+          "reason": "Retire the zero-occurrence rule for the entire book. Keep the earlier measurement on the abridged corpus in historical provenance."
+        },
+        {
+          "locator": "IV, nomenclature note, L9412–9425",
+          "summary": "Crum's reluctance to appear to countenance a generalization affects the choice of a name.",
+          "role": "support",
+          "reason": "A useful note on credit and method, already represented by the more diagnostic distinction between the decision and the observed count."
+        },
+        {
+          "locator": "VII.E, first sixteen years, L522, L20823–20827",
+          "summary": "The contents OCR ends in 1915. The body labels the sixteen-year span 1898–1913.",
+          "role": "support",
+          "reason": "The body and the length of the interval settle this. Historical divisions are given in the chronology of the standing synthesis."
+        }
+      ]
+    },
+    {
+      "title": "Cycles II",
+      "scope": "partial",
+      "read": [
+        "VIII, charts IV–VII, L1136–1192",
+        "IX, retardation, L1951–2004, L2603–2620",
+        "X, price and quantity pairs, L3595–3610, L4678–4748",
+        "XI, adaptation, L6320–6356",
+        "XII, last pages, L9390–9413",
+        "XIII, transactions and central banks, L11470–11496, L11825–11854, L11890–11912",
+        "XIII, note across the page break, L11478–11565",
+        "XIV, treatment of the war years, L11942–12016",
+        "XIV, Germany and England, L13240–13262, L22544–22586",
+        "XV.A, the fall and its qualifications, L22600–22670, L22714–22777",
+        "XV, AAA and NRA, L26671–26681, L26768–26824, L26848–26868, L27047–27075, L27103–27127",
+        "XV, closing argument and final note, L29894–29956",
+        "XV, p. 1050, L29916–29956",
+        "Appendix, description of chart I, L29957–30010",
+        "XIV, closing rate comparison, L22571–22596",
+        "IX, after 1897, L5421–5424"
+      ],
+      "items": [
+        {
+          "locator": "VIII, charts IV–VII, L1136–1192",
+          "summary": "Use the aggregate picture to specify what needs explanation.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What a pulse chart can tell us"
+          ]
+        },
+        {
+          "locator": "IX, retardation, L1951–2004, L2603–2620",
+          "summary": "Audit the commodity list for a bias that can reverse the conclusion.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Less material for more product"
+          ]
+        },
+        {
+          "locator": "X, price and quantity pairs, L3595–3610, L4678–4748",
+          "summary": "Reconstruct the intended sequence of quantities and variation of models before diagnosing rigidity.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A fixed price in a changing assortment"
+          ]
+        },
+        {
+          "locator": "XI, adaptation, L6320–6356",
+          "summary": "Separate endogenous covariation from the effects of an intervention.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The wage generated and the wage imposed"
+          ]
+        },
+        {
+          "locator": "XII, last pages, L9390–9413",
+          "summary": "Follow idle balances and borrowers before attributing the revival to low rates.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A falling rate at the turn"
+          ]
+        },
+        {
+          "locator": "XIII, transactions and central banks, L11470–11496, L11825–11854, L11890–11912",
+          "summary": "Distinguish secondary trading, new issues and pressure on reserves.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where did the funds go on the exchange?"
+          ]
+        },
+        {
+          "locator": "XIII, note across the page break, L11478–11565",
+          "summary": "Make the unwelcome personal judgment explicit without trading away the analytical finding.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#An argument for speculation?"
+          ]
+        },
+        {
+          "locator": "XIV, treatment of the war years, L11942–12016",
+          "summary": "Keep a discarded statistical period as a comparison for the causal claim.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A boom purchased by the state"
+          ]
+        },
+        {
+          "locator": "XIV, Germany and England, L13240–13262, L22544–22586",
+          "summary": "Judge a fiscal or monetary success by the other accounts it changes and the work of keeping it.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Two successes with awkward sequels"
+          ]
+        },
+        {
+          "locator": "XV.A, the fall and its qualifications, L22600–22670, L22714–22777",
+          "summary": "Combine coincident adjustments with historically specific amplification, stopping before the recovery question.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why this depression became so deep"
+          ]
+        },
+        {
+          "locator": "XV, AAA and NRA, L26671–26681, L26768–26824, L26848–26868, L27047–27075, L27103–27127",
+          "summary": "Date the American recovery and distinguish the measures inside one political package.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Which part of the New Deal aided recovery?"
+          ]
+        },
+        {
+          "locator": "XV, closing argument and final note, L29894–29956",
+          "summary": "Separate the source of weak investment from the short-run case for repeated spending.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#A remedy defensible on an opponent's diagnosis"
+          ]
+        },
+        {
+          "locator": "XV, p. 1050, L29916–29956",
+          "summary": "Limit the force of the closing image, then disturb the inference most agreeable to one's allies.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The deflated balloon and the inconvenient note"
+          ]
+        },
+        {
+          "locator": "Appendix, description of chart I, L29957–30010",
+          "summary": "Illustrative superposition of three sine curves and chart conventions.",
+          "role": "support",
+          "reason": "No period estimates are taken from the damaged numerical transcription. The special status of the counts is established directly in IV."
+        },
+        {
+          "locator": "XIV, closing rate comparison, L22571–22596",
+          "summary": "The text supplies individual monetary operations and dates.",
+          "role": "support",
+          "reason": "Retain the contrast in the burden of maintaining parity. An isolated policy-rate chronology adds no separate general rule."
+        },
+        {
+          "locator": "IX, after 1897, L5421–5424",
+          "summary": "The third movement predominates after 1897.",
+          "role": "support",
+          "reason": "Independent location for the dating in the same treatise. No extra phase or independent observation."
+        }
+      ]
+    },
+    {
+      "title": "Crisis of the Tax State",
+      "scope": "partial",
+      "read": [
+        "I, opening, L15–21, L41–49",
+        "II, fiscal sociology, L55–57",
+        "II, fiscal history, L55–73",
+        "Demesne and tax state, L91–99, L155–171, L293, L325–345, L369",
+        "Fiscal capacity, L369–371, L389–411, L433",
+        "Wartime debt and Austrian reconstruction, L545–565, L589–605, L623–645, L657–661",
+        "Conclusion, 1918, L657–675",
+        "Final limitations, L657–675",
+        "Original lecture note, L21–25"
+      ],
+      "items": [
+        {
+          "locator": "I, opening, L15–21, L41–49",
+          "summary": "Demonstrate opposed wishes doing the work of proof, then raise the threshold for collapse.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Two victories proclaimed too soon"
+          ]
+        },
+        {
+          "locator": "II, fiscal sociology, L55–57",
+          "summary": "Give Goldscheid his precise intellectual credit.",
+          "role": "other speaker",
+          "targets": [
+            "references/framework/lenses.md#Whose skeleton?"
+          ],
+          "cue": "Rudolf Goldscheid"
+        },
+        {
+          "locator": "II, fiscal history, L55–73",
+          "summary": "Give the symptomatic use of accounts priority over a one-way account of tax effects.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Two readings of a budget"
+          ]
+        },
+        {
+          "locator": "Demesne and tax state, L91–99, L155–171, L293, L325–345, L369",
+          "summary": "Recover the formation of public power and the reversal of causation.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A common need acquires organs"
+          ]
+        },
+        {
+          "locator": "Fiscal capacity, L369–371, L389–411, L433",
+          "summary": "Find the limiting private motive and distinguish the instruments applied to it.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A limit without a rate"
+          ]
+        },
+        {
+          "locator": "Wartime debt and Austrian reconstruction, L545–565, L589–605, L623–645, L657–661",
+          "summary": "Separate a settlement of wartime claims from the saving required to replace real capital.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#The levy and the missing machine"
+          ]
+        },
+        {
+          "locator": "Conclusion, 1918, L657–675",
+          "summary": "Relate the timing of socialization to the capital and habits inherited from competition.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The hour of persuasion and the hour of success"
+          ]
+        },
+        {
+          "locator": "Final limitations, L657–675",
+          "summary": "Limit the defense to the work at hand and keep a rebuke for each party.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The ally refused his laurels"
+          ]
+        },
+        {
+          "locator": "Original lecture note, L21–25",
+          "summary": "The edition records a Viennese talk, later publication and contextual notes.",
+          "role": "other speaker",
+          "reason": "Editorial information distinguishes the enlarged essay from a transcript and later events from the circumstances of address."
+        }
+      ]
+    },
+    {
+      "title": "Sociology of Imperialisms",
+      "scope": "partial",
+      "read": [
+        "Opening problem, L175–185",
+        "Egypt, the Arabs and the later prognosis, L351–367, L463–477, L681–701",
+        "English comparison and the free-trade premise, L207–213, L303–327, L787–793",
+        "Imperialism and capitalism, L787–793, L817–823, L863–875, L937–953",
+        "Protection and its beneficiaries, L817–823, L863–875",
+        "Persia and Russian absolutism, L361–371, L379, L681–683",
+        "Assyria, religious prescriptions, L397–403, L411, L429–433",
+        "Religious injunctions and causal attribution, L473–475"
+      ],
+      "items": [
+        {
+          "locator": "Opening problem, L175–185",
+          "summary": "Use satisfaction of the alleged end to test whether an object accounts for the drive.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#When conquest has attained its object"
+          ]
+        },
+        {
+          "locator": "Egypt, the Arabs and the later prognosis, L351–367, L463–477, L681–701",
+          "summary": "Track the conditions creating a warrior stratum, its persistence and the eventual redirection of its energies.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A war machine in search of employment"
+          ]
+        },
+        {
+          "locator": "English comparison and the free-trade premise, L207–213, L303–327, L787–793",
+          "summary": "Use a capitalist counterexample while retaining opportunism within it.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Is protection necessary to capitalism?"
+          ]
+        },
+        {
+          "locator": "Imperialism and capitalism, L787–793, L817–823, L863–875, L937–953",
+          "summary": "Reconstruct the tariff coalition and the distribution of its costs before asking who wants expansion.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Who pays for export monopolism?"
+          ]
+        },
+        {
+          "locator": "Protection and its beneficiaries, L817–823, L863–875",
+          "summary": "Credit a discovery in the adverse school before changing the unit of interest.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#An opponent's best case comes in the middle"
+          ]
+        },
+        {
+          "locator": "Persia and Russian absolutism, L361–371, L379, L681–683",
+          "summary": "Ask what accounts for the supposed national propensity and how widely it was shared.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Two explanations which begin too late"
+          ]
+        },
+        {
+          "locator": "Assyria, religious prescriptions, L397–403, L411, L429–433",
+          "summary": "Explain the direction of a religious sanction within a particular historical account.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A god with an appetite for war"
+          ]
+        },
+        {
+          "locator": "Religious injunctions and causal attribution, L473–475",
+          "summary": "The argument turns from pervasiveness of a belief to the independent conditions of conquest.",
+          "role": "support",
+          "reason": "Merged into the comparison of settlement and the military function. A separate aphorism would imply a universal view of religious motivation."
+        }
+      ]
+    },
+    {
+      "title": "Social Classes",
+      "scope": "partial",
+      "read": [
+        "Class membership and movement, L1045–1055, L1091, L1219–1229",
+        "Family ascent and crossings, L1157–1167, L1271–1281",
+        "Four reasons, pp. 141–144, L1349–1369",
+        "Decline, patrimonialization and lag, L1371–1411, L1455–1475, L1569–1575",
+        "Summary, last contrast, L1569–1575",
+        "Training and entry, L1243–1245"
+      ],
+      "items": [
+        {
+          "locator": "Class membership and movement, L1045–1055, L1091, L1219–1229",
+          "summary": "Distinguish a social boundary, a family and the durable position occupied in turn.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The hotel, its guests and a marriage"
+          ]
+        },
+        {
+          "locator": "Family ascent and crossings, L1157–1167, L1271–1281",
+          "summary": "Restore cumulative opportunity to the history of families.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#An opening for the second stroke of luck"
+          ]
+        },
+        {
+          "locator": "Four reasons, pp. 141–144, L1349–1369",
+          "summary": "Recover the complete set of causes for the medieval rise of a stratum.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why the mounted warrior rose"
+          ]
+        },
+        {
+          "locator": "Decline, patrimonialization and lag, L1371–1411, L1455–1475, L1569–1575",
+          "summary": "Trace a lag, then test whether a successor task can sustain the group.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why prestige records the previous occupation"
+          ]
+        },
+        {
+          "locator": "Summary, last contrast, L1569–1575",
+          "summary": "Conclude a study of class adaptability with two reactions to the same new requirement.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The valet's vote"
+          ]
+        },
+        {
+          "locator": "Training and entry, L1243–1245",
+          "summary": "Service and the hardening of status make the rate of crossing variable.",
+          "role": "support",
+          "reason": "The hotel and the example of a worker's son already carry this qualification. No independent rule from labels for intermediate ranks."
+        }
+      ]
+    },
+    {
+      "title": "Tax State, Chinese parallel",
+      "scope": "partial",
+      "read": [
+        "I, fiscal symptoms, tax limits and last claim, L4716–4719, L4740–4747, L5141, L5290–5302, L5352–5360, L5919–5929"
+      ],
+      "items": [
+        {
+          "locator": "I, fiscal symptoms, tax limits and last claim, L4716–4719, L4740–4747, L5141, L5290–5302, L5352–5360, L5919–5929",
+          "summary": "The Chinese rendering confirms the symptom, incentive and timing arguments, with a different emphasis at the end.",
+          "role": "support",
+          "reason": "Parallel to TS. Keep the English rendering's in-spite-of relation. The contrast cannot establish that the war had no effect."
+        }
+      ]
+    },
+    {
+      "title": "Imperialisms, Chinese parallel",
+      "scope": "partial",
+      "read": [
+        "II, final alliance, L8613–8640"
+      ],
+      "items": [
+        {
+          "locator": "II, final alliance, L8613–8640",
+          "summary": "A shorter life is predicted for export monopolism than for the older structure supporting war.",
+          "role": "support",
+          "reason": "Check on the distinction in IM. The disappearance of a commercial interest cannot be counted as the disappearance of the older disposition."
+        }
+      ]
+    },
+    {
+      "title": "Max Weber's Work",
+      "scope": "partial",
+      "read": [
+        "Opening portrait, pp. 255–256, L8656–8680",
+        "Method and criticism, L8770–8778, L8845–8852",
+        "History, comparative religion and language, L8890–8900, L8977–8984"
+      ],
+      "items": [
+        {
+          "locator": "Opening portrait, pp. 255–256, L8656–8680",
+          "summary": "Reconstruct a discipline's recruitment before judging a scholar's independence.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Why a university can breed predictable dissent"
+          ]
+        },
+        {
+          "locator": "Method and criticism, L8770–8778, L8845–8852",
+          "summary": "Locate the cost of the distinction between scientific knowledge and political leadership.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What the professor forgoes"
+          ]
+        },
+        {
+          "locator": "History, comparative religion and language, L8890–8900, L8977–8984",
+          "summary": "Read the causal question through the disciplinary boundary.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What makes a sociologist of an economist?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Classes, Chinese parallel",
+      "scope": "partial",
+      "read": [
+        "IV, four reasons, L10161–10274"
+      ],
+      "items": [
+        {
+          "locator": "IV, four reasons, L10161–10274",
+          "summary": "Subsidiary functions and successful frontier expansion are the third and fourth reasons.",
+          "role": "support",
+          "reason": "Confirms and corrects the SC grouping. The English continuation controls the ambiguous negative about recruitment into the new high nobility."
+        }
+      ]
+    },
+    {
+      "title": "Recent Developments of Political Economy",
+      "scope": "partial",
+      "read": [
+        "Schools and scientific training, L11034–11055",
+        "End of the survey, L11573–11584"
+      ],
+      "items": [
+        {
+          "locator": "Schools and scientific training, L11034–11055",
+          "summary": "Test a school by shared apprenticeship and working techniques.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A genuine school and a national label"
+          ]
+        },
+        {
+          "locator": "End of the survey, L11573–11584",
+          "summary": "The speaker credits Frisch before acknowledging how much ground the survey leaves open.",
+          "role": "support",
+          "reason": "Staging evidence only. The technical evaluation is too compressed to transfer independently."
+        }
+      ]
+    },
+    {
+      "title": "Can Capitalism Survive?, discussion",
+      "scope": "partial",
+      "read": [
+        "Discussion, first intervention and later invitation, L11961–11979, L12133–12136",
+        "Floor discussion, p. 353, L12165–12167",
+        "Floor discussion, p. 353, L12167–12175",
+        "Challenge from the floor, L12136–12138",
+        "Reply on extrapolation, L12139–12149, L12162–12164",
+        "Definition and dairy question, L12203–12214, L12234–12246",
+        "Provisional record of the talk, L11618–11623, L12247–12255"
+      ],
+      "items": [
+        {
+          "locator": "Discussion, first intervention and later invitation, L11961–11979, L12133–12136",
+          "summary": "Open the floor to direct opposition and return to the first question.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Permission to attack"
+          ]
+        },
+        {
+          "locator": "Floor discussion, p. 353, L12165–12167",
+          "summary": "Record the listener's suggestion, leaving the complaint open.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/architecture.md#The aging patient's complaint"
+          ],
+          "cue": "question from the floor"
+        },
+        {
+          "locator": "Floor discussion, p. 353, L12167–12175",
+          "summary": "Use the listener's own comparison to locate precisely which part the evidence spares.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The aging patient's complaint"
+          ]
+        },
+        {
+          "locator": "Challenge from the floor, L12136–12138",
+          "summary": "Retain the objection about the effects of learning.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/stance.md#What the three percent meant"
+          ],
+          "cue": "question from the floor"
+        },
+        {
+          "locator": "Reply on extrapolation, L12139–12149, L12162–12164",
+          "summary": "Concede the peril of extrapolation without surrendering a conditional possibility.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#What the three percent meant"
+          ]
+        },
+        {
+          "locator": "Definition and dairy question, L12203–12214, L12234–12246",
+          "summary": "Identify the lecture's broad use before tightening the analytical definition.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Two senses of capitalism in one exchange"
+          ]
+        },
+        {
+          "locator": "Provisional record of the talk, L11618–11623, L12247–12255",
+          "summary": "The editor reports an uncorrected typescript and summarizes two further questions too damaged for the transcript.",
+          "role": "other speaker",
+          "reason": "No invented final reply, exact oral phrases or cadence. In particular the story of calling a senator belongs to an editorial report."
+        }
+      ]
+    },
+    {
+      "title": "Meaning of Rationality",
+      "scope": "partial",
+      "read": [
+        "I, IV, the monopolist, L12264–12270, L12316–12322, L12640–12668, L12713–12725",
+        "IV–V, changes of expectation and single purposes, L12658–12679, L12713–12735, L13028–13039",
+        "V, scope of social philosophies, L12815–12826"
+      ],
+      "items": [
+        {
+          "locator": "I, IV, the monopolist, L12264–12270, L12316–12322, L12640–12668, L12713–12725",
+          "summary": "Distinguish an observer's method, objective correspondence and conscious calculation.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Whose rationality?"
+          ]
+        },
+        {
+          "locator": "IV–V, changes of expectation and single purposes, L12658–12679, L12713–12735, L13028–13039",
+          "summary": "Reopen the explanation of fit when the environment changes quickly.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A fit today and a reaction tomorrow"
+          ]
+        },
+        {
+          "locator": "V, scope of social philosophies, L12815–12826",
+          "summary": "A scientist's side remarks and the adequacy of an instrument for its task can differ.",
+          "role": "support",
+          "reason": "This comparison repeats the distinction between affiliation and analytical achievement already used in the doctrinal material."
+        }
+      ]
+    },
+    {
+      "title": "Lowell I, social structure",
+      "scope": "partial",
+      "read": [
+        "Opening and return to 1914, L13047–13055, L13312–13323",
+        "Source note on the series, L13055–13058"
+      ],
+      "items": [
+        {
+          "locator": "Opening and return to 1914, L13047–13055, L13312–13323",
+          "summary": "Work back from the catastrophe to a susceptibility already present.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Which strata moved before the landslide?"
+          ]
+        },
+        {
+          "locator": "Source note on the series, L13055–13058",
+          "summary": "The March 1941 Lowell texts were not revised to the speaker's satisfaction for publication.",
+          "role": "other speaker",
+          "reason": "The note locates the series. Its bibliographic judgment is not a spoken aside."
+        }
+      ]
+    },
+    {
+      "title": "Lowell II, postwar adaptation",
+      "scope": "partial",
+      "read": [
+        "Postwar settlement, L13357–13369"
+      ],
+      "items": [
+        {
+          "locator": "Postwar settlement, L13357–13369",
+          "summary": "Test whether the conditions of a successful adjustment could be renewed.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The renewals behind a settlement"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell III, the slump",
+      "scope": "partial",
+      "read": [
+        "Closing distinction, L13628–13641"
+      ],
+      "items": [
+        {
+          "locator": "Closing distinction, L13628–13641",
+          "summary": "Distinguish origins of a political creed from conditions disabling resistance.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The emergency that recruited believers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell IV, investment and planning",
+      "scope": "partial",
+      "read": [
+        "Opening comparison and close, L13643–13654, L13916–13937"
+      ],
+      "items": [
+        {
+          "locator": "Opening comparison and close, L13643–13654, L13916–13937",
+          "summary": "Test a public audience's ready assent, then impose the same restraint on one's own new trend.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The room agrees rather too soon"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell V, fiscal and monetary policy",
+      "scope": "partial",
+      "read": [
+        "Fiscal lecture, conclusion, L14226–14243"
+      ],
+      "items": [
+        {
+          "locator": "Fiscal lecture, conclusion, L14226–14243",
+          "summary": "Carry a temporary expenditure policy through to its political constituency.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The instrument creates its own public"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell VI, fertility",
+      "scope": "partial",
+      "read": [
+        "Population, demand and inheritance, L14363–14373, L14451–14472, L14509–14518"
+      ],
+      "items": [
+        {
+          "locator": "Population, demand and inheritance, L14363–14373, L14451–14472, L14509–14518",
+          "summary": "Trace the effect of a change in family purposes instead of inferring demand directly from heads.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The family's term of calculation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell VII, trade",
+      "scope": "partial",
+      "read": [
+        "Conclusion on the United States, L14849–14861"
+      ],
+      "items": [
+        {
+          "locator": "Conclusion on the United States, L14849–14861",
+          "summary": "Require support for every step of an alarm about an external threat.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Three links between trade and freedom"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lowell VIII, American prospects",
+      "scope": "partial",
+      "read": [
+        "Opening apology and closing definition, L14862–14874, L15154–15174"
+      ],
+      "items": [
+        {
+          "locator": "Opening apology and closing definition, L14862–14874, L15154–15174",
+          "summary": "Separate a likely structural change from the human losses different conduct can avert.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What a conservative can still conserve"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Future of Private Enterprise",
+      "scope": "partial",
+      "read": [
+        "Montreal, conclusion, L15297–15322"
+      ],
+      "items": [
+        {
+          "locator": "Montreal, conclusion, L15297–15322",
+          "summary": "Preserve a dated affirmative proposal and the obligations it places on its audience.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What to ask of an association in a slump"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Plan for the Study of Entrepreneurship",
+      "scope": "partial",
+      "read": [
+        "Research proposal and industrial example, L15693–15712, L16018–16029, L16053–16076",
+        "Hypothetical enterprise and notes 17 and 19, L15737–15749, L15755–15761, L15773–15781, L15793–15797",
+        "Caviar experiment, L15737–15748, L15773–15781"
+      ],
+      "items": [
+        {
+          "locator": "Research proposal and industrial example, L15693–15712, L16018–16029, L16053–16076",
+          "summary": "Reconstruct an entrepreneurial history from work written for a different purpose.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How to use a history of the carpet trade"
+          ]
+        },
+        {
+          "locator": "Hypothetical enterprise and notes 17 and 19, L15737–15749, L15755–15761, L15773–15781, L15793–15797",
+          "summary": "Put the failures back into an account of the return to enterprise.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The missing makers of caviar"
+          ]
+        },
+        {
+          "locator": "Caviar experiment, L15737–15748, L15773–15781",
+          "summary": "Alter a single assumption of the joke so the success can change its meaning.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Improve the improbable example"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wage and Tax Policy",
+      "scope": "partial",
+      "read": [
+        "V, wage policy and conclusion, L16304–16313, L16347–16371",
+        "End of V, editorial variant, L16371–16374"
+      ],
+      "items": [
+        {
+          "locator": "V, wage policy and conclusion, L16304–16313, L16347–16371",
+          "summary": "Expose a compatibility problem peculiar to an intermediate order.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The wage contract that cannot adjust"
+          ]
+        },
+        {
+          "locator": "End of V, editorial variant, L16371–16374",
+          "summary": "The note records Elizabeth's intervention in the formulation of an annual wage.",
+          "role": "other speaker",
+          "reason": "Do not assign the variant as an independently repeated utterance or a change of the speaker's mind."
+        }
+      ]
+    },
+    {
+      "title": "American Institutions and Economic Progress",
+      "scope": "partial",
+      "read": [
+        "Syllabus, second lecture, L16383–16399, L16419–16434",
+        "Syllabus, final outline, L16570–16578, L16588–16592",
+        "Headnote on the planned series, L16400–16405"
+      ],
+      "items": [
+        {
+          "locator": "Syllabus, second lecture, L16383–16399, L16419–16434",
+          "summary": "Reverse the provisional constant before reconstructing interaction.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Freeze the other side next"
+          ]
+        },
+        {
+          "locator": "Syllabus, final outline, L16570–16578, L16588–16592",
+          "summary": "Keep the late American assessment open at the point of institutional succession.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#How much of a civilization has survived?"
+          ]
+        },
+        {
+          "locator": "Headnote on the planned series, L16400–16405",
+          "summary": "The program was for six lectures that were never delivered.",
+          "role": "other speaker",
+          "reason": "Edition context only. Treat its proposed sequence as a research design and the final alternative as an outline, not a spoken peroration."
+        }
+      ]
+    },
+    {
+      "title": "Karl Marx (Ten)",
+      "scope": "partial",
+      "read": [
+        "The tendency toward socialism, L1383–1403",
+        "Editorial account of the substitution and additions, L207–225, L303–319"
+      ],
+      "items": [
+        {
+          "locator": "The tendency toward socialism, L1383–1403",
+          "summary": "Separate the collapse of an order from the arrival and timing of its proposed successor.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#What might rise from the ashes?"
+          ]
+        },
+        {
+          "locator": "Editorial account of the substitution and additions, L207–225, L303–319",
+          "summary": "Elizabeth replaced the planned Manifesto essay with the first part of Capitalism, Socialism and Democracy. Three shorter pieces were added and three major ones translated.",
+          "role": "other speaker",
+          "reason": "Bibliographical control only. The Marxian text is matched with the other edition. The editor's judgment and the corrupted year in the scan give no independent evidence about Schumpeter's style or lifetime."
+        }
+      ]
+    },
+    {
+      "title": "Léon Walras (Ten)",
+      "scope": "partial",
+      "read": [
+        "Changes in the theory of money, L1475–1477, L1487–1491"
+      ],
+      "items": [
+        {
+          "locator": "Changes in the theory of money, L1475–1477, L1487–1491",
+          "summary": "Test a system's aggregate requirement by finding the agent with a corresponding demand.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The cash somebody wishes to keep"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Carl Menger (Ten)",
+      "scope": "partial",
+      "read": [
+        "Theory of value and the comparison with Smith, L1595–1610, L1652–1656"
+      ],
+      "items": [
+        {
+          "locator": "Theory of value and the comparison with Smith, L1595–1610, L1652–1656",
+          "summary": "Locate novelty in the explanatory burden borne by a commonplace.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Who discovered that people want things?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Alfred Marshall (Ten)",
+      "scope": "partial",
+      "read": [
+        "The demand curve and its competitors, L1941–1944"
+      ],
+      "items": [
+        {
+          "locator": "The demand curve and its competitors, L1941–1944",
+          "summary": "Recover a statistical purpose from a technical restriction.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What a restriction was designed to measure"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vilfredo Pareto (Ten)",
+      "scope": "partial",
+      "read": [
+        "Political ideas and residues, L2397–2399, L2410–2421"
+      ],
+      "items": [
+        {
+          "locator": "Political ideas and residues, L2397–2399, L2410–2421",
+          "summary": "Keep social usefulness, validity and causal adequacy independently contestable.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A name for the missing connection"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Eugen von Böhm-Bawerk (Ten)",
+      "scope": "partial",
+      "read": [
+        "Interest, production period and the subsistence fund, L2987–2993, L3003–3005, L3053–3055"
+      ],
+      "items": [
+        {
+          "locator": "Interest, production period and the subsistence fund, L2987–2993, L3003–3005, L3053–3055",
+          "summary": "Reconstruct the alternative interest proof before testing its scope against the development account.",
+          "role": "other speaker",
+          "targets": [
+            "references/framework/mechanisms.md#The premium in the planner's calculation"
+          ],
+          "cue": "Böhm-Bawerk's case as reconstructed by Schumpeter"
+        }
+      ]
+    },
+    {
+      "title": "Frank William Taussig (Ten)",
+      "scope": "partial",
+      "read": [
+        "Ec 11 and the next paragraph, L3519–3523",
+        "Report of a conversation, L3521"
+      ],
+      "items": [
+        {
+          "locator": "Ec 11 and the next paragraph, L3519–3523",
+          "summary": "Judge training by the learner's exercise of the tool and the instructor's choice of live problems.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Which part of the lesson belongs to the teacher?"
+          ]
+        },
+        {
+          "locator": "Report of a conversation, L3521",
+          "summary": "Taussig disliked having occupied too much class time himself.",
+          "role": "other speaker",
+          "reason": "The episode belongs with the teaching criterion. A sentence attributed to Taussig cannot supply the biographer's diction."
+        }
+      ]
+    },
+    {
+      "title": "Irving Fisher (Ten)",
+      "scope": "partial",
+      "read": [
+        "VI, debt deflation and note 20, L3843–3849, L3861–3863"
+      ],
+      "items": [
+        {
+          "locator": "VI, debt deflation and note 20, L3843–3849, L3861–3863",
+          "summary": "Recover an initiating account buried behind the machinery of propagation and a reform proposal.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What started the spiral?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wesley Clair Mitchell (Ten)",
+      "scope": "partial",
+      "read": [
+        "National Bureau method and close, L4187–4199"
+      ],
+      "items": [
+        {
+          "locator": "National Bureau method and close, L4187–4199",
+          "summary": "Reproduce a comparison of own-cycle and general-cycle standings without exaggerating the evidence.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The same series on two calendars"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "John Maynard Keynes (Ten)",
+      "scope": "partial",
+      "read": [
+        "The turn to money and limits of the apparatus, L4439, L4567–4569, L4581",
+        "Devices of emphasis, wage example and reply, L4593–4597",
+        "Private circumstances in a public portrait, L4439"
+      ],
+      "items": [
+        {
+          "locator": "The turn to money and limits of the apparatus, L4439, L4567–4569, L4581",
+          "summary": "Distinguish the social reading of a vision from a technical test of its generality.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The short run and the disposition of an Englishman"
+          ]
+        },
+        {
+          "locator": "Devices of emphasis, wage example and reply, L4593–4597",
+          "summary": "Let the expert's slighting reply explain why an overstatement had an audience.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#An objection made audible as a mumble"
+          ]
+        },
+        {
+          "locator": "Private circumstances in a public portrait, L4439",
+          "summary": "The portrait associates childlessness with a short view.",
+          "role": "support",
+          "reason": "A personal conjecture without a comparative test. The proposed mechanism for the household horizon is separately available in the population lecture. Do not infer an individual's philosophy from family status."
+        }
+      ]
+    },
+    {
+      "title": "G. F. Knapp (Ten)",
+      "scope": "partial",
+      "read": [
+        "Agrarian history and the state theory of money, L4889–4891"
+      ],
+      "items": [
+        {
+          "locator": "Agrarian history and the state theory of money, L4889–4891",
+          "summary": "Withhold assent to a celebrated book while crediting the same author's historical faculty.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#A success at the wrong end of a career"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Friedrich von Wieser (Ten)",
+      "scope": "partial",
+      "read": [
+        "The experiment with a communist society, L4924–4925, L4935–4939"
+      ],
+      "items": [
+        {
+          "locator": "The experiment with a communist society, L4924–4925, L4935–4939",
+          "summary": "Distinguish a fruitful picture of a whole from the particular devices attached to it.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#What survives the abandonment of an instrument"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ladislaus von Bortkiewicz (Ten)",
+      "scope": "partial",
+      "read": [
+        "Chair, criticism, note 1 and last paragraph, L4985–4989, L5009–5015"
+      ],
+      "items": [
+        {
+          "locator": "Chair, criticism, note 1 and last paragraph, L4985–4989, L5009–5015",
+          "summary": "Turn an apparent failing into a precise tribute by borrowing the very habit commemorated.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The critic's privilege exercised once"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Capitalism, Socialism and Democracy",
+      "scope": "partial",
+      "read": [
+        "I.1 and the close of I.4, L266–278, L526–530",
+        "I.3, exploitation and accumulation, L382–398, L454–456",
+        "II.5–6, the compound calculation, L562–578, L602–608",
+        "II.7, both corollaries, L646–668",
+        "II.8, war risk and the net effect, L678–684, L694–698, L746–752, L766–772",
+        "II.7–8, gale and brakes, L658–660, L668, L682–684, L698",
+        "II.11, rationalization, science and chivalry, L880–892, L896–904",
+        "II.12.I and II.14, L922–946, L1108–1110",
+        "II.12.II–III, L950–958, L970–980, L990–998",
+        "II.11–12, chivalry and the platform, L904, L970–974",
+        "II.13, definition and channels, L1034–1036, L1054–1072",
+        "III.16, consumer choice and the board, L1180–1196, L1212–1218, L1230–1234",
+        "III.16, investment and comparison, L1204–1206, L1220",
+        "III.19, maturity and its contrary, L1472–1496, L1504–1510, L1524",
+        "IV.21.I, L1688–1694",
+        "IV.21–22, common good and leadership, L1688–1694, L1788–1802",
+        "IV.21.III and 22.I, L1726–1750, L1798–1802",
+        "IV.23, conditions and socialism, L1910–1944, L1972–1976",
+        "V.27.I, the outbreak of war, L2270–2280",
+        "II, Prologue and III.15, L542–550, L1142–1148",
+        "I.3, the scattered passages, and II.7–8, L422, L656–660, L684",
+        "V.24–25, the immediate program, L2024–2036, L2072",
+        "V.26.I and V.26.V, L2108–2112, L2206–2208",
+        "V.26.V, Bernstein, L2228–2234",
+        "New introduction, L200–244",
+        "V.26.II, L2140"
+      ],
+      "items": [
+        {
+          "locator": "I.1 and the close of I.4, L266–278, L526–530",
+          "summary": "Account for the joint success of scientific and redemptive claims and its cost to consistency.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How a secular gospel found its congregation"
+          ]
+        },
+        {
+          "locator": "I.3, exploitation and accumulation, L382–398, L454–456",
+          "summary": "Rebuild the best surviving result of an argument after removing a faulty foundation.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The appeal from an unsound proof"
+          ]
+        },
+        {
+          "locator": "II.5–6, the compound calculation, L562–578, L602–608",
+          "summary": "Audit a conditional extrapolation against missing goods, efficiency and distribution.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How many hours for a pair of stockings?"
+          ]
+        },
+        {
+          "locator": "II.7, both corollaries, L646–668",
+          "summary": "Distinguish current use of an apparatus from the creation and displacement of structures.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Administration and industrial mutation"
+          ]
+        },
+        {
+          "locator": "II.8, war risk and the net effect, L678–684, L694–698, L746–752, L766–772",
+          "summary": "Identify what expansion a restriction protects and what the comparison silently assumes.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The missing policy of insurance"
+          ]
+        },
+        {
+          "locator": "II.7–8, gale and brakes, L658–660, L668, L682–684, L698",
+          "summary": "Make the contrary assumption audible, then spend an analogy on the apparent paradox.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The motorcar with its brakes on"
+          ]
+        },
+        {
+          "locator": "II.11, rationalization, science and chivalry, L880–892, L896–904",
+          "summary": "Trace an intellectual civilization to training, recruitment, resources and the application of criticism to its own supports.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The habits of the countinghouse escape"
+          ]
+        },
+        {
+          "locator": "II.12.I and II.14, L922–946, L1108–1110",
+          "summary": "Keep the conditional extinction of a function distinct from continuing technical performance.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The men who prepare their own superannuation"
+          ]
+        },
+        {
+          "locator": "II.12.II–III, L950–958, L970–980, L990–998",
+          "summary": "Distinguish lost political protection from weakened allegiance to the substance of property.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Who will go to the platform?"
+          ]
+        },
+        {
+          "locator": "II.11–12, chivalry and the platform, L904, L970–974",
+          "summary": "Move down several social registers in the course of a single appraisal.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#A knight in the countinghouse"
+          ]
+        },
+        {
+          "locator": "II.13, definition and channels, L1034–1036, L1054–1072",
+          "summary": "Identify the position that makes hostility reproducible without presupposing venality.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#A livelihood in criticism"
+          ]
+        },
+        {
+          "locator": "III.16, consumer choice and the board, L1180–1196, L1212–1218, L1230–1234",
+          "summary": "Reconstruct one feasible calculation while marking the difference between logical and administrative claims.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#How the industrial boards get their prices"
+          ]
+        },
+        {
+          "locator": "III.16, investment and comparison, L1204–1206, L1220",
+          "summary": "Test whether a disability belongs to an institutional order by relaxing an auxiliary rule.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#A bridge the schema cannot build"
+          ]
+        },
+        {
+          "locator": "III.19, maturity and its contrary, L1472–1496, L1504–1510, L1524",
+          "summary": "Distinguish the quality of an eventual arrangement from the cost of trying to reach it now.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#When the act of transfer changes the problem"
+          ]
+        },
+        {
+          "locator": "IV.21.I, L1688–1694",
+          "summary": "Remove a premise, restore it in the opponent's favor, then remove the object it was supposed to explain.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#What becomes of the third proposition?"
+          ]
+        },
+        {
+          "locator": "IV.21–22, common good and leadership, L1688–1694, L1788–1802",
+          "summary": "Replace a presumed common will with a test of effective appointment through competition.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#A contest to decide who decides"
+          ]
+        },
+        {
+          "locator": "IV.21.III and 22.I, L1726–1750, L1798–1802",
+          "summary": "Account for variation within one citizen and bring the formation of political wants inside the explanation.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#The grocer, the town hall and the manufactured will"
+          ]
+        },
+        {
+          "locator": "IV.23, conditions and socialism, L1910–1944, L1972–1976",
+          "summary": "Assess the conditions of successful government separately from classification as democratic.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What makes electoral competition tolerable in office?"
+          ]
+        },
+        {
+          "locator": "V.27.I, the outbreak of war, L2270–2280",
+          "summary": "Use the costly occasion to discover a priority that an unchanged platform had concealed.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#An allegiance disclosed by a refusal"
+          ]
+        },
+        {
+          "locator": "II, Prologue and III.15, L542–550, L1142–1148",
+          "summary": "Give the short answer immediately, then deprive the answer by itself of interest.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The answer precedes its warrant"
+          ]
+        },
+        {
+          "locator": "I.3, the scattered passages, and II.7–8, L422, L656–660, L684",
+          "summary": "Change the register locally where the phrase identifies a difficulty of evidence.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#A learned expression with a very small office"
+          ]
+        },
+        {
+          "locator": "V.24–25, the immediate program, L2024–2036, L2072",
+          "summary": "Find a source of ideological inconsistency in the practical conditions of a party's existence.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#When a party has no present tense"
+          ]
+        },
+        {
+          "locator": "V.26.I and V.26.V, L2108–2112, L2206–2208",
+          "summary": "Ask what made an unheroic form of intervention effective in one period and an unexpected sponsor effective elsewhere.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#Two costumes for an advance in social policy"
+          ]
+        },
+        {
+          "locator": "V.26.V, Bernstein, L2228–2234",
+          "summary": "Use the opponent's supposed hierarchy of offenses until the closing invitation exposes it.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The crime grows steadily less alarming"
+          ]
+        },
+        {
+          "locator": "New introduction, L200–244",
+          "summary": "The Routledge edition adds a contemporary appraisal by Joseph E. Stiglitz.",
+          "role": "other speaker",
+          "reason": "Later reception. Its evaluative language and retrospective observations have no place in first-person evidence."
+        },
+        {
+          "locator": "V.26.II, L2140",
+          "summary": "Lenin's claim to a restoration of orthodoxy accompanies an account of who would act on whose behalf.",
+          "role": "support",
+          "reason": "A useful further example of the instability of party labels. No generalization about all revolutions from this party history."
+        }
+      ]
+    },
+    {
+      "title": "Capitalism, three prefaces",
+      "scope": "partial",
+      "read": [
+        "1942, arrangement and personal evidence, L2570–2586",
+        "1946, professional objection as reported, L2596",
+        "1946, management and enterprise, L2594–2596",
+        "1946, monopoly, L2598–2604",
+        "1946, the second charge, L2598–2600",
+        "1946, the reader's objection, L2606",
+        "1946, defeatism, L2608–2610",
+        "1949, England, L2618–2622, L2632",
+        "1949, the English test, L2622–2628, L2634–2640",
+        "Acknowledgment of the early form of Part II, L2586"
+      ],
+      "items": [
+        {
+          "locator": "1942, arrangement and personal evidence, L2570–2586",
+          "summary": "Acknowledge an uneven distribution of experience and the debt to an earlier lecture.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The limits of an uneven book"
+          ]
+        },
+        {
+          "locator": "1946, professional objection as reported, L2596",
+          "summary": "Keep the objection distinct and locate its factual claim.",
+          "role": "dissent",
+          "targets": [
+            "references/voice/stance.md#An objection about a return on selling"
+          ],
+          "cue": "economist reported in the 1946 preface"
+        },
+        {
+          "locator": "1946, management and enterprise, L2594–2596",
+          "summary": "Preserve a critic's full point on pay for service while retaining the contested prediction in a narrower sense.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#An objection about a return on selling"
+          ]
+        },
+        {
+          "locator": "1946, monopoly, L2598–2604",
+          "summary": "Convert a sharp reply into propositions which give an adversary several definite places to object.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#Where the economic objection can be met"
+          ]
+        },
+        {
+          "locator": "1946, the second charge, L2598–2600",
+          "summary": "Control the sudden force of a reply by restricting its object precisely.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#Two very unequal quantifiers"
+          ]
+        },
+        {
+          "locator": "1946, the reader's objection, L2606",
+          "summary": "Preserve a refusal motivated by the object of a particular book and the anticipated cost to its author.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#The price of a last chapter of advice"
+          ]
+        },
+        {
+          "locator": "1946, defeatism, L2608–2610",
+          "summary": "Repudiate the application of a psychological charge and turn the report toward rival audiences.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#What a report can do to two crews"
+          ]
+        },
+        {
+          "locator": "1949, England, L2618–2622, L2632",
+          "summary": "Distinguish responsibility for a misunderstanding from surrender of a diagnosis.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The foreign reader and the offending phrase"
+          ]
+        },
+        {
+          "locator": "1949, the English test, L2622–2628, L2634–2640",
+          "summary": "Separate postwar difficulties of readjustment from evidence of a change in the accepted social order.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What counts as resistance?"
+          ]
+        },
+        {
+          "locator": "Acknowledgment of the early form of Part II, L2586",
+          "summary": "The 1936 Agriculture lecture preceded the book's argument.",
+          "role": "support",
+          "reason": "The relation is kept in the preface entry. Count related claims once. The interventions from the floor add distinct interactional evidence."
+        }
+      ]
+    },
+    {
+      "title": "The March into Socialism",
+      "scope": "partial",
+      "read": [
+        "Opening definition, L2650–2654",
+        "Opening and fiscal concessions, L2652–2660, L2672–2674, L2698–2702",
+        "Limits of classification, L2654"
+      ],
+      "items": [
+        {
+          "locator": "Opening definition, L2650–2654",
+          "summary": "Identify the direction of production independently of local discretion and competitive devices.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Who directs and who chooses?"
+          ]
+        },
+        {
+          "locator": "Opening and fiscal concessions, L2652–2660, L2672–2674, L2698–2702",
+          "summary": "Measure the shift in premises accepted by those denying a trend and keep its possible endings open.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How far an opponent has come"
+          ]
+        },
+        {
+          "locator": "Limits of classification, L2654",
+          "summary": "The guild alternative and the Catholic encyclical are discussed conditionally.",
+          "role": "support",
+          "reason": "Retain the institutional alternative under public direction. The religious setting of that conjecture limits wider extrapolation."
+        }
+      ]
+    },
+    {
+      "title": "History of Economic Analysis",
+      "scope": "partial",
+      "read": [
+        "I.1, filiation and the demarcation of science, L863–881, L891–905",
+        "I.2, history and economic sociology, L933–949, L1059",
+        "I.4, individual and collective pictures, L1241–1243, L1253–1267, L1279–1285",
+        "I.4, ideology and proof, L1263–1283, L1345, L1361–1363",
+        "I.4, vision and procedure, L1331–1345, L1361–1373",
+        "I.4, systems and tools, L1293–1295, L1309–1319",
+        "II.2, The Great Gap, L1761–1769",
+        "II.2, value and note 23, L2075–2079",
+        "III.1, the position of Marx, L5669–5673, L5709",
+        "III.4 and III.6, profits and wages, L6791–6801, L9183, L9373",
+        "III.4, the wheat proposition, L6801",
+        "II.1 and IV.1, L1447, L10449–10457",
+        "IV.4–5 and IV.7, common analytical ground, L11289, L11437, L13141–13159",
+        "IV.5, Walras and Marshall, L11465, L11561–11569, L11607",
+        "IV.5, reported dissent in note 8, L11737–11739",
+        "IV.5, Böhm-Bawerk, notes 8–9, L11737–11739",
+        "IV.7, Cassel in note 1, L13143–13151",
+        "IV.8, advances and impediments in credit theory, L15331–15335, L15345, L15359–15367",
+        "V.5, reception, apparatus and vision, L16083–16099",
+        "Editor's account of unfinished passages, L737–769, L1375–1377",
+        "The opposition between deduction and observation, L1391",
+        "The translation of a program into a political recipe, L1035",
+        "Editorial note on equilibrium analysis, L13127–13137"
+      ],
+      "items": [
+        {
+          "locator": "I.1, filiation and the demarcation of science, L863–881, L891–905",
+          "summary": "Define the object of a history of tools and accept the uncomfortable inclusions.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Which foundation can be dated?"
+          ]
+        },
+        {
+          "locator": "I.2, history and economic sociology, L933–949, L1059",
+          "summary": "Preserve the forced choice, the reasons and the fourth field.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#If one technique alone were allowed"
+          ]
+        },
+        {
+          "locator": "I.4, individual and collective pictures, L1241–1243, L1253–1267, L1279–1285",
+          "summary": "Separate rationalization, ideology, advocacy, interference with proof and valuation.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#Three injuries to an argument, or none"
+          ]
+        },
+        {
+          "locator": "I.4, ideology and proof, L1263–1283, L1345, L1361–1363",
+          "summary": "Apply the sociology of knowledge to the critic, then bring the disputed proposition back to proof.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The fire escape of the detached intelligence"
+          ]
+        },
+        {
+          "locator": "I.4, vision and procedure, L1331–1345, L1361–1373",
+          "summary": "Follow the traffic in both directions between the first picture and its attempted demonstration.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#What the vision has to give up"
+          ]
+        },
+        {
+          "locator": "I.4, systems and tools, L1293–1295, L1309–1319",
+          "summary": "Preserve a comparative criterion that can survive rejection of every policy conclusion.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What can be surrendered in Smith"
+          ]
+        },
+        {
+          "locator": "II.2, The Great Gap, L1761–1769",
+          "summary": "Distinguish competence in solving problems, probability of reflection and survival of analysis.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#An empire and a gap in the record"
+          ]
+        },
+        {
+          "locator": "II.2, value and note 23, L2075–2079",
+          "summary": "Demand the causal proposition before assigning a doctrine to its supposed forerunners.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How much labor makes a labor theory?"
+          ]
+        },
+        {
+          "locator": "III.1, the position of Marx, L5669–5673, L5709",
+          "summary": "Give objectors a real grievance concerning the form of the inquiry.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#The price of taking an opponent to pieces"
+          ]
+        },
+        {
+          "locator": "III.4 and III.6, profits and wages, L6791–6801, L9183, L9373",
+          "summary": "Unfreeze assumptions and unpack aggregates before allowing a practical conclusion.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The Ricardian Vice and the Art of Triviality"
+          ]
+        },
+        {
+          "locator": "III.4, the wheat proposition, L6801",
+          "summary": "Turn the superlative virtue of a theorem into the measure of its practical poverty.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The theory which lacks nothing"
+          ]
+        },
+        {
+          "locator": "II.1 and IV.1, L1447, L10449–10457",
+          "summary": "Identify consolidation after controversy and distinguish apparent finality from a forecast.",
+          "role": "support",
+          "targets": [
+            "references/framework/lenses.md#The repose of a Classical Situation"
+          ]
+        },
+        {
+          "locator": "IV.4–5 and IV.7, common analytical ground, L11289, L11437, L13141–13159",
+          "summary": "Compare tools in use within a dated population and identify who is missed by sampling it badly.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#How to sample a scientific quarrel"
+          ]
+        },
+        {
+          "locator": "IV.5, Walras and Marshall, L11465, L11561–11569, L11607",
+          "summary": "Rank invention and representative achievement on different grounds.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#Two first places in one competition"
+          ]
+        },
+        {
+          "locator": "IV.5, reported dissent in note 8, L11737–11739",
+          "summary": "Keep the reported prediction under the name of the participant.",
+          "role": "dissent",
+          "targets": [
+            "references/voice/architecture.md#A footnote with a dissenter in it"
+          ],
+          "cue": "Menger as recalled by Schumpeter"
+        },
+        {
+          "locator": "IV.5, Böhm-Bawerk, notes 8–9, L11737–11739",
+          "summary": "Interrupt the succession of estimates with a recollection running against a convenient line of descent.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#A footnote with a dissenter in it"
+          ]
+        },
+        {
+          "locator": "IV.7, Cassel in note 1, L13143–13151",
+          "summary": "Follow the bibliographical precision through the delayed reversal of emphasis.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#The note which ends on the profession"
+          ]
+        },
+        {
+          "locator": "IV.8, advances and impediments in credit theory, L15331–15335, L15345, L15359–15367",
+          "summary": "Detect how an institutional scruple can obstruct recognition of a familiar operation.",
+          "role": "support",
+          "targets": [
+            "references/framework/inquiry.md#The coin which its owner can still spend"
+          ]
+        },
+        {
+          "locator": "V.5, reception, apparatus and vision, L16083–16099",
+          "summary": "Separate political relief, ingenuity in construction and the weight the construction will bear.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The three achievements of a successful doctrine"
+          ]
+        },
+        {
+          "locator": "Editor's account of unfinished passages, L737–769, L1375–1377",
+          "summary": "The editor supplied connective matter, headings and other apparatus and marked additions. The ideology chapter is incomplete.",
+          "role": "other speaker",
+          "reason": "These distinctions regulate attribution. Do not manufacture the planned sections or treat a bracketed completion as authorial speech."
+        },
+        {
+          "locator": "The opposition between deduction and observation, L1391",
+          "summary": "A parallel account joins fact finding and theory in one revisable operation.",
+          "role": "support",
+          "reason": "The unbracketed account at 1331–1345 carries the argument. The editorial boundary just above makes the parallel unsafe as an additional independent occurrence."
+        },
+        {
+          "locator": "The translation of a program into a political recipe, L1035",
+          "summary": "Theorists can neglect to state the values in a proposal.",
+          "role": "support",
+          "reason": "The selection of the method, the limits of Smith's policy and the prefaces already distinguish the cases. This line is kept as a cross-check."
+        },
+        {
+          "locator": "Editorial note on equilibrium analysis, L13127–13137",
+          "summary": "Goodwin helped assemble the chapter from pieces. Alternatives were removed and additions made.",
+          "role": "other speaker",
+          "reason": "Keep the argument about leaders and followers and the Cassel note as evidence of an unfinished text. The note about assembly is the editor's."
+        }
+      ]
+    }
+  ]
+}

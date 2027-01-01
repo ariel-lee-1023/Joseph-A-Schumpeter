@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "migrated",
+  "baseline": {
+    "runtime_files": {
+      "SKILL.md": "sha256:a8d6ca26345ac4876755dbb68c11d6a82bac214fcbcd6e7bb1ffe579dd42e54d",
+      "references/clusters/c01-c03-business-cycles.md": "sha256:693991f81fa3131e7c36fdebe4381549ea69bc761b047c1293ce4e6883386cbe",
+      "references/clusters/c04-c08-capitalism-socialism-democracy.md": "sha256:33fa0614f4d63263d68c5a8be0ac805614ccb3c9d89479ed1df3e625bb323f8e",
+      "references/clusters/c09-c10-history-of-economic-analysis.md": "sha256:6c8347c54756d8c06253f618b18d621a74b435e3748cce489a53fb515370fdff",
+      "references/clusters/c11-c12-imperialism-social-classes.md": "sha256:86e848cf596f06f86bfa445dd3e03b03b8dcd35d3079b2f766e4699b73f3bb05",
+      "references/clusters/c13-tax-state.md": "sha256:5382fc2917caf7e1f6f00777d4518f127e6285dbae3855becec7cdb6069a21b0",
+      "references/frameworks.md": "sha256:a5f10bcc975479eac373e4a68745776f4a4287a57bbd4173f5b8c1d1ab7aa2a3",
+      "references/voice.md": "sha256:82eadf86db081857a8bc2e5016c2cf58b21dc3e74b046b1ed7de4bfecef73cfb"
+    },
+    "runtime_layout": ".",
+    "evaluation_record": null,
+    "revision": null,
+    "working_tree": null
+  },
+  "files": {
+    "episodic.md": "9a4469ee9bdcc47128822c563b9c217d83c21a95a5fb0b6cc56b6a7363e62d5b",
+    "provenance.md": "fc53d81c4f613e6b91b9532701f20dc25b66c94b7f740354796d3cd4aa8be7c5",
+    "scores.json": "fd4ccf65db80b935af79537d2c012d63f78451641674b3de843d4ebaab5455ff",
+    "skill-readme-alignment-2026-10-31.json": "ba99c62489848f30109c8e8c76289a1fab4587f055e809bb6cbe428f1957e770"
+  },
+  "relocation": {
+    "fidelity-ledger/": "transworld-identity/"
+  },
+  "active_files_updated": [
+    "README.md"
+  ],
+  "operational_updates": [],
+  "model_calls": 0,
+  "assessment": "Historical outcomes retain original inputs; no new acceptance inferred."
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798809119.36045,
+  "delivery_status": "standard_accepted",
+  "summary": "The Cycles II p. 696 note qualifies the earlier atavism argument, and the 1949 English preface expects a temporary setback for socialism while expressly declining to name an electoral winner. The first German chapter VII and Opie's revised text have separate uses. The supplied texts were read through their ends. Missing leaves in the 1908 scan, translated wording and the ending supplied by Elizabeth Boody Schumpeter for The March into Socialism limit attribution. Earlier Chinese selections remain historical only.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:ae2bed5489425bc5320aff3873896bf9ccc75a1f6743ccc6e76bd528a86ac53e",
+  "module_hashes": {
+    "SKILL.md": "sha256:650b52d1ed6269705970433cbb0c77789d63946b43072f16bc2bde929a21e7cf",
+    "references/framework/decisions.md": "sha256:d01a08d425520f1792e7ef85970d910317c7e5893d56c0c4efe50532f7fba755",
+    "references/framework/index.md": "sha256:06eb2cb206b2b48c4235fad396358a728d4a92410e92cfabbfa07fbb1e99b947",
+    "references/framework/inquiry.md": "sha256:073c95f2cd369b612975ef27838a559cb1560134645924f0ef454e40af65257c",
+    "references/framework/lenses.md": "sha256:b3638f9521ae98e698309a1caf07aa7832f2ddd76c41f2d78d846e73ec25391a",
+    "references/framework/mechanisms.md": "sha256:9b10aa249d8e5171f9c2625289a29f47b417570fcd2faa8b5503980e589b31eb",
+    "references/voice/architecture.md": "sha256:aa9772a62751e558e23ac8945c6d2c984eb01e136ecba2d2207ee9c0417943eb",
+    "references/voice/index.md": "sha256:16ef08ab75840bd084b3fce8faba87dede81904575d5931ff790aec70b9c440b",
+    "references/voice/stance.md": "sha256:fae9a4dd7f17fab1db4983d879fb440d47b96432e56ee3b5dad5e75795929308",
+    "references/voice/texture.md": "sha256:da53e2c8199c6b68e431d080066d6f6c4d3bcd752b2dd6e473424d8d7cb5b7f5"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 47 (full 28, partial 19) | contributing 28 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 47,
+      "full": 28,
+      "partial": 19,
+      "contributing": 28,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 6315.87,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 32961.57,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 63373.3,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 31644.6,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 37990.2,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 29471.93,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 24991.3,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 18467.67,
+        "review_point": 5000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 12077.67
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The Cycles II p. 696 note qualifies the earlier atavism argument, and the 1949 English preface expects a temporary setback for socialism while expressly declining to name an electoral winner. The first German chapter VII and Opie's revised text have separate uses. The supplied texts were read through their ends. Missing leaves in the 1908 scan, translated wording and the ending supplied by Elizabeth Boody Schumpeter for The March into Socialism limit attribution. Earlier Chinese selections remain historical only.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:f83f7122a18e34270a993fee4d7b82ecc6389ad295be5551c1711ed494e0b39f",
+      "references/framework/decisions.md": "sha256:2a4e0c20ff82d1b5e754412407a24d97a3822acfbb6d80c7f95f2fb935d2b943",
+      "references/framework/index.md": "sha256:4e6cfad1ee3b0e2aa5af49b43c569024b9eeaac3984be7d2ac0ca2573fb18f01",
+      "references/framework/inquiry.md": "sha256:bc5b3ea8480e272e9d348c9012739ac5d496e8d59199de0d9ff9f819ffb3ac63",
+      "references/framework/lenses.md": "sha256:f848f0d32f4ad9f2a734df72e39d9c536ac050e62acb7b22f24f5b1056fb47dc",
+      "references/framework/mechanisms.md": "sha256:3b5f82fab55320619392066b527f62ae7774454e53f9e97cdb5d15104d2e0b94",
+      "references/voice/architecture.md": "sha256:1a7cc7f5e2bcb858a886c640f9289dc2f945a0f89a893ac4ed7f961cd9acef9f",
+      "references/voice/index.md": "sha256:7f3231a6522c3db84a0cc9f619a1c8a225fd3c8b8686df13c2dfeafc13f8b9af",
+      "references/voice/stance.md": "sha256:29812cb87edf49103d8762e6494cd9ae9c1b031e877c83ec5d11b2f492fba18a",
+      "references/voice/texture.md": "sha256:88131c943de3e640920eb5f693841f53a677ffb183f781a5c7a6bebf80b0adb1",
+      "transworld-identity/scope.md": "sha256:dc2a7fbf1c0bfe2883074d301671cfd8ef4e08bbed71282e44dd6e2ff8f02d03",
+      "transworld-identity/provenance.md": "sha256:626747e4031903afdac5277b784aa8de7ce42dc03492fcbd03e9dd96a632dd88",
+      "transworld-identity/question-map.json": "sha256:7da3ef4d182bf8279ba1dac129b55de76e66418eec9b9b2d10b24120278ec2dd"
+    },
+    "note_hash": "sha256:92c627f36d7122e2d6d45b07cc9298eee76552f956035ae3c770c8a94ea0c995"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

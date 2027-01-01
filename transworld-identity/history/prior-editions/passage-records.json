@@ -1,0 +1,2570 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "JS-001",
+      "source": "Theoretische Nationalökonomie — Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie, 1908, German",
+      "locator": "I.6, pp. 94–95, L5350–5416",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WN-5350-5416",
+      "situation": "Demarcating pure theory in a dispute over its method. I.6, pp. 94–95",
+      "audience": "Economists and critics of individualism",
+      "available_information": "Restrict methodological individualism to the object of explanation.",
+      "constraints": "Repeated scan leaves and imperfect OCR. Selected arguments in German, no inference about English cadence.",
+      "observation": "For certain questions of price a man's purchases will do. The very same man's motives may have to be explained by his family, class and surroundings. Taking his conduct as a datum makes no discovery about the ultimate seat of human action and confers no dignity upon a particular organization of society. In the theory of organization itself the device may get us very little way.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Variation relative to a given structure"
+      ],
+      "exceptions": [
+        "The appearance of a new structure is a further question."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#An individual as a unit of account",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Restrict methodological individualism to the object of explanation."
+      }
+    },
+    {
+      "id": "JS-002",
+      "source": "Theoretische Nationalökonomie — Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie, 1908, German",
+      "locator": "IV.2, the last example, L23721–23756",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WN-23721-23756",
+      "situation": "Demarcating pure theory in a dispute over its method. IV.2, the last example",
+      "audience": "Economists and critics of individualism",
+      "available_information": "A substitution in a static model must represent the actual change in services.",
+      "constraints": "Repeated scan leaves and imperfect OCR. Selected arguments in German, no inference about English cadence.",
+      "observation": "Merely adding another tool to a stock of tools misses the circumstance that the new machine releases labor. For a sufficiently small disturbance one might provisionally credit the buyers with an additional command of labor and follow the variations throughout the system. This artifice yields the static repercussions to the extent that the substitution holds. The appearance of the machine is still to be explained.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Variation relative to a given structure"
+      ],
+      "exceptions": [
+        "The appearance of a new structure is a further question."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What would a new machine count as?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A substitution in a static model must represent the actual change in services."
+      }
+    },
+    {
+      "id": "JS-003",
+      "source": "Theoretische Nationalökonomie — Das Wesen und der Hauptinhalt der theoretischen Nationalökonomie, 1908, German",
+      "locator": "V.5, distribution and dynamics, L27868–27916, L27983–28004",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WN-27868-27916-27983-28004",
+      "situation": "Demarcating pure theory in a dispute over its method. V.5, distribution and dynamics",
+      "audience": "Economists and critics of individualism",
+      "available_information": "Resist early unification when the questions demand different evidence.",
+      "constraints": "Repeated scan leaves and imperfect OCR. Selected arguments in German, no inference about English cadence.",
+      "observation": "Variations of a static system supply no general law of the historical movement of relative incomes. A dynamic problem may be accessible to everyday observation, another to statistical work, a third to neither. In 1908 the better prospect lies in letting each develop its own treatment. A name for what falls outside statics supplies very little warrant for a theory of all history or a scientific politics.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Variation relative to a given structure"
+      ],
+      "exceptions": [
+        "The appearance of a new structure is a further question."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#How much unity to exact of a science"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Resist early unification when the questions demand different evidence."
+      }
+    },
+    {
+      "id": "JS-004",
+      "source": "Entwicklung, first edition — Theorie der wirtschaftlichen Entwicklung, dated 1912 on title, 1911 preface and publication according to the 1934 account, German",
+      "locator": "VII, given and sought, L18944–18994",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-first-culture",
+      "situation": "Early account of the process and its extension to cultural change. VII, given and sought",
+      "audience": "Readers of the first edition",
+      "available_information": "Define the static question by the response to data, even changing data.",
+      "constraints": "Chapter VII and the original formulations of II and VI are edition-specific. The OCR is used for argument.",
+      "observation": "A population with given wants, techniques, stocks and organization can be asked what quantities it will produce and exchange, and at what prices. Vary a datum and compare the new adjustment with the old. The data have changed. The question remains static, for the apparatus is still explaining how people accommodate themselves to the conditions given them. The origin of a new condition within the process is a second problem.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Variation relative to a given structure"
+      ],
+      "exceptions": [
+        "The appearance of a new structure is a further question."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A moving economy may still be static",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Define the static question by the response to data, even changing data."
+      }
+    },
+    {
+      "id": "JS-005",
+      "source": "Entwicklung, first edition — Theorie der wirtschaftlichen Entwicklung, dated 1912 on title, 1911 preface and publication according to the 1934 account, German",
+      "locator": "II, Mann der Tat, L5706–5746",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-initiative",
+      "situation": "Early account of the process and its extension to cultural change. II, Mann der Tat",
+      "audience": "Readers of the first edition",
+      "available_information": "Trace the initial losses incurred to form demand.",
+      "constraints": "Chapter VII and the original formulations of II and VI are edition-specific. The OCR is used for argument.",
+      "observation": "The man of action may have to give away the first articles, sell at a loss, interest people of consequence and press a use upon buyers who never asked for it. Their previous purchases could scarcely have told him to do this. The successful article will presently appear in the demand schedules from which no one could originally have deduced its appearance.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II, Mann der Tat"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A market may have to be made",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Trace the initial losses incurred to form demand."
+      }
+    },
+    {
+      "id": "JS-007",
+      "source": "Entwicklung, first edition — Theorie der wirtschaftlichen Entwicklung, dated 1912 on title, 1911 preface and publication according to the 1934 account, German",
+      "locator": "IV, costs and own inputs, L11862–11914",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-interest-arguments",
+      "situation": "Early account of the process and its extension to cultural change. IV, costs and own inputs",
+      "audience": "Readers of the first edition",
+      "available_information": "Let the disputed charge enter the calculation and see what remains.",
+      "constraints": "Chapter VII and the original formulations of II and VI are edition-specific. The OCR is used for argument.",
+      "observation": "Charge the undertaking for the owner's labor, rent on his own land and a premium for risk. A reader who holds interest to be a third static income is welcome to put interest on owned capital among costs as well. If the surplus can be exhibited even on this reckoning, the reader need surrender no theory of interest to recognize entrepreneurial profit.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Credit and development enter the model."
+      ],
+      "exceptions": [
+        "The rival proof turns on the return to lengthening production."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Can the proof survive a rival theory of interest?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Let the disputed charge enter the calculation and see what remains."
+      }
+    },
+    {
+      "id": "JS-008",
+      "source": "Entwicklung, first edition — Theorie der wirtschaftlichen Entwicklung, dated 1912 on title, 1911 preface and publication according to the 1934 account, German",
+      "locator": "VI, final objections, L18790–18882",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-crisis",
+      "situation": "Early account of the process and its extension to cultural change. VI, final objections",
+      "audience": "Readers of the first edition",
+      "available_information": "Separate necessary rearrangement, error and the institutions giving error its form.",
+      "constraints": "Chapter VII and the original formulations of II and VI are edition-specific. The OCR is used for argument.",
+      "observation": "A central direction can make new combinations by command. Obsolete uses must still give way, and a misguided investment still costs society something even though losses fall on different shoulders. Can there be a crisis? There can be no run on an absent exchange. There can be such general loss of faith in the work done that the direction is driven to hasty measures quite unnecessary to readjustment. That is the abnormal course, and a recognizably similar one.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VI, final objections"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A panic without a stock exchange"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Separate necessary rearrangement, error and the institutions giving error its form."
+      }
+    },
+    {
+      "id": "JS-010",
+      "source": "Entwicklung, first edition — Theorie der wirtschaftlichen Entwicklung, dated 1912 on title, 1911 preface and publication according to the 1934 account, German",
+      "locator": "VII, opening and end, L18942–18966, L21886–21936",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-first-culture",
+      "situation": "Early account of the process and its extension to cultural change. VII, opening and end",
+      "audience": "Readers of the first edition",
+      "available_information": "Change the scale of an argument and limit the final claim.",
+      "constraints": "Chapter VII and the original formulations of II and VI are edition-specific. The OCR is used for argument.",
+      "observation": "Profit, interest, crisis and the character of the capitalist economy have so far claimed attention one at a time. Turn the inquiry round. What has this way of answering the separate questions told us about development itself? Begin again with the narrowest soluble problem. Even after the argument has reached the interaction of art and politics it closes by specifying what one still cannot deduce. The first edition makes this excursion. The shorter editions end elsewhere.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "First German edition alone for this chapter"
+      ],
+      "exceptions": [
+        "Absence from 1926 does not prove a recantation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The return from four answers to a new question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Change the scale of an argument and limit the final claim."
+      }
+    },
+    {
+      "id": "JS-012",
+      "source": "Development, Opie — The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "locator": "English preface, L112–116",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-old-book",
+      "situation": "English presentation of an earlier system with a retrospective preface. English preface",
+      "audience": "English readers and critics of the German editions",
+      "available_information": "The writer explicitly says his work now requires at least three movements.",
+      "constraints": "An acknowledged lag separates the author's newer views from the retained model. The rendering of German prose does not measure his unaided English.",
+      "observation": "Start by making complete satisfaction with one's earlier work a damaging verdict upon one's subsequent labors. Give a change of mind substantial enough to cost something. A book, like a child that has left home, acquires acquaintances and a history of its own. The comparison makes editorial restraint intelligible after the admission has made revision seem inevitable. It still leaves the new view on record.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A 1934 account of early and revised texts"
+      ],
+      "exceptions": [
+        "The single movement describes the retained model."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Allow a book a career of its own"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Turn an admission of changed opinion into a reason to leave the text standing."
+      }
+    },
+    {
+      "id": "JS-013",
+      "source": "Development, Opie — The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "locator": "I, reproduction of the stream, L198–224",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-EO-198-224",
+      "situation": "English presentation of an earlier system with a retrospective preface. I, reproduction of the stream",
+      "audience": "English readers and critics of the German editions",
+      "available_information": "Ask what inherited adjustment saves people from calculating each day.",
+      "constraints": "An acknowledged lag separates the author's newer views from the retained model. The rendering of German prose does not measure his unaided English.",
+      "observation": "The successor to this loaf need not reach the purchaser of this loaf. What reproduces itself is the connection of the stream of services and goods with previous experience. Strip away that experience while leaving tastes, culture, technical knowledge and stocks intact. The formidable work of reconstruction would exhibit what is accomplished in ordinary life by knowing approximately what to contribute and what to expect for it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I, reproduction of the stream"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Remove experience while leaving knowledge in place",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Ask what inherited adjustment saves people from calculating each day."
+      }
+    },
+    {
+      "id": "JS-017",
+      "source": "Development, Opie — The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "locator": "III, purchasing power and goods, L1148–1156, L1176–1190",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-EO-1148-1156-1176-1190",
+      "situation": "English presentation of an earlier system with a retrospective preface. III, purchasing power and goods",
+      "audience": "English readers and critics of the German editions",
+      "available_information": "Locate the means of drawing resources away from old uses.",
+      "constraints": "An acknowledged lag separates the author's newer views from the retained model. The rendering of German prose does not measure his unaided English.",
+      "observation": "A stock of machinery can lie idle in one man's possession while a second man lacks the means of acquiring it. The fund of purchasing power at the latter's disposal performs a service distinct from anything the machine will do. In the developmental sense of capital this disposal is decisive. It has its own market. An inventory of concrete goods answers another question.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, purchasing power and goods"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Capital available and capital spent",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Which order gave way?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Locate the means of drawing resources away from old uses."
+      }
+    },
+    {
+      "id": "JS-019",
+      "source": "Development, Opie — The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "locator": "IV, power looms, L1236–1260",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-loom",
+      "situation": "English presentation of an earlier system with a retrospective preface. IV, power looms",
+      "audience": "English readers and critics of the German editions",
+      "available_information": "Allow for the output price and displaced demand for factors before accepting a technical gain as profit.",
+      "constraints": "An acknowledged lag separates the author's newer views from the retained model. The rendering of German prose does not measure his unaided English.",
+      "observation": "Suppose one attendant turns out as much as six hand workers. At what price can the larger quantity be sold? Will what remains after his wages cover the loom per day? And can labor and land services be obtained at the old rates while the older concerns are bidding for them too? Only the margin that survives all three questions will do. The example allows the loom to have been made to order by somebody else.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A departure from an existing range of practice has been carried through."
+      ],
+      "exceptions": [
+        "Coincidence of persons cannot establish identity of functions. A cheaper unit alone cannot establish innovation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Six times the cloth",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Which service was performed?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Allow for the output price and displaced demand for factors before accepting a technical gain as profit."
+      }
+    },
+    {
+      "id": "JS-023",
+      "source": "Development, Opie — The Theory of Economic Development, 1934, Redvers Opie from the second German edition, with author participation",
+      "locator": "VI, last pages and note 191, L2264–2274",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-crisis",
+      "situation": "English presentation of an earlier system with a retrospective preface. VI, last pages and note 191",
+      "audience": "English readers and critics of the German editions",
+      "available_information": "Forecasting, changing the timing of construction and removing entrepreneurial uncertainty have different reach.",
+      "constraints": "An acknowledged lag separates the author's newer views from the retained model. The rendering of German prose does not measure his unaided English.",
+      "observation": "An improved prognosis can avert some panics. Shifting construction by public undertakings and great combines into depression may also spread the demand formerly crowded into the boom. Neither proposition implies that foreseeing a movement neutralizes it. Making the innovation itself a matter of calculation would work much more slowly and on the very conditions of the boom. The expectation here is that crises in the narrower sense will disappear before capitalism does.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A crisis separates normal readjustment from avoidable secondary harm."
+      ],
+      "exceptions": [
+        "Information and political feasibility limit selection by lenders."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#What foresight can moderate"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Forecasting, changing the timing of construction and removing entrepreneurial uncertainty have different reach."
+      }
+    },
+    {
+      "id": "JS-024",
+      "source": "Economic Doctrine and Method — R. Aris trans., Oxford University Press, 1954, early German sketch with bibliographic horizon 1912",
+      "locator": "I, political arithmetic, L431–433",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-MD-431-433",
+      "situation": "A first historical sorting of tools and disputes. I, political arithmetic",
+      "audience": "Students of economics and its methodological quarrels",
+      "available_information": "Compare an interpreted relation with a count or the ease of getting it.",
+      "constraints": "Doctrinal horizons differ from the later History. Aris supplies the English.",
+      "observation": "The decision to collect statistics distinguished Petty rather less from his contemporaries than the theoretical use he made of them. One may count in order to give magnitude to an already settled fact. King's inquiry into the relation of wheat supply to price went further. A numerical relation asks a question about the way quantities hang together. Its merit and the adequacy of the answer can be appraised separately.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I, political arithmetic"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Where counting becomes analysis"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Compare an interpreted relation with a count or the ease of getting it."
+      }
+    },
+    {
+      "id": "JS-025",
+      "source": "Economic Doctrine and Method — R. Aris trans., Oxford University Press, 1954, early German sketch with bibliographic horizon 1912",
+      "locator": "II, classes and product, L723–747",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-MD-723-747",
+      "situation": "A first historical sorting of tools and disputes. II, classes and product",
+      "audience": "Students of economics and its methodological quarrels",
+      "available_information": "Keep the interaction of classes, challenge a silent move from material to value.",
+      "constraints": "Doctrinal horizons differ from the later History. Aris supplies the English.",
+      "observation": "To exhibit the return of produce and expenditure through classes distinguished by their place in distribution was a permanent acquisition. Now watch the exchange of industrial products for food and raw materials. The argument has passed from the quantity of matter to the value of the articles, as if the latter were simply the monetary expression of the former. The circular account survives a criticism fatal to that theory of exchange.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II, classes and product"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Where the Tableau changes its units"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keep the interaction of classes, challenge a silent move from material to value."
+      }
+    },
+    {
+      "id": "JS-026",
+      "source": "Economic Doctrine and Method — R. Aris trans., Oxford University Press, 1954, early German sketch with bibliographic horizon 1912",
+      "locator": "III, crisis doctrines, L1887–1895",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-MD-1887-1895",
+      "situation": "A first historical sorting of tools and disputes. III, crisis doctrines",
+      "audience": "Students of economics and its methodological quarrels",
+      "available_information": "Limit the rejection of a simple overproduction theory to the inference it defeats.",
+      "constraints": "Doctrinal horizons differ from the later History. Aris supplies the English.",
+      "observation": "An addition to supply brings demand with it. The simple argument from too much of everything has met a serious objection. It does not follow that the things produced are in the proportions required. A shift in channels of trade can disclose the disproportion. The achievement of Say and James Mill stands apart from the sufficiency of the positive theory of crises erected upon it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, crisis doctrines"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The extent of the proof against a general glut"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Limit the rejection of a simple overproduction theory to the inference it defeats."
+      }
+    },
+    {
+      "id": "JS-027",
+      "source": "Economic Doctrine and Method — R. Aris trans., Oxford University Press, 1954, early German sketch with bibliographic horizon 1912",
+      "locator": "IV, historical school and closing retrospect, L1941–1951, L2525–2535",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-methodenstreit",
+      "situation": "A first historical sorting of tools and disputes. IV, historical school and closing retrospect",
+      "audience": "Students of economics and its methodological quarrels",
+      "available_information": "Compare programmatic distance with the difference in the work actually done.",
+      "constraints": "Doctrinal horizons differ from the later History. Aris supplies the English.",
+      "observation": "Give the historical school its hardest claim, the disciplined work of entering into a particular historical situation. At the close step back from declarations of principle and place the completed investigations side by side. It may now be difficult even to formulate a material difference large enough to explain the heat of the contest. That surprise leaves room for real disagreements. It takes away the easy history in which one school simply annihilates its predecessor.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "IV, historical school and closing retrospect"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#A quarrel viewed from its results"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Compare programmatic distance with the difference in the work actually done."
+      }
+    },
+    {
+      "id": "JS-028",
+      "source": "Das Wesen des Geldes — German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "locator": "II, history and logic, L943–951",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WG-943-951",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers. II, history and logic",
+      "audience": "Advanced students of money and credit",
+      "available_information": "Distinguish the historical emergence of a separate bearer from that of a function.",
+      "constraints": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "observation": "Trace the modern entrepreneur backwards and he presently vanishes. The transaction which interested us may still be there, combined with other performances in a man who has no separate occupational name. The simplest historical specimen need not be the simplest logical case. Nor need the record exhibit a function in isolation at any date.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II, history and logic"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Looking backwards for a separate type",
+        "SKILL.md#Persona perspective"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish the historical emergence of a separate bearer from that of a function."
+      }
+    },
+    {
+      "id": "JS-029",
+      "source": "Das Wesen des Geldes — German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "locator": "IV and IX, social accounting, L2636–2680, L4672–4689, L5043",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WG-2636-2680-4672-4689-5043",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers. IV and IX, social accounting",
+      "audience": "Advanced students of money and credit",
+      "available_information": "Distinguish reckoning possibilities, settling claims and the instrument of settlement.",
+      "constraints": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "observation": "A central direction might reckon costs and allot claims in one unit, making all entries in its own books. In an exchange economy the transfer of a bill can discharge an obligation by changing the holder of another claim. Imagine all these entries brought together. To understand what cancels against what is to understand something common to several arrangements. Currency is a particular device for effecting settlement. The reckoning unit alone settles no question about the comparability of satisfactions between persons.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "IV and IX, social accounting"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Calculation and settlement"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish reckoning possibilities, settling claims and the instrument of settlement."
+      }
+    },
+    {
+      "id": "JS-031",
+      "source": "Das Wesen des Geldes — German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "locator": "VIII, opening example, L4108–4133",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-bank-A",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers. VIII, opening example",
+      "audience": "Advanced students of money and credit",
+      "available_information": "Move one entry and let a decision force the institutional qualifications into view.",
+      "constraints": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "observation": "Put a single bank before us and collect all its fellows in B, expressly reserving the central bank. Let the directors be satisfied. Disturb the position for the most ordinary reason, their reluctance to lose a customer. What can they do now? One alternative disappears for convenience of exposition, another meets a convention of the trade. The identical gesture of putting two things aside has exposed two quite different grounds.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VIII, opening example"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Start the bank in motion",
+        "references/voice/index.md#A problem placed on the table"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Move one entry and let a decision force the institutional qualifications into view."
+      }
+    },
+    {
+      "id": "JS-032",
+      "source": "Das Wesen des Geldes — German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "locator": "VII and XII, bank statistics, L3521, L6210–6227",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WG-3521-6210-6227",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers. VII and XII, bank statistics",
+      "audience": "Advanced students of money and credit",
+      "available_information": "Investigate the perimeter and consolidation before inferring a movement of trade.",
+      "constraints": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "observation": "Include institutions performing the banking function even where usage denies them the name. Conversely, separate transfers between banks from the totals used to describe the payments of firms and households. A payment crossing banks yesterday can become a transfer within one bank after amalgamation. A change in the published aggregate may therefore be intelligible without any change in the underlying purchase.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VII and XII, bank statistics"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#When a merger alters yesterday's measure"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Investigate the perimeter and consolidation before inferring a movement of trade."
+      }
+    },
+    {
+      "id": "JS-033",
+      "source": "Das Wesen des Geldes — German manuscript edited posthumously by Fritz Karl Mann, Vandenhoeck & Ruprecht 1970, 2008 issue",
+      "locator": "XI, adjacent comparisons, L6062–6081",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WG-6062-6081",
+      "situation": "Reconstruction of accounting, monetary technique and the behavior of bankers. XI, adjacent comparisons",
+      "audience": "Advanced students of money and credit",
+      "available_information": "A chain of comparisons can span a changed inventory while remaining sensitive to the path.",
+      "constraints": "Unfinished text. Editorial expansions, title and introduction require separate attribution. Arguments checked in German, bank example also against the two printed pages.",
+      "observation": "No convincing single jump connects a list priced in the days of halberds and pack animals to one containing machine guns and airships. A succession of local comparisons may cross the distance. Its meaning depends upon events in the intervening intervals and upon the precise proportional change being measured. A comparison of markets so obtained confers no common scale of welfare on the inhabitants of two ages.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XI, adjacent comparisons"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#From the halberd to the airship"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A chain of comparisons can span a changed inventory while remaining sensitive to the path."
+      }
+    },
+    {
+      "id": "JS-034",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "I–III, institutional frontiers and response, L356–390, L516, L546–556, L998",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-BA-356-390-516-546-556-998",
+      "situation": "A theoretical and US historical selection from the economic treatise. I–III, institutional frontiers and response",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Distinguish an external occasion from an internal change of the data.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "A tariff, change of taxation or war can enter a narrowly defined problem from outside it. More production by the existing method may be passive adaptation. A new method occasioned by the very same demand alters the data. Institutional practice shades into business conduct, particularly in a system undergoing transition. Knowledge of the circulation of the blood of a dog, however perfect, still leaves the origin of dogs unexplained.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I–III, institutional frontiers and response"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What originates within a system",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish an external occasion from an internal change of the data."
+      }
+    },
+    {
+      "id": "JS-037",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, saving and accumulation, L1038–1054, L1130",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-distribution",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, saving and accumulation",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Identify what a receipt is earmarked for before measuring abstention.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Current receipts set aside to purchase a house for letting buy a title to income. A sum accumulated to buy the same house to live in merely arranges consumption in inconveniently large installments. Repayment of debt also counts as saving here. Deferring expenditure and hoarding cut across the distinction. The more easily counted aggregate may carry quite another meaning.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, saving and accumulation"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Two houses and the definition of saving"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Identify what a receipt is earmarked for before measuring abstention."
+      }
+    },
+    {
+      "id": "JS-038",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, initiating forces, L1152–1168",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-distribution",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, initiating forces",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Avoid placing results of evolution among its initiating assumptions.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Over half a century savings and additions to population can be very considerable indeed. Under ordinary conditions each increment may be absorbed as it arrives. Such growth supplies no sufficient reason for the alternation of booms and depressions. Moreover a stationary world would lack many of the very motives and sources of saving. To start the engine with those savings would put part of the result into the premises.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, initiating forces"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Why growth may be put aside"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Avoid placing results of evolution among its initiating assumptions."
+      }
+    },
+    {
+      "id": "JS-039",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, tire trouble, L1368–1380",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-invention",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, tire trouble",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Separate preparedness, prediction and the capacity to try an untried course.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "A motorist who has not foreseen a puncture may know to a nicety what to do about one. The incident lies within his horizon. Free choice among familiar expedients according to profit and foresight differs from deciding between a tried expedient and an untried possibility. This latter aptitude may well be distributed very unevenly. Nothing requires it to be the monopoly of a handful of heroes.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, tire trouble"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What lies beyond a horizon",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Which service was performed?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Separate preparedness, prediction and the capacity to try an untried course."
+      }
+    },
+    {
+      "id": "JS-044",
+      "source": "Cycles I — Business Cycles, first volume, McGraw-Hill, 1939",
+      "locator": "III, induced innovation, L5915–5955, L5968–5999",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ignition",
+      "situation": "Construction and historical trial of a model of economic evolution. III, induced innovation",
+      "audience": "Economists, historians, statisticians and willing general readers",
+      "available_information": "Trace uneven diffusion through a branch and the changes made by followers.",
+      "constraints": "The choices of approximation remain provisional. OCR of statistical material and italics is noisy.",
+      "observation": "The successful first step removes obstacles for others, above all in the affected trades. Hence the rush occurs both at particular times and in particular parts of the system. Copying seldom leaves the thing copied exactly as it was. Additional improvements made by followers and by old firms adapting themselves to the newcomer are induced innovations. A series of one-sided disturbances has consequences quite different from those of a concerted advance.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, induced innovation"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Why a disturbance comes in bunches",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Trace uneven diffusion through a branch and the changes made by followers."
+      }
+    },
+    {
+      "id": "JS-045",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "VII, electricity, railways, automobiles, L3762–3784, L3962",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ignition",
+      "situation": "A theoretical and US historical selection from the economic treatise. VII, electricity, railways, automobiles",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Identify the disturbance by the sequence of induced changes, independently of output share.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "The last great additions to railway construction could bulk large in the figures of a period whose new impulse came from electricity. Railways were also completing the work of an earlier period. Follow the disturbance from particular concerns to suppliers, alternatives and new outlets. Even the comparatively small early value added in automobiles did not prevent the motor trade from setting the makers of parts and rubber products to work.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A historical sequence compared with a working schema"
+      ],
+      "exceptions": [
+        "Neither dating a wave nor superposing curves proves its causes."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Where the movement caught fire",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Identify the disturbance by the sequence of induced changes, independently of output share."
+      }
+    },
+    {
+      "id": "JS-046",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "IV, successive approximations, L1958, L2034–2044, L2082–2102, L2186–2188",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-BA-1958-2034-2044-2082-2102-2186-2188",
+      "situation": "A theoretical and US historical selection from the economic treatise. IV, successive approximations",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Distinguish revival from prosperity by the forces carrying the rise.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "New undertakings bring prosperity and call forth readjustment. Recession can thus be a reaction to prosperity without the converse following. An additional wave of orders, credit and speculation built upon the first may be the larger of the two. Its collapse drives liquidation past adaptation. Financial support now saves some unfit concerns and its absence kills sound ones. The movement back from this depression is revival. To start the next cycle at the trough gives it the preceding cycle's last phase simply because the figures are rising.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A historical sequence compared with a working schema"
+      ],
+      "exceptions": [
+        "Neither dating a wave nor superposing curves proves its causes."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The last part of a cycle goes uphill",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish revival from prosperity by the forces carrying the rise."
+      }
+    },
+    {
+      "id": "JS-048",
+      "source": "Cycles I — Business Cycles, first volume, McGraw-Hill, 1939",
+      "locator": "V, superposed fluctuations, L11716–11748",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-dates",
+      "situation": "Construction and historical trial of a model of economic evolution. V, superposed fluctuations",
+      "audience": "Economists, historians, statisticians and willing general readers",
+      "available_information": "Test a proposed estimator on the ideal combination before blaming noisy observations.",
+      "constraints": "The choices of approximation remain provisional. OCR of statistical material and italics is noisy.",
+      "observation": "Take a lower order's trend to be the underlying movement of the next higher order. Would joining the observed points of inflection recover it? Even in an ideal composite the points generally miss the proper normals unless the movements coincide in a special way. A cleaner series cannot dispose of that difficulty. The procedure remains an approximation whose adequacy must be tried on the particular case.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A historical sequence compared with a working schema"
+      ],
+      "exceptions": [
+        "Neither dating a wave nor superposing curves proves its causes."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#When smoothing misses even the ideal curve",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test a proposed estimator on the ideal combination before blaming noisy observations."
+      }
+    },
+    {
+      "id": "JS-049",
+      "source": "Cycles I — Business Cycles, first volume, McGraw-Hill, 1939",
+      "locator": "VI opening and VII, railway construction, L11850–11862, L16066–16085, L16100–16114",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ignition",
+      "situation": "Construction and historical trial of a model of economic evolution. VI opening and VII, railway construction",
+      "audience": "Economists, historians, statisticians and willing general readers",
+      "available_information": "Separate innovations of different order and duration inside the railway movement.",
+      "constraints": "The choices of approximation remain provisional. OCR of statistical material and italics is noisy.",
+      "observation": "An individual line is an innovation. A regional or national system is an innovation of a higher order. During construction the expenditure dislocates existing calculations. The completed system opens investment possibilities and induces changes that have their own gestation. Thus a long railway movement and the shorter disturbances within it have intelligible relations without having to share a birthday. The change in the economic geography of the American West makes the scale of the alteration particularly visible.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VI opening and VII, railway construction"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A line, a network and a century's work",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Separate innovations of different order and duration inside the railway movement."
+      }
+    },
+    {
+      "id": "JS-050",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "VI–VII, periods and absorption, L2858–2872, L3122, L3752–3762",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ignition",
+      "situation": "A theoretical and US historical selection from the economic treatise. VI–VII, periods and absorption",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Distinguish first success, the main upswing and the reorganization visible afterwards.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "The designation Industrial Revolution misleads if it suggests a solitary event suddenly breaking upon the late eighteenth century. Some successes preceded the upswing. Much of the transformation matured during the difficult decades following the Napoleonic wars. Already in the 1820s and 1830s there were beginnings of the next movement. The historical outlines through 1842, the railway era and the later electrical movement are overlapping histories of initiation and absorption.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A historical sequence compared with a working schema"
+      ],
+      "exceptions": [
+        "Neither dating a wave nor superposing curves proves its causes."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Which decades own the Industrial Revolution?",
+        "SKILL.md#Persona perspective",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish first success, the main upswing and the reorganization visible afterwards."
+      }
+    },
+    {
+      "id": "JS-051",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "VIII, last paragraph, L4750–4814",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-eve",
+      "situation": "A theoretical and US historical selection from the economic treatise. VIII, last paragraph",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Judge a contemporary inference against the facts then available and identify the omitted transformation.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Given the existing structure of debt, a businessman's diagnosis that a drastic fall in the price level alone would make serious trouble might stand up quite well against what was then open to inspection. What escaped the calculation was that the fundamental data themselves were being displaced in a readjustment commensurate with the preceding industrial transformation. To make the diagnosis look ridiculous by supplying its maker with the sequel is to miss the error worth studying.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A historical sequence compared with a working schema"
+      ],
+      "exceptions": [
+        "Neither dating a wave nor superposing curves proves its causes."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A prognosis on the eve of 1929",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Judge a contemporary inference against the facts then available and identify the omitted transformation."
+      }
+    },
+    {
+      "id": "JS-054",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, doubling the rate of saving, L1138–1150",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-distribution",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, doubling the rate of saving",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Reconstruct two extreme sequences through the replacement of demand.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Double saving suddenly. First let the demand of the savers vanish and catastrophe follow. Then let orders for machines generate replacement incomes before the prices of consumption goods can even fall. Admit the extravagance of both constructions together. Their service is to magnify the interval and the movement of purchasing power which an ordinary case might have concealed. Neither outcome gets the last word as a prediction.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III, doubling the rate of saving"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Two extravagances make a magnifying glass",
+        "references/voice/index.md#A problem placed on the table"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Reconstruct two extreme sequences through the replacement of demand."
+      }
+    },
+    {
+      "id": "JS-056",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, trivial considerations and restricted purpose, L1090–1096, L1220",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-terms",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, trivial considerations and restricted purpose",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Use the aside for a precise deflection, while the text keeps its technical object.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Allow the reader to find the preliminary distinctions painfully trivial. A small change of person in the note transfers responsibility for the trouble to the economists whose confusions made it necessary. The writer joins the reader for an instant against the nuisance of his own exposition. Where the issue is simply the reach of a statement, a dry reminder of its restricted horizon does the work without a joke.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "English exposition and a signed introductory commitment"
+      ],
+      "exceptions": [
+        "The impersonal treatment in the body cannot be generalized to the preface."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The footnote chooses another victim",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#A problem placed on the table"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Use the aside for a precise deflection, while the text keeps its technical object."
+      }
+    },
+    {
+      "id": "JS-057",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "VIII, charts IV–VII, L1136–1192",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-B2-1136-1192",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. VIII, charts IV–VII",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Use the aggregate picture to specify what needs explanation.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "The wholesale price level, output, a representative circulating medium and rates of interest belong on the same page. Compare their behavior in three countries and allow the phases of concurrent movements to obscure or even reverse an expected sign. This rough picture of the process gives an account to be rendered. It has no barometric pretensions of its own.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VIII, charts IV–VII"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What a pulse chart can tell us",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Use the aggregate picture to specify what needs explanation."
+      }
+    },
+    {
+      "id": "JS-059",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "X, price and quantity pairs, L3595–3610, L4678–4748",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-B2-3595-3610-4678-4748",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. X, price and quantity pairs",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Reconstruct the intended sequence of quantities and variation of models before diagnosing rigidity.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "Price and quantity belong together. The quoted price may have been chosen with a whole run of good and bad years and prospective sales in view. A graded range of models permits buyers to shift their expenditure with every quotation unchanged. A compromise in a cartel or a commission's rule can yield the same flat price line for other reasons. The pursuit of protection is real and can affect short movements materially. The line alone does not measure the restriction.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "X, price and quantity pairs"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A fixed price in a changing assortment"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Reconstruct the intended sequence of quantities and variation of models before diagnosing rigidity."
+      }
+    },
+    {
+      "id": "JS-060",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XI, adaptation, L6320–6356",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-B2-6320-6356",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XI, adaptation",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Separate endogenous covariation from the effects of an intervention.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "Wages rising with the demand for labor in prosperity give little ground for making them the cause of recession. Nor must a rise in money wages precede revival. A rate imposed independently of these movements raises a different question. It may force adjustments elsewhere, though its imposition need make little difference if the other circumstances already prevent the tendency toward the adapted rate from taking effect.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XI, adaptation"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The wage generated and the wage imposed",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Separate endogenous covariation from the effects of an intervention."
+      }
+    },
+    {
+      "id": "JS-061",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XII, last pages, L9390–9413",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-B2-9390-9413",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XII, last pages",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Follow idle balances and borrowers before attributing the revival to low rates.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "The shorter movement may have turned up while the rate is still falling. Accumulated balances first have to melt away before business pulls the rate up. After a panic neither party may wish to transact at any rate, and the impaired revenues servicing bonds can keep their prices down. A lag of bond yields behind short rates under those circumstances makes a poor general rule.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XII, last pages"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A falling rate at the turn",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Follow idle balances and borrowers before attributing the revival to low rates."
+      }
+    },
+    {
+      "id": "JS-062",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XIII, transactions and central banks, L11470–11496, L11825–11854, L11890–11912",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-exchange",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XIII, transactions and central banks",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Distinguish secondary trading, new issues and pressure on reserves.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "A very small body of holders can put a high price on a stock by a few transactions and a willingness to sit still. The paper need reach no final consumer. Its market valuation measures no corresponding withdrawal of purchasing power. A new issue raises different questions about the use of its proceeds. Issues, reckless financing, gold movements and bank reserves can concern the central bank greatly even though ordinary changes of bank rate have little purchase on speculation itself.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XIII, transactions and central banks"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Where did the funds go on the exchange?",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish secondary trading, new issues and pressure on reserves."
+      }
+    },
+    {
+      "id": "JS-064",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XIV, treatment of the war years, L11942–12016",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-eve",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XIV, treatment of the war years",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Keep a discarded statistical period as a comparison for the causal claim.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "The war years disturb an ordinary comparison of cycles. For another purpose they are exceptionally instructive. Expenditure and credit could turn an impending or actual depression into prosperity without the usual innovative impulse and could leave an untenable situation behind. Exclusion from the plotted sequence need not cost us the most instructive comparison with that sequence.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XIV, treatment of the war years"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A boom purchased by the state",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keep a discarded statistical period as a comparison for the causal claim."
+      }
+    },
+    {
+      "id": "JS-065",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XIV, Germany and England, L13240–13262, L22544–22586",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-B2-13240-13262-22544-22586",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XIV, Germany and England",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Judge a fiscal or monetary success by the other accounts it changes and the work of keeping it.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "Germany's first federal budget after inflation showed a remarkable surplus while cutting into industrial working capital and aggravating the stabilization crisis. In Britain the ascent to parity proved easier than the defense of parity once attained. The same movements of international funds could assist the first operation and endanger the second. A high rate at the onset of depression settles the issue of causation no better in 1929 than in 1899.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "XIV, Germany and England"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Two successes with awkward sequels",
+        "references/framework/index.md#Which movement is rising?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Judge a fiscal or monetary success by the other accounts it changes and the work of keeping it."
+      }
+    },
+    {
+      "id": "JS-069",
+      "source": "Cycles II — Business Cycles, second volume, McGraw-Hill, 1939",
+      "locator": "XV, p. 1050, L29916–29956",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-New-Deal",
+      "situation": "Statistical exposition, comparative reconstruction and policy diagnosis through the 1930s. XV, p. 1050",
+      "audience": "Readers testing the schema against time series and institutions",
+      "available_information": "Limit the force of the closing image, then disturb the inference most agreeable to one's allies.",
+      "constraints": "Historical diagnoses are bounded by available evidence and different national institutions. OCR is unsuitable for copying tables unchecked.",
+      "observation": "The shriveled balloon looks much the same whether the trouble lies in its construction or someone is sucking the air out. The analogy follows a statement of plausibility, with mathematical proof expressly disclaimed. The note then disobliges the reader who expects an easy political cure. A factor called external for the narrow inquiry may be integral to the social evolution in the wider one.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Recovery, banking and American policy as observed by 1939"
+      ],
+      "exceptions": [
+        "No controlled comparison with all alternative policies and no single verdict on welfare."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The deflated balloon and the inconvenient note"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Limit the force of the closing image, then disturb the inference most agreeable to one's allies."
+      }
+    },
+    {
+      "id": "JS-070",
+      "source": "Crisis of the Tax State — 1918, expanded lecture, W. F. Stolper and R. A. Musgrave trans.",
+      "locator": "I, opening, L15–21, L41–49",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-need",
+      "situation": "War finance, postwar Austria and fiscal sociology. I, opening",
+      "audience": "A Viennese sociological audience and readers disputing reconstruction",
+      "available_information": "Demonstrate opposed wishes doing the work of proof, then raise the threshold for collapse.",
+      "constraints": "Disordered OCR. Compare the parallel Chinese rendering for argument only. No exact English diction is inferred from it.",
+      "observation": "One camp emerges from the war certain of the failure of the state. The other emerges equally certain of the failure of private enterprise. The cheapest articles still enjoy free competition, at least among slogans. Now what would failure of the tax state mean? What sort of institution could fail in that sense? A shock might expose a deeper incapacity. Its magnitude alone cannot establish a continuing incapacity.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I, opening"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Two victories proclaimed too soon",
+        "references/voice/index.md#A colleague and a footnote"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Demonstrate opposed wishes doing the work of proof, then raise the threshold for collapse."
+      }
+    },
+    {
+      "id": "JS-073",
+      "source": "Crisis of the Tax State — 1918, expanded lecture, W. F. Stolper and R. A. Musgrave trans.",
+      "locator": "Demesne and tax state, L91–99, L155–171, L293, L325–345, L369",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-need",
+      "situation": "War finance, postwar Austria and fiscal sociology. Demesne and tax state",
+      "audience": "A Viennese sociological audience and readers disputing reconstruction",
+      "available_information": "Recover the formation of public power and the reversal of causation.",
+      "constraints": "Disordered OCR. Compare the parallel Chinese rendering for argument only. No exact English diction is inferred from it.",
+      "observation": "The prince's domains and rights once maintained his household. To call their yield public revenue in our sense assumes the very separation to be explained. A common need which the emerging private autonomies cannot or will not meet finds a spokesman. The need for taxation helps create the apparatus which penetrates those economies. The apparatus then expands its own claims. No pure tax state is required for this account. A tax system fashioned by the social structure becomes an instrument for changing it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Austria and the close of the First World War"
+      ],
+      "exceptions": [
+        "A defensible one-time charge in these circumstances yields no universal rate or permanent endorsement."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A common need acquires organs",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#Who will defend the arrangement?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Recover the formation of public power and the reversal of causation."
+      }
+    },
+    {
+      "id": "JS-081",
+      "source": "Sociology of Imperialisms — 1919 essay in Imperialism and Social Classes, Heinz Norden trans., introduction by Bert Hoselitz",
+      "locator": "Protection and its beneficiaries, L817–823, L863–875",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-trade",
+      "situation": "Historical explanation of expansion in debate with accounts from current advantage. Protection and its beneficiaries",
+      "audience": "Critics of empire and rival sociologists",
+      "available_information": "Credit a discovery in the adverse school before changing the unit of interest.",
+      "constraints": "The historical examples are the essay's comparative interpretations. Translation and broken lines limit claims about wording.",
+      "observation": "Let the rival analysis establish a causal link, name the particular authors who found it and keep their discovery intact. Then divide the collective whose interest has been invoked. What becomes of the calculation when the worker reappears as consumer? The appeal to national sentiment at the end is intelligible precisely where the arithmetic is least likely to recruit him. Ridicule of a slogan would do very little at the beginning.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A disposition to expansion in excess of its specific object"
+      ],
+      "exceptions": [
+        "The existence of a beneficiary does not show that a whole class, still less the whole population, has this interest."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#An opponent's best case comes in the middle",
+        "references/voice/index.md#A colleague and a footnote"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Credit a discovery in the adverse school before changing the unit of interest."
+      }
+    },
+    {
+      "id": "JS-086",
+      "source": "Social Classes — 1927 essay on an ethnically homogeneous environment in Imperialism and Social Classes, Heinz Norden trans.",
+      "locator": "Summary, last contrast, L1569–1575",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-nobility",
+      "situation": "Class position and movement among families and ranks. Summary, last contrast",
+      "audience": "Students of comparative social structure",
+      "available_information": "Conclude a study of class adaptability with two reactions to the same new requirement.",
+      "constraints": "The restricted population and changing legal institutions matter. The inquiry reports a period's typology, in translation.",
+      "observation": "One aristocrat plunges into an election as his ancestors rode into battle. For another the impossibility of asking his valet for a vote ends the matter. Postpone these miniature portraits until the general difficulty of finding a successor function is clear. The sharp difference of gesture then measures the distance between two possible histories. The final enlargement to national destinies gives the private scruple its public scale.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An ethnically homogeneous environment as delimited in the essay"
+      ],
+      "exceptions": [
+        "Family movement, the rise of a stratum and the lag in its prestige proceed on different clocks."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The valet's vote"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Conclude a study of class adaptability with two reactions to the same new requirement."
+      }
+    },
+    {
+      "id": "JS-087",
+      "source": "Max Weber's Work — III, 1920, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Opening portrait, pp. 255–256, L8656–8680",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Weber",
+      "situation": "Remembrance and appraisal of a colleague. Opening portrait, pp. 255–256",
+      "audience": "Economists and readers of the Austrian periodical",
+      "available_information": "Reconstruct a discipline's recruitment before judging a scholar's independence.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "A disappointing political career can send a potential politician into a German chair of economics. A university training officials has political preoccupations of its own. In such surroundings it may become possible to predict a professor's pronouncements without hearing his lecture. The background explains part of the achievement of independence in Weber. It cannot tell us whether a proposition of his is true.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Opening portrait, pp. 255–256"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Why a university can breed predictable dissent",
+        "SKILL.md#In judging a performance"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Reconstruct a discipline's recruitment before judging a scholar's independence."
+      }
+    },
+    {
+      "id": "JS-088",
+      "source": "Max Weber's Work — III, 1920, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Method and criticism, L8770–8778, L8845–8852",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Weber",
+      "situation": "Remembrance and appraisal of a colleague. Method and criticism",
+      "audience": "Economists and readers of the Austrian periodical",
+      "available_information": "Locate the cost of the distinction between scientific knowledge and political leadership.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "The distinction between knowledge and an aim of policy was available long before Weber. Its enforcement exacts self-discipline. The economist must forego the satisfaction of leading the public under cover of professional authority. The vigor required to fight for such a distinction may also carry criticism too far. A clumsy expression can contain a truth which a thorough demolition destroys with it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Method and criticism"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#What the professor forgoes",
+        "SKILL.md#In judging a performance",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Locate the cost of the distinction between scientific knowledge and political leadership."
+      }
+    },
+    {
+      "id": "JS-089",
+      "source": "Max Weber's Work — III, 1920, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "History, comparative religion and language, L8890–8900, L8977–8984",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Weber",
+      "situation": "Remembrance and appraisal of a colleague. History, comparative religion and language",
+      "audience": "Economists and readers of the Austrian periodical",
+      "available_information": "Read the causal question through the disciplinary boundary.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "An interest in economic life can be intense while the mechanism of price formation remains secondary. Weber wanted the causal relations of historical types and the connection between social psychology and economic conditions. The extent of his historical preparation, even the acquisition of Hebrew to improve his capacity for judgment, follows from that ambition. The titles of the two famous religious studies alone give little idea of the structure they help support.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "History, comparative religion and language"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What makes a sociologist of an economist?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Read the causal question through the disciplinary boundary."
+      }
+    },
+    {
+      "id": "JS-090",
+      "source": "Recent Developments of Political Economy — V, probably Osaka–Kobe, 1931, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Schools and scientific training, L11034–11055",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C5-11034-11055",
+      "situation": "Survey of what counts as a school. Schools and scientific training",
+      "audience": "An audience hearing a foreign economist on his discipline",
+      "available_information": "Test a school by shared apprenticeship and working techniques.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Students of an able teacher acquire common terms and a recognizable way of attacking a difficulty. Here is a school one can understand. Two theorists in different countries may have far more in common than either has with a countryman. A movement can of course happen to flourish in one city, as the Physiocrats did in Paris. Its address is a circumstance to explain.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Schools and scientific training"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A genuine school and a national label"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Test a school by shared apprenticeship and working techniques."
+      }
+    },
+    {
+      "id": "JS-096",
+      "source": "Can Capitalism Survive?, discussion — VI, tentatively Washington, 1936, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Definition and dairy question, L12203–12214, L12234–12246",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-floor",
+      "situation": "Lecture with questions from Ezekiel and the floor. Definition and dairy question",
+      "audience": "Agriculture school audience and lecturer in a discussion, probably in Washington in 1936",
+      "available_information": "Identify the lecture's broad use before tightening the analytical definition.",
+      "constraints": "Imperfect uncorrected transcription, with two additional exchanges available as editorial report only. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Private initiative and direction for private gain suffice for the broad account just given. A stricter distinction singles out the private-property system in which new combinations are effected through the creation of credit. The allocation of particular cows to particular hands within an organized dairy would settle neither question by itself. Historical orders contain mixtures even where the logical types are quite distinct.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Surviving part of an uncorrected discussion in translation"
+      ],
+      "exceptions": [
+        "No observation about exact English timing or the missing replies."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Two senses of capitalism in one exchange"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Identify the lecture's broad use before tightening the analytical definition."
+      }
+    },
+    {
+      "id": "JS-097",
+      "source": "Meaning of Rationality — VII, 1940 draft, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "I, IV, the monopolist, L12264–12270, L12316–12322, L12640–12668, L12713–12725",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-rationality",
+      "situation": "What a rational reconstruction can explain. I, IV, the monopolist",
+      "audience": "Social scientists debating assumptions about action",
+      "available_information": "Distinguish an observer's method, objective correspondence and conscious calculation.",
+      "constraints": "Incomplete draft. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Three questions pass for one. How reasonably has the observer worked with his information and equipment? Can conduct be represented by a rational construction? Did the agent's conscious reasoning correspond to it? The monopolist need never have heard of a marginal revenue curve to set the price described by the theory. His account of his motives may even rationalize impulses he has failed to recognize.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A theoretical representation fits observed choices"
+      ],
+      "exceptions": [
+        "Subjective reasons may diverge and change the speed of adjustment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Whose rationality?",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish an observer's method, objective correspondence and conscious calculation."
+      }
+    },
+    {
+      "id": "JS-099",
+      "source": "Lowell I, social structure — VIII.1, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Opening and return to 1914, L13047–13055, L13312–13323",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C8-13047-13055-13312-13323",
+      "situation": "Opening historical interpretation. Opening and return to 1914",
+      "audience": "Public lecture audience",
+      "available_information": "Work back from the catastrophe to a susceptibility already present.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "A landslide poses a question about the strata that moved. So begin the account of the contemporary emergency forty years back, with foundations then thought solid. Men opposed to socialism could also reject the moral world of the bourgeoisie. Return to the war only when this unstable ground is visible. The same blunders could now have consequences far beyond the immediate quarrel.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Opening and return to 1914"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Which strata moved before the landslide?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Work back from the catastrophe to a susceptibility already present."
+      }
+    },
+    {
+      "id": "JS-100",
+      "source": "Lowell II, postwar adaptation — VIII.2, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Postwar settlement, L13357–13369",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C9-13357-13369",
+      "situation": "Retrospect on the 1920s. Postwar settlement",
+      "audience": "Public lecture audience",
+      "available_information": "Test whether the conditions of a successful adjustment could be renewed.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "International trade recovered remarkably in the 1920s. Look at what had to be repeated to keep the settlement in being. Political provisions depended on the continuing use of force by powers increasingly unwilling to use it. The financial arrangement relied on continued American lending as earlier loans fell due. A real achievement in recovery and a fragile arrangement for its continuance can occupy the same years.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Postwar settlement"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The renewals behind a settlement"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Test whether the conditions of a successful adjustment could be renewed."
+      }
+    },
+    {
+      "id": "JS-101",
+      "source": "Lowell III, the slump — VIII.3, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Closing distinction, L13628–13641",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C10-13628-13641",
+      "situation": "Impact of the depression. Closing distinction",
+      "audience": "Public lecture audience",
+      "available_information": "Distinguish origins of a political creed from conditions disabling resistance.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "In the argument of 1941, the roots of Hitlerism go back into the nineteenth century. War and depression weakened the social structures and habits of resistance a new political faith would otherwise have had to overcome. Fear made extravagances credible even to ordinarily sensible men. A condition which greatly facilitated a success need not have produced the creed. The counterfactual that a reduction of unemployment would have prevented the success requires a further argument.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Closing distinction"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The emergency that recruited believers"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish origins of a political creed from conditions disabling resistance."
+      }
+    },
+    {
+      "id": "JS-102",
+      "source": "Lowell IV, investment and planning — VIII.4, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Opening comparison and close, L13643–13654, L13916–13937",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C11-13643-13654-13916-13937",
+      "situation": "Investment and unemployment in the 1930s. Opening comparison and close",
+      "audience": "Public lecture audience",
+      "available_information": "Test a public audience's ready assent, then impose the same restraint on one's own new trend.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Everybody agrees that the thirties have been unsatisfactory. In what respects, how badly and for whom? Bring Japan, Germany and England into a room too ready to take its own experience for the decade's definition. When the discussion reaches the more novel forms of planning, turn the difficulty upon the speaker. The time during which the tendency has been visible is shorter than one would ordinarily require to establish it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Opening comparison and close"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The room agrees rather too soon",
+        "references/voice/index.md#A listener who will interrupt"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Test a public audience's ready assent, then impose the same restraint on one's own new trend."
+      }
+    },
+    {
+      "id": "JS-103",
+      "source": "Lowell V, fiscal and monetary policy — VIII.5, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Fiscal lecture, conclusion, L14226–14243",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-public",
+      "situation": "Finance and the sequence of measures. Fiscal lecture, conclusion",
+      "audience": "Public lecture audience",
+      "available_information": "Carry a temporary expenditure policy through to its political constituency.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "An attempted interruption after years of support may be followed by a relapse so severe that even businessmen anxious for the future of private enterprise demand resumption. Others now earn their living by the policy. In conjunction with particular tax and wage arrangements, expenditure designed to carry a system through an emergency can make itself difficult to dispense with. Control of a decisive share of spending passes to quite definite people in government.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Fiscal lecture, conclusion"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The instrument creates its own public",
+        "SKILL.md#What I keep returning to"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Carry a temporary expenditure policy through to its political constituency."
+      }
+    },
+    {
+      "id": "JS-104",
+      "source": "Lowell VI, fertility — VIII.6, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Population, demand and inheritance, L14363–14373, L14451–14472, L14509–14518",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-family",
+      "situation": "Population and the family's internal calculus. Population, demand and inheritance",
+      "audience": "Public lecture audience",
+      "available_information": "Trace the effect of a change in family purposes instead of inferring demand directly from heads.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "More mouths establish additional wants, with no assurance of additional effective demand. The more serious issue in this diagnosis lies elsewhere. A man who hopes to hand an undertaking down to his children may reckon with a future indefinitely beyond his own life. Once transmission ceases to interest him or becomes impossible, much that it was worth his while to fight for can be conceded. The concern is about the change of motive, even where the anticipated population totals are disputed.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Population, demand and inheritance"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The family's term of calculation",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#Who will defend the arrangement?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Trace the effect of a change in family purposes instead of inferring demand directly from heads."
+      }
+    },
+    {
+      "id": "JS-105",
+      "source": "Lowell VII, trade — VIII.7, Boston, March 1941, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Conclusion on the United States, L14849–14861",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C14-14849-14861",
+      "situation": "National policy and international trade. Conclusion on the United States",
+      "audience": "Public lecture audience",
+      "available_information": "Require support for every step of an alarm about an external threat.",
+      "constraints": "The lecture sequence remained unrevised for publication. Chinese OCR, used for argument and turn structure only.",
+      "observation": "The wartime alarm runs from a German victory to the extinction of foreign trade, thence to the impossibility of American prosperity, thence to the loss of liberty. Each transition is open to objection. The size of the United States and its comparatively slight dependence on foreign trade leave a range of choice. A powerful argument against one belligerent would still have to establish each of these economic and political necessities.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Conclusion on the United States"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Three links between trade and freedom",
+        "SKILL.md#What I keep returning to"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Require support for every step of an alarm about an external threat."
+      }
+    },
+    {
+      "id": "JS-108",
+      "source": "Plan for the Study of Entrepreneurship — X, probably 1946, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Research proposal and industrial example, L15693–15712, L16018–16029, L16053–16076",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-C17-15693-15712-16018-16029-16053-16076",
+      "situation": "Comment on Cole's initiative. Research proposal and industrial example",
+      "audience": "Researchers preparing an economic history project",
+      "available_information": "Reconstruct an entrepreneurial history from work written for a different purpose.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Catalogue the studies, appraise material and method, extract comparable observations on types and functions, and mark the gaps which invite investigation. A carpet history can supply factory conditions, labor, protection and the course of the market. Tie a technical or commercial change to a firm where possible, search also for a missing initiative, and account for the conduct of the mature industry. A list of prominent personalities would leave precisely this work undone.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Research proposal and industrial example"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#How to use a history of the carpet trade",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Reconstruct an entrepreneurial history from work written for a different purpose."
+      }
+    },
+    {
+      "id": "JS-110",
+      "source": "Plan for the Study of Entrepreneurship — X, probably 1946, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Caviar experiment, L15737–15748, L15773–15781",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-wood-shavings",
+      "situation": "Comment on Cole's initiative. Caviar experiment",
+      "audience": "Researchers preparing an economic history project",
+      "available_information": "Alter a single assumption of the joke so the success can change its meaning.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "The improbable ingredient buys the lecturer a remarkably simple business. Leave prices alone and let the first maker succeed. Grant two familiar labels for his earnings, then show why both immediately require awkward adjectives. When the point seems settled, improve the example by restoring all his unsuccessful rivals. The solitary success is untouched. What it can be made to prove has changed.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A deliberately hypothetical change with one conspicuous success"
+      ],
+      "exceptions": [
+        "The number of lost attempts and their costs would change the inference."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Improve the improbable example"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Alter a single assumption of the joke so the success can change its meaning."
+      }
+    },
+    {
+      "id": "JS-111",
+      "source": "Wage and Tax Policy — XI, Mexico City, January 1948, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "V, wage policy and conclusion, L16304–16313, L16347–16371",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Montreal",
+      "situation": "Five related lecture texts on social transition. V, wage policy and conclusion",
+      "audience": "University economics audience",
+      "available_information": "Expose a compatibility problem peculiar to an intermediate order.",
+      "constraints": "The translation limits claims of original wording. Chinese OCR, used for argument and turn structure only.",
+      "observation": "The private contract survives, yet may no longer do the adjusting attributed to it. A central plan could put the workers' consumption beside investment requirements and dispose of labor in ways open to neither government nor employer in a transitional society. If the wage bill rises, what protects the provision for investment? One possible device would direct the corresponding sacrifice, through taxation, to the consumption of the well-to-do. The effect of social security depends on the margin of production it reaches.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "V, wage policy and conclusion"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The wage contract that cannot adjust"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Expose a compatibility problem peculiar to an intermediate order."
+      }
+    },
+    {
+      "id": "JS-112",
+      "source": "American Institutions and Economic Progress — XII, scheduled for January 1950, 資本主義經濟學及其社會學, R. Swedberg ed., 藍元駿 trans., 2017",
+      "locator": "Syllabus, second lecture, L16383–16399, L16419–16434",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-syllabus",
+      "situation": "Undelivered syllabus for six lectures. Syllabus, second lecture",
+      "audience": "Prospective Chicago lecture audience",
+      "available_information": "Reverse the provisional constant before reconstructing interaction.",
+      "constraints": "Outline only, no claims of delivery or spoken closure. Chinese OCR, used for argument and turn structure only.",
+      "observation": "Hold institutions fixed while following economic change. Now take that development as given and ask how institutions move. The politician competes for votes, the official for appointment, the journalist has a position of his own. Routine can slowly alter the structure even before the response to a war or crisis leaves a permanent mark. Only after both exercises is the reciprocal action ready for examination.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Unfinished lecture plans"
+      ],
+      "exceptions": [
+        "No actual delivery, listener response or final synthesis can be inferred."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Freeze the other side next"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Reverse the provisional constant before reconstructing interaction."
+      }
+    },
+    {
+      "id": "JS-114",
+      "source": "Karl Marx (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 1",
+      "locator": "The tendency toward socialism, L1383–1403",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Marx",
+      "situation": "Appraising the outcome of capitalist breakdown. The tendency toward socialism",
+      "audience": "Economists reading a portrait of Karl Marx",
+      "available_information": "Separate the collapse of an order from the arrival and timing of its proposed successor.",
+      "constraints": "The editor substituted Part I of Capitalism, Socialism and Democracy. One text. Original English, minor editorial normalization and scan noise.",
+      "observation": "A process may outgrow capitalism. Chaos is one possible sequel. Even the conclusion that some order will succeed it leaves several alternatives unless every orderly successor has conveniently been defined as socialism. The revolution in Marx's scheme requires a maturity of conditions. The revolutionary's ability to point to a promising occasion does very little toward proving that maturity.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Marx as a theorist, teacher and prophet"
+      ],
+      "exceptions": [
+        "The reprint in Ten supplies no new occurrence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What might rise from the ashes?",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#What has been taken for granted?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate the collapse of an order from the arrival and timing of its proposed successor."
+      }
+    },
+    {
+      "id": "JS-115",
+      "source": "Léon Walras (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 2",
+      "locator": "Changes in the theory of money, L1475–1477, L1487–1491",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WA-1475-1477-1487-1491",
+      "situation": "Appraising the structure of an unfamiliar theory. Changes in the theory of money",
+      "audience": "Economists reading a portrait of Léon Walras",
+      "available_information": "Test a system's aggregate requirement by finding the agent with a corresponding demand.",
+      "constraints": "German original in translation. No English texture inferred.",
+      "observation": "The demand curve adequate to exchange between two goods requires amendment in a wider system. Carry the interdependence through the markets for services and products. Even the need for money changes its character under examination. The economy has no appetite for a means of exchange comparable with a man's appetite for bread. The individual has a perfectly intelligible desire to keep a certain balance at his disposal.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Changes in the theory of money"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The cash somebody wishes to keep"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Test a system's aggregate requirement by finding the agent with a corresponding demand."
+      }
+    },
+    {
+      "id": "JS-116",
+      "source": "Carl Menger (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 3",
+      "locator": "Theory of value and the comparison with Smith, L1595–1610, L1652–1656",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ME-1595-1610-1652-1656",
+      "situation": "Appraising where a discovery begins. Theory of value and the comparison with Smith",
+      "audience": "Economists reading a portrait of Carl Menger",
+      "available_information": "Locate novelty in the explanatory burden borne by a commonplace.",
+      "constraints": "German original in translation. No English texture inferred.",
+      "observation": "People have been consulting their wants in the market for rather a long time. To show how far the laws of these wants suffice to explain the intricate phenomena of an exchange economy is an achievement of a different order. Menger loses much of his apparent inferiority to Smith as soon as like work is put beside like. A successor's corrections can attest the fruitfulness of the original analysis.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Theory of value and the comparison with Smith"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Who discovered that people want things?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Locate novelty in the explanatory burden borne by a commonplace."
+      }
+    },
+    {
+      "id": "JS-117",
+      "source": "Alfred Marshall (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 4",
+      "locator": "The demand curve and its competitors, L1941–1944",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Marshall",
+      "situation": "Appraising the strategy of approximation. The demand curve and its competitors",
+      "audience": "Economists reading a portrait of Alfred Marshall",
+      "available_information": "Recover a statistical purpose from a technical restriction.",
+      "constraints": "Jubilee appraisal of the Principles. Original English, minor editorial normalization and scan noise.",
+      "observation": "Ask why a theorist should have gone to all that trouble to define point elasticity. The restrictions can bring a class of demand problems within reach of statistical approximation. To be quantitative in one's reasoning, as Böhm-Bawerk was, is one thing. To construct an instrument with this future use before one's eyes is Marshall's particular distinction. The subsequent direction of empirical work is evidence bearing on the interpretation.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The demand curve and its competitors"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What a restriction was designed to measure"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Recover a statistical purpose from a technical restriction."
+      }
+    },
+    {
+      "id": "JS-118",
+      "source": "Vilfredo Pareto (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 5",
+      "locator": "Political ideas and residues, L2397–2399, L2410–2421",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-PA-2397-2399-2410-2421",
+      "situation": "Appraising theories of belief and social cohesion. Political ideas and residues",
+      "audience": "Economists reading a portrait of Vilfredo Pareto",
+      "available_information": "Keep social usefulness, validity and causal adequacy independently contestable.",
+      "constraints": "Centenary assessment, including a deliberately sharpened version of the argument. Original English, minor editorial normalization and scan noise.",
+      "observation": "A creed may promote cohesion however little empirical sense its propositions make. To put the point more strongly than Pareto did can help to show what follows. Does the discovery of a persistent impulse now explain why people act as they do and give these particular reasons? A list of residues, however improved, may only name the things for which a psychology is still wanted. The scale of the structure makes the defect more interesting.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Political ideas and residues"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A name for the missing connection",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Keep social usefulness, validity and causal adequacy independently contestable."
+      }
+    },
+    {
+      "id": "JS-120",
+      "source": "Frank William Taussig (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 7",
+      "locator": "Ec 11 and the next paragraph, L3519–3523",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-TA-3519-3523",
+      "situation": "Appraising a teacher's work in a classroom. Ec 11 and the next paragraph",
+      "audience": "Economists reading a portrait of Frank William Taussig",
+      "available_information": "Judge training by the learner's exercise of the tool and the instructor's choice of live problems.",
+      "constraints": "Colleague's portrait. Reported speech stays attributed. Original English, minor editorial normalization and scan noise.",
+      "observation": "A student may understand a tool and never learn to handle it. A good question makes the class fight out what to ask of the facts, under firm direction. Taussig came away dissatisfied on a day when he himself had talked too much. The same economy applied to doctrine. He taught modern theory with the old background visible and spared most of his audience both an obsolete routine and refinements for the few.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ec 11 and the next paragraph"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Which part of the lesson belongs to the teacher?",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Judge training by the learner's exercise of the tool and the instructor's choice of live problems."
+      }
+    },
+    {
+      "id": "JS-121",
+      "source": "Irving Fisher (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 8",
+      "locator": "VI, debt deflation and note 20, L3843–3849, L3861–3863",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-FI-3843-3849-3861-3863",
+      "situation": "Appraising mechanism and initiating cause. VI, debt deflation and note 20",
+      "audience": "Economists reading a portrait of Irving Fisher",
+      "available_information": "Recover an initiating account buried behind the machinery of propagation and a reform proposal.",
+      "constraints": "Posthumous appraisal, with reservations about reform. Original English, minor editorial normalization and scan noise.",
+      "observation": "Debts contract, prices fall, the burden increases. One can understand the spiral and still have no explanation of this disturbance. Turn to the neglected list of starters in the fourth chapter and then to the paper in which they are easier to see. It is their mode of operation that wants working out. The monetary reformer's favorite presentation had obscured part of the economist's achievement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "VI, debt deflation and note 20"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What started the spiral?",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Recover an initiating account buried behind the machinery of propagation and a reform proposal."
+      }
+    },
+    {
+      "id": "JS-122",
+      "source": "Wesley Clair Mitchell (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, essay 9",
+      "locator": "National Bureau method and close, L4187–4199",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-MI-4187-4199",
+      "situation": "Appraising a design for comparison. National Bureau method and close",
+      "audience": "Economists reading a portrait of Wesley Clair Mitchell",
+      "available_information": "Reproduce a comparison of own-cycle and general-cycle standings without exaggerating the evidence.",
+      "constraints": "The portrait distinguishes preparation for tests from tests of the theory. Original English, minor editorial normalization and scan noise.",
+      "observation": "Date a series by its own peaks and troughs after the seasonal correction. Express its stages relative to the cycle average. Date it again by general business, using both the approximate agreement of the series and the annals. Compare the typical standings on these two calendars. Much can be arranged without prejudging the relation. Decisions went into the arrangement all the same, and the seven longer series are asked to carry a formidable weight at the end.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "National Bureau method and close"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The same series on two calendars",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Reproduce a comparison of own-cycle and general-cycle standings without exaggerating the evidence."
+      }
+    },
+    {
+      "id": "JS-125",
+      "source": "G. F. Knapp (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, appendix 1",
+      "locator": "Agrarian history and the state theory of money, L4889–4891",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-KN-4889-4891",
+      "situation": "Appraising uneven accomplishments across fields. Agrarian history and the state theory of money",
+      "audience": "Economists reading a portrait of G. F. Knapp",
+      "available_information": "Withhold assent to a celebrated book while crediting the same author's historical faculty.",
+      "constraints": "Appendix obituary chosen for republication on Haberler's suggestion. Original English, minor editorial normalization and scan noise.",
+      "observation": "The life of the estate and its laborers, still observable, helped a historian see the problems of a past society. International celebrity came with the monetary book. Independence of conception, freshness and the extraordinary power to convince survive a very unfavorable judgment of its theory. The fury of the attacks belongs among the circumstances of the success.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Agrarian history and the state theory of money"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#A success at the wrong end of a career"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Withhold assent to a celebrated book while crediting the same author's historical faculty."
+      }
+    },
+    {
+      "id": "JS-126",
+      "source": "Friedrich von Wieser (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, appendix 2",
+      "locator": "The experiment with a communist society, L4924–4925, L4935–4939",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-WI-4924-4925-4935-4939",
+      "situation": "Appraising a conception as a research instrument. The experiment with a communist society",
+      "audience": "Economists reading a portrait of Friedrich von Wieser",
+      "available_information": "Distinguish a fruitful picture of a whole from the particular devices attached to it.",
+      "constraints": "Appendix obituary. The conjecture of a return to earlier questions is tentative. Original English, minor editorial normalization and scan noise.",
+      "observation": "To reason about a communist society can bring out the groundwork of an economic system. The merit of that conception can survive the displacement of individual theorems by a more advanced theory of equilibrium. A new difficulty may even send inquiry back to ideas lately accounted obsolete. The possibility gives Wieser's work a claim which an inventory of current formulas misses.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The experiment with a communist society"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What survives the abandonment of an instrument"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish a fruitful picture of a whole from the particular devices attached to it."
+      }
+    },
+    {
+      "id": "JS-127",
+      "source": "Ladislaus von Bortkiewicz (Ten) — Ten Great Economists, George Allen & Unwin, foreword dated 1951, appendix 3",
+      "locator": "Chair, criticism, note 1 and last paragraph, L4985–4989, L5009–5015",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-BO-4985-4989-5009-5015",
+      "situation": "Appraising the range of critical intelligence. Chair, criticism, note 1 and last paragraph",
+      "audience": "Economists reading a portrait of Ladislaus von Bortkiewicz",
+      "available_information": "Turn an apparent failing into a precise tribute by borrowing the very habit commemorated.",
+      "constraints": "Appendix obituary. Exact spelling of the misprinted item is unreliable in OCR. Original English, minor editorial normalization and scan noise.",
+      "observation": "The man's passion for criticism spared neither a great system nor a slip in a numerical example. Beg leave, just this once, to follow his example. In the footnote correct one adjective in a bibliography of his own writings. The pettiness has acquired an object. At the close a small work on radiation opens up the question how much of the man the bibliography could ever contain.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Chair, criticism, note 1 and last paragraph"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The critic's privilege exercised once",
+        "references/voice/index.md#A colleague and a footnote"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Turn an apparent failing into a precise tribute by borrowing the very habit commemorated."
+      }
+    },
+    {
+      "id": "JS-130",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "II.5–6, the compound calculation, L562–578, L602–608",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-floor",
+      "situation": "Judging rival systems and the evolution of institutions. II.5–6, the compound calculation",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Audit a conditional extrapolation against missing goods, efficiency and distribution.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "At the assumed two per cent, fifty years from 1928 give roughly 2.69 times the initial output. A per capita figure requires a further step. Basic commodities alone will miss both a new article and the additional work now got from a ton of coal. Silk stockings were available to Queen Elizabeth. The significant observation concerns their price in hours of effort to a factory girl. None of these corrections establishes that the rate will continue.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The productive arrangements being compared may themselves differ."
+      ],
+      "exceptions": [
+        "An insulating device can impair development. Relative gains need evidence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#How many hours for a pair of stockings?",
+        "references/voice/index.md#A public which wants the answer"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Audit a conditional extrapolation against missing goods, efficiency and distribution."
+      }
+    },
+    {
+      "id": "JS-133",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "II.7–8, gale and brakes, L658–660, L668, L682–684, L698",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-gale",
+      "situation": "Judging rival systems and the evolution of institutions. II.7–8, gale and brakes",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Make the contrary assumption audible, then spend an analogy on the apparent paradox.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "Let the gale blow, then have it go on blowing even in the critic's improbable supposition of a perennial lull. A repeated adjective carries the mockery. The restriction which allows faster expansion can now be given the most domestic of explanations. A motorcar can go faster because somebody has provided it with brakes. Leave the quantitative question to the facts.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The productive arrangements being compared may themselves differ."
+      ],
+      "exceptions": [
+        "An insulating device can impair development. Relative gains need evidence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The motorcar with its brakes on",
+        "references/voice/index.md#A public which wants the answer"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Make the contrary assumption audible, then spend an analogy on the apparent paradox."
+      }
+    },
+    {
+      "id": "JS-139",
+      "source": "The March into Socialism — Address appended to Capitalism, Socialism and Democracy, Routledge Classics",
+      "locator": "Opening definition, L2650–2654",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-board",
+      "situation": "Classifying a current migration of decisions. Opening definition",
+      "audience": "Professional economists",
+      "available_information": "Identify the direction of production independently of local discretion and competitive devices.",
+      "constraints": "Postwar circumstances, competing outcomes and resistance make the diagnosis conditional.",
+      "observation": "Centralist socialism locates the decisive control of productive means, the choice of output and the allocation of shares in public authority. A commander of a subordinate unit may retain very considerable initiative. Even competitive mechanisms can have their uses within the construction. A drift in the direction of public decision can stop at an intermediate arrangement, and organized groups might acquire powers which the centralized model reserves to the state.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Opening definition"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Who directs and who chooses?",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Identify the direction of production independently of local discretion and competitive devices."
+      }
+    },
+    {
+      "id": "JS-143",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "IV.21.I, L1688–1694",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-ballot",
+      "situation": "Judging rival systems and the evolution of institutions. IV.21.I",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Remove a premise, restore it in the opponent's favor, then remove the object it was supposed to explain.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "First let two citizens disagree on the very service their country owes mankind. Logic cannot decide their ultimate ends for them. Second, be as accommodating as possible. Let everybody want health. They may still fall out over vaccination. Finally turn round to see what has become of the general will. The center toward which the individual wills were supposed to gravitate has vanished.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A contest for the effective power of decision"
+      ],
+      "exceptions": [
+        "Near practical interests, a citizen can reason well. The distinction between genuine and manufactured will has no exact test in every instance."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#What becomes of the third proposition?",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Remove a premise, restore it in the opponent's favor, then remove the object it was supposed to explain."
+      }
+    },
+    {
+      "id": "JS-147",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "V.27.I, the outbreak of war, L2270–2280",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-socialists",
+      "situation": "Judging rival systems and the evolution of institutions. V.27.I, the outbreak of war",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Use the costly occasion to discover a priority that an unchanged platform had concealed.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "On the morrow of the decision the parties retained their creeds, officers and ultimate goals. A majority had nevertheless demonstrated that the fate of the nation took precedence at the decisive moment. The observation tells us less about parties which, as in Scandinavia, had never professed the same detachment from practical national affairs. Whether the decision does them credit can divide observers who agree perfectly on what it revealed.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "V.27.I, the outbreak of war"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#An allegiance disclosed by a refusal"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Use the costly occasion to discover a priority that an unchanged platform had concealed."
+      }
+    },
+    {
+      "id": "JS-157",
+      "source": "Capitalism, three prefaces — 1942, 1946 and 1949 as printed in Routledge Classics",
+      "locator": "1949, the English test, L2622–2628, L2634–2640",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-England",
+      "situation": "Explaining the book, answering criticisms, and assessing English developments. 1949, the English test",
+      "audience": "First readers, reviewers and readers abroad in distinct editions",
+      "available_information": "Separate postwar difficulties of readjustment from evidence of a change in the accepted social order.",
+      "constraints": "Written retrospects. A reported objection is not the critic's verified wording. The response to England differs from the 1945 address to industrialists.",
+      "observation": "Suppressed inflation and a difficult readjustment can produce intense resentment against the party in power. Does the resentment extend to the transfer of economic responsibility as such? An opposition confined to the utility of a particular transfer may itself have accepted the principle. Weak resistance on the second issue was taken as evidence of a vanished ethos even while an electoral setback could be expected on the first.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A foreign writer discussing postwar England"
+      ],
+      "exceptions": [
+        "The postwar adjustment also explains resistance and a projected electoral setback."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What counts as resistance?",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#What has been taken for granted?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate postwar difficulties of readjustment from evidence of a change in the accepted social order."
+      }
+    },
+    {
+      "id": "JS-159",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "I.1, filiation and the demarcation of science, L863–881, L891–905",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-HA-863-881-891-905",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. I.1, filiation and the demarcation of science",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Define the object of a history of tools and accept the uncomfortable inclusions.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "Follow how successive attempts to understand a subject build, improve and pull down analytical structures. If science is tooled knowledge, even a professional caste of magicians transmitting a technique inaccessible to the uninitiated qualifies. We shall have to appraise the result by such standards as we possess. One can date a school or the introduction of a method with some precision. The accumulation which gave a science its tools may defy dating even by decades.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I.1, filiation and the demarcation of science"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Which foundation can be dated?",
+        "SKILL.md#In judging a performance"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Define the object of a history of tools and accept the uncomfortable inclusions."
+      }
+    },
+    {
+      "id": "JS-165",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "II.2, The Great Gap, L1761–1769",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-HA-1761-1769",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. II.2, The Great Gap",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Distinguish competence in solving problems, probability of reflection and survival of analysis.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "A Byzantine administration judged exceptionally successful handled fiscal, monetary, agrarian and commercial questions for centuries. Its members must surely have reflected on them. Where is the piece of reasoning one could insert into this particular history? The survey offers none. Western documents also reveal much about what men did. The leap to Aquinas registers a limit on what the historian here undertakes to trace. It cannot measure the intelligence or activity of the intervening societies.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.2, The Great Gap"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#An empire and a gap in the record"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish competence in solving problems, probability of reflection and survival of analysis."
+      }
+    },
+    {
+      "id": "JS-166",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "II.2, value and note 23, L2075–2079",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-HA-2075-2079",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. II.2, value and note 23",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Demand the causal proposition before assigning a doctrine to its supposed forerunners.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "A late scholastic can take wants and their satisfaction as his starting point and treat a current competitive price as just. Elements of a theory of supply and demand are discernible without the later apparatus. Emphasis on toil proves no more that labor expenditure causes value than a moral estimate proves a price theorem. The historian's affection for the later doctrine is one reason to demand the missing proposition quite explicitly.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.2, value and note 23"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#How much labor makes a labor theory?",
+        "references/framework/index.md#What did the tool make visible?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Demand the causal proposition before assigning a doctrine to its supposed forerunners."
+      }
+    },
+    {
+      "id": "JS-167",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "III.1, the position of Marx, L5669–5673, L5709",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Marx",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. III.1, the position of Marx",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Give objectors a real grievance concerning the form of the inquiry.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "By its logical character the bulk of Marx's work qualifies as analysis. To treat each part where it belongs in the history of analysis costs the reader the view of the structure as a whole. Admit in passing, very quietly, that the Marxist may be right to resent this. Offer a partial substitute and go on with the arrangement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "III.1, the position of Marx"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The price of taking an opponent to pieces",
+        "SKILL.md#In judging a performance",
+        "references/voice/index.md#A colleague and a footnote"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Give objectors a real grievance concerning the form of the inquiry."
+      }
+    },
+    {
+      "id": "JS-170",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "II.1 and IV.1, L1447, L10449–10457",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-HA-1447-10449-10457",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. II.1 and IV.1",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Identify consolidation after controversy and distinguish apparent finality from a forecast.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "A Classical Situation is the achievement of substantial agreement after a long struggle. What began in the seventies as a break with tradition could look about 1900 as finished as a Greek temple against a cloudless sky. By the last decade before the war the signs of fresh disturbance were visible. Consolidation and disturbance each require evidence. The pleasure afforded by the first is a poor objection to the second.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.1 and IV.1"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The repose of a Classical Situation"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Identify consolidation after controversy and distinguish apparent finality from a forecast."
+      }
+    },
+    {
+      "id": "JS-171",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "IV.4–5 and IV.7, common analytical ground, L11289, L11437, L13141–13159",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-methodenstreit",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. IV.4–5 and IV.7, common analytical ground",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Compare tools in use within a dated population and identify who is missed by sampling it badly.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "The historical revolt ended in compromise even in Germany. A random sample over the whole period would nevertheless yield a great deal of dissension. Some writers still used the old apparatus, others made pronouncements about method while engaged in particular problems of policy. Compare the operations of the leading systems at the time of consolidation. The differences most insisted upon by leaders and followers need not be those which distinguish an engine of analysis from another. The theorists' own excursions into practical advice helped obscure its office. The account of unity belongs to an unfinished chapter.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Equilibrium chapter assembled from material in more than one state"
+      ],
+      "exceptions": [
+        "No claim of final authorial ordering or exact punctuation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#How to sample a scientific quarrel"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare tools in use within a dated population and identify who is missed by sampling it badly."
+      }
+    },
+    {
+      "id": "JS-176",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "IV.8, advances and impediments in credit theory, L15331–15335, L15345, L15359–15367",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-bank-entry",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. IV.8, advances and impediments in credit theory",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Detect how an institutional scruple can obstruct recognition of a familiar operation.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "To use a bag of goods lent to somebody else I must get it back first. The depositor can go on spending by check. A bank loan can create another deposit and repayment extinguish it. Walras recognized creation in the note case and, judging the practice an abuse, kept it out of the normal schema. Legal tender and a contractual claim on it must indeed be distinguished. The need for the distinction cannot dispose of the operation.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A purchasing claim is added while existing claims can remain outstanding."
+      ],
+      "exceptions": [
+        "The same bookkeeping totals need not imply the same liquidity or real investment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The coin which its owner can still spend"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Detect how an institutional scruple can obstruct recognition of a familiar operation."
+      }
+    },
+    {
+      "id": "JS-177",
+      "source": "History of Economic Analysis — Posthumous History, Elizabeth Boody Schumpeter ed., first published 1954, full PDF-derived text",
+      "locator": "V.5, reception, apparatus and vision, L16083–16099",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-Keynes",
+      "situation": "Tracing lines of descent in analytical tools and the conditions of scientific work. V.5, reception, apparatus and vision",
+      "audience": "Readers of a technical history with extensive notes",
+      "available_information": "Separate political relief, ingenuity in construction and the weight the construction will bear.",
+      "constraints": "A manuscript in uneven states of completion. Exclude editorial supplements and introductions from direct speech. Attributed conversations are recollections. The Great Gap is the author's limit in this survey.",
+      "observation": "First ask what scruple still troubled an egalitarian. It concerned the effect on saving. An argument which removes it has a public before we know its analytical worth. Give Keynes credit for discarding apparatus which had failed to express his vision and for finding one which did. Now renew the Ricardian charge. How heavy a load of practical conclusions can be put on so narrow a foundation? Even at the height of the personal estimate there is room for the very large share of R. F. Kahn.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An appraisal of English conditions and Keynes’s apparatus"
+      ],
+      "exceptions": [
+        "The personal conjecture is separable from the limitation of the short-period construction."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The three achievements of a successful doctrine",
+        "SKILL.md#In judging a performance",
+        "references/voice/index.md#A colleague and a footnote"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate political relief, ingenuity in construction and the weight the construction will bear."
+      }
+    },
+    {
+      "id": "JS-178",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "II.D, equilibrium and its extensions, L616–620, L656–662, L684, L720, L788, L848",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-BA-616-620-656-662-684-720-788-848",
+      "situation": "A theoretical and US historical selection from the economic treatise. II.D, equilibrium and its extensions",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Separate determinacy from stability, full use of resources and prediction.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Given the data and relations, do the equations determine the quantities and prices? Even in the favorable competitive case this question differs from whether the movement will approach the solution. Crops arrive together, supply overshoots, prices react and the sequence may be repeated indefinitely. In certain cases of bilateral monopoly a determinate equilibrium can leave resources idle. The norm permits a question about the actual process. It settles none of these further points by definition.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.D, equilibrium and its extensions"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A norm which the series can miss indefinitely",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Separate determinacy from stability, full use of resources and prediction."
+      }
+    },
+    {
+      "id": "JS-179",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III, opposition and the revolutionary invention, L1378–1382, L1404–1414",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-invention",
+      "situation": "A theoretical and US historical selection from the economic treatise. III, opposition and the revolutionary invention",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Resist a retrospective classification of causes by magnitude of effects.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "A departure may meet ridicule or a prohibition. Finance available for an ordinary venture or a public ready for its output may have to be created for this one. Even the inclination to step outside the familiar range is unequally distributed, possibly along a skew curve. The resulting advance proceeds by one-sided rushes, with copying and improvements of the copy. Its violence supplies no sufficient ground for setting up a qualitatively distinct order of revolutionary inventions.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A departure from an existing range of practice has been carried through."
+      ],
+      "exceptions": [
+        "Coincidence of persons cannot establish identity of functions. A cheaper unit alone cannot establish innovation."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The invention that acquired its adjective afterwards",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Resist a retrospective classification of causes by magnitude of effects."
+      }
+    },
+    {
+      "id": "JS-180",
+      "source": "Sociology of Imperialisms — 1919 essay in Imperialism and Social Classes, Heinz Norden trans., introduction by Bert Hoselitz",
+      "locator": "Persia and Russian absolutism, L361–371, L379, L681–683",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-war",
+      "situation": "Historical explanation of expansion in debate with accounts from current advantage. Persia and Russian absolutism",
+      "audience": "Critics of empire and rival sociologists",
+      "available_information": "Ask what accounts for the supposed national propensity and how widely it was shared.",
+      "constraints": "The historical examples are the essay's comparative interpretations. Translation and broken lines limit claims about wording.",
+      "observation": "If the Persians were already a warrior nation, what made them so? The proposed answer goes back, conjecturally, to the means of survival in their earlier environment. In the Russian instance even the imputation to a whole people is at issue. The interests of an established ruling stratum, acquired organization and the prestige of the crown after Peter can account for action from which it would be rash to infer an imperial impulse in peasant and workman.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A disposition to expansion in excess of its specific object"
+      ],
+      "exceptions": [
+        "The existence of a beneficiary does not show that a whole class, still less the whole population, has this interest."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Two explanations which begin too late",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask what accounts for the supposed national propensity and how widely it was shared."
+      }
+    },
+    {
+      "id": "JS-183",
+      "source": "Cycles, Fels abridgment — Business Cycles, 1939 work in the Rendigs Fels abridgment and online reissue",
+      "locator": "III.E, the money market, L1768–1774, L1782–1794",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-interest-arguments",
+      "situation": "A theoretical and US historical selection from the economic treatise. III.E, the money market",
+      "audience": "Readers of an abridged edition",
+      "available_information": "Recover the problem of a continuing yield without positing another rate.",
+      "constraints": "Editorial cuts affect the statistical material, footnotes, country comparisons and chapter numbering. No additional witness where full volumes agree.",
+      "observation": "Deflate a money rate by an expected change in prices, then by the change actually experienced. These are measures of the same phenomenon. There is no need to supply an imaginary natural rate to stand behind it. Some of the relations ascribed to the two rates can be reformulated as relations between interest and profit. The difficulty worth keeping is how a continuing income can issue from sources essentially temporary.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Credit and development enter the model."
+      ],
+      "exceptions": [
+        "The rival proof turns on the return to lengthening production."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What remains of a natural rate?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Recover the problem of a continuing yield without positing another rate."
+      }
+    },
+    {
+      "id": "JS-184",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "V.24–25, the immediate program, L2024–2036, L2072",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-socialists",
+      "situation": "Judging rival systems and the evolution of institutions. V.24–25, the immediate program",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Find a source of ideological inconsistency in the practical conditions of a party's existence.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "The so-called utopians provided aspirations, tools and some contact with movements among the masses. Marxism made that last relation a point of principle. It also supplied a reason to suspect constructive measures tainted by the very order under which they would have to work. Unfortunately a party must have something to offer now. Even the Manifesto finds room for a program of immediate improvements with excellent liberal relatives.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "V.24–25, the immediate program"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#When a party has no present tense"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Find a source of ideological inconsistency in the practical conditions of a party's existence."
+      }
+    },
+    {
+      "id": "JS-185",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "V.26.I and V.26.V, L2108–2112, L2206–2208",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-socialists",
+      "situation": "Judging rival systems and the evolution of institutions. V.26.I and V.26.V",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Ask what made an unheroic form of intervention effective in one period and an unexpected sponsor effective elsewhere.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "In the three decades before 1914 a great deal in England could be done by organizing and putting into words an opinion nearly ready for action. Hence the opportunities of Fabian circumspection. In Germany the monarchy could resume an older office. A salaried, educated officialdom of limited means, often critical of the bourgeoisie, took readily to measures of social reform. To compare the two countries on the vehemence of revolutionary professions would be to compare very little.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "V.26.I and V.26.V"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Two costumes for an advance in social policy"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Ask what made an unheroic form of intervention effective in one period and an unexpected sponsor effective elsewhere."
+      }
+    },
+    {
+      "id": "JS-186",
+      "source": "Capitalism, Socialism and Democracy — Routledge Classics 2010 electronic text, Parts I–V and successive additions",
+      "locator": "V.26.V, Bernstein, L2228–2234",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-socialists",
+      "situation": "Judging rival systems and the evolution of institutions. V.26.V, Bernstein",
+      "audience": "Readers of a public argument, including socialist and business critics",
+      "available_information": "Use the opponent's supposed hierarchy of offenses until the closing invitation exposes it.",
+      "constraints": "Historical judgments, with a changing horizon from 1942 onward. Excludes the later introduction. Parallel with the first portrait in Ten and the 1936 mimeographed precursor.",
+      "observation": "Let the revisionist lay sacrilegious hands on Hegel. Enter the doubts about exploitation, inevitability and catastrophe as so many counts in the indictment. Now comes the crowning enormity. He said the proletariat was not everything. “Think of that!” The exclamation belongs to the fictitious scandal. A defense in the same tone would lose the joke.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "V.26.V, Bernstein"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The crime grows steadily less alarming",
+        "SKILL.md#How I sound"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Use the opponent's supposed hierarchy of offenses until the closing invitation exposes it."
+      }
+    },
+    {
+      "id": "JS-187",
+      "source": "Sociology of Imperialisms — 1919 essay in Imperialism and Social Classes, Heinz Norden trans., introduction by Bert Hoselitz",
+      "locator": "Assyria, religious prescriptions, L397–403, L411, L429–433",
+      "attribution": "Joseph A. Schumpeter",
+      "group_id": "JS-war",
+      "situation": "Historical explanation of expansion in debate with accounts from current advantage. Assyria, religious prescriptions",
+      "audience": "Critics of empire and rival sociologists",
+      "available_information": "Explain the direction of a religious sanction within a particular historical account.",
+      "constraints": "The historical examples are the essay's comparative interpretations. Translation and broken lines limit claims about wording.",
+      "observation": "The precept commands expansion and the god is insatiable. Why should the precept take this direction? The Assyrian argument leads back to an acquired urge to action and to the zeal of the hunter turned upon other peoples. Religion gives the impulse its code. Even the exaggeration of muscles in statuary enters the closing comparison. This is an interpretation of this society. The comparison by itself demonstrates no law about religion.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A disposition to expansion in excess of its specific object"
+      ],
+      "exceptions": [
+        "The existence of a beneficiary does not show that a whole class, still less the whole population, has this interest."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A god with an appetite for war"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Explain the direction of a religious sanction within a particular historical account."
+      }
+    }
+  ]
+}

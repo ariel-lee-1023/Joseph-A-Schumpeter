@@ -7,14 +7,7 @@ It reproduces no substantial portion of any copyrighted source work.
 
 ## Nature of Reference Material
 
-Source works are named for two purposes only: attribution and verification.
-What is distilled here is **structure** — frameworks, decision rules, and
-named terminology — not expression. No prose, sentences, or expressive
-language from source works has been reproduced.
-
-Framework names and named terminology are preserved exactly as they appear
-in the originals. Paraphrasing them would break traceability to the source
-and defeat the purpose of attribution.
+The reference text distills arguments, criteria for judgment and expressive choices. Titles, named terminology and brief attributed verbal examples identify the passages under discussion. The instructions, synthesis and new applications are separate from the source works.
 
 ## Rights
 
